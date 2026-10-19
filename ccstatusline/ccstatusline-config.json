@@ -159,22 +159,6 @@
         "type": "cache-hit-rate"
       },
       {
-        "id": "034fc6d4-ede3-46b2-9c43-bb1606f27b3e",
-        "type": "separator"
-      },
-      {
-        "id": "5549744a-0e2c-43e4-a130-ed0cb783d5b6",
-        "type": "input-speed"
-      },
-      {
-        "id": "61d455dc-ee25-4a75-bf5e-72f1b135d6f1",
-        "type": "separator"
-      },
-      {
-        "id": "f313264c-425f-454f-a494-d20c672fd312",
-        "type": "output-speed"
-      },
-      {
         "id": "713d5260-8b5d-4bc2-a67d-f26e7de78417",
         "type": "flex-separator",
         "color": "brightBlack"

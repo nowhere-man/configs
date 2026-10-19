@@ -7,12 +7,11 @@
 # ------------------------------------------------------------
 
 brew "go"
-brew "rust"
-
 brew "python3"
 brew "uv"
-
 brew "node@24"
+
+# brew "rust"
 
 # ------------------------------------------------------------
 # Git
@@ -32,7 +31,7 @@ brew "fd"
 brew "fzf"
 brew "zoxide"
 brew "tree"
-brew "scc" # cloc
+brew "scc"
 brew "jq"
 brew "yq"
 brew "bat"
@@ -42,19 +41,16 @@ brew "eza"
 # System Utilities
 # ------------------------------------------------------------
 
-brew "superfile" # yazi
+brew "yazi"
 brew "btop"
-brew "duf"
-brew "dust"
-brew "ncdu"
 brew "mole"
 
 # ------------------------------------------------------------
 # Media Utilities
 # ------------------------------------------------------------
 
-brew "ffmpeg"
-brew "media-info"
+# brew "ffmpeg"
+# brew "media-info"
 
 
 # ========================================================================================================================
@@ -65,19 +61,20 @@ brew "media-info"
 # Terminal & Shell
 # ------------------------------------------------------------
 
-cask "iterm2"
+cask "ghostty"
 
 # ------------------------------------------------------------
 # System / Desktop Utilities
 # ------------------------------------------------------------
 
-cask "orbstack"
-cask "karabiner-elements"
 cask "appcleaner"
 cask "the-unarchiver"
-cask "easydict"
-cask "keyclu"
 cask "battery"
+
+# cask "orbstack"
+# cask "karabiner-elements"
+# cask "easydict"
+# cask "keyclu"
 
 # ------------------------------------------------------------
 # Editors / Notes
@@ -85,23 +82,26 @@ cask "battery"
 
 cask "visual-studio-code"
 cask "markedit"
-cask "coteditor"
-cask "notion"
+
+# cask "notion"
+# cask "coteditor"
 
 # ------------------------------------------------------------
 # AI Development
 # ------------------------------------------------------------
 
-cask "chatgpt"
 cask "codex"
-cask "claude"
 cask "claude-code"
+cask "antigravity-cli"
 cask "cc-switch"
+
+# cask "chatgpt"
+# cask "claude"
 
 # ------------------------------------------------------------
 # Database / Data Tools
 # ------------------------------------------------------------
 
-cask "dbx"
+# cask "dbx"
 # cask "zedis"
 # cask "elasticvue"
