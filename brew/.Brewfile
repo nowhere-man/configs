@@ -92,8 +92,9 @@ cask "markedit"
 
 cask "codex"
 cask "claude-code"
-cask "antigravity-cli"
 cask "cc-switch"
+cask "antigravity-cli"
+cask "grok-build"
 
 # cask "chatgpt"
 # cask "claude"
