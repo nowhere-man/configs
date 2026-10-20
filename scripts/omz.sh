@@ -2,7 +2,6 @@
 
 set -euo pipefail
 
-zsh_custom="${ZSH_CUSTOM:-$HOME/.oh-my-zsh/custom}"
 zshrc="${ZDOTDIR:-$HOME}/.zshrc"
 
 ## 1. install oh-my-zsh
@@ -10,13 +9,13 @@ sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/too
 
 
 ## 2. install themes
-git clone --depth=1 https://github.com/romkatv/powerlevel10k.git "$zsh_custom/themes/powerlevel10k"
+git clone --depth=1 https://github.com/romkatv/powerlevel10k.git "{ZSH_CUSTOM:-$HOME/.oh-my-zsh/custom/themes/powerlevel10k"
 
 
 ## 3. install plugins
-git clone https://github.com/zsh-users/zsh-autosuggestions "$zsh_custom/plugins/zsh-autosuggestions"
-git clone https://github.com/zsh-users/zsh-syntax-highlighting.git "$zsh_custom/plugins/zsh-syntax-highlighting"
-git clone https://github.com/zsh-users/zsh-completions.git "$zsh_custom/plugins/zsh-completions"
+git clone https://github.com/zsh-users/zsh-autosuggestions "${ZSH_CUSTOM:-$HOME/.oh-my-zsh/custom}plugins/zsh-autosuggestions"
+git clone https://github.com/zsh-users/zsh-syntax-highlighting.git "${ZSH_CUSTOM:-$HOME/.oh-my-zsh/custom}/plugins/zsh-syntax-highlighting"
+git clone https://github.com/zsh-users/zsh-completions.git "${ZSH_CUSTOM:-$HOME/.oh-my-zsh/custom}/plugins/zsh-completions"
 
 
 ## 4. edit ~/.zshrc

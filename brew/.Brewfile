@@ -17,7 +17,6 @@ brew "node@24"
 # Git
 # ------------------------------------------------------------
 
-brew "git"
 brew "gh"
 brew "lazygit"
 brew "git-delta"

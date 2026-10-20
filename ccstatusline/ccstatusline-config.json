@@ -96,21 +96,30 @@
         "rawValue": true
       },
       {
-        "id": "89077be7-bdf7-4725-8e4d-bdedd80ecc7d",
+        "id": "0bcd0936-e568-45b6-845b-c92579f40410",
         "type": "separator"
       },
       {
-        "id": "45689638-ee7b-4410-bb2d-ab37b1538bee",
-        "type": "free-memory",
-        "rawValue": false
+        "id": "6fd053ff-078d-42a2-bfd1-0bab68bb4632",
+        "type": "input-speed"
       },
       {
-        "id": "ed20a109-629d-44db-9693-f489170406ab",
-        "type": "separator"
+        "id": "db23b8b8-ccd2-47e5-9694-2cd36c543967",
+        "type": "separator",
+        "character": "|"
       },
       {
-        "id": "ad3ddfb2-3f76-4b5d-9b83-40880d5ad78e",
-        "type": "skills"
+        "id": "0e663e96-8ad4-42e1-a4ec-c641fb8b76f8",
+        "type": "output-speed"
+      },
+      {
+        "id": "ebdfc1b2-a328-4054-864a-ca5a76f64fa5",
+        "type": "separator",
+        "character": "|"
+      },
+      {
+        "id": "828ad903-c845-453c-a66f-e1b16d34f8b4",
+        "type": "total-speed"
       },
       {
         "id": "76bd5a0f-ab3a-4fed-8c05-10ff989dcb6f",
@@ -178,6 +187,8 @@
   "inheritSeparatorColors": false,
   "globalBold": false,
   "gitCacheTtlSeconds": 5,
+  "terminalWidthCacheTtlSeconds": 5,
+  "customCommandCacheTtlSeconds": 0,
   "minimalistMode": false,
   "powerline": {
     "enabled": false,
@@ -192,5 +203,5 @@
     "autoAlign": false,
     "continueThemeAcrossLines": false
   },
-  "exportedBy": "2.2.29"
+  "exportedBy": "2.2.32"
 }
