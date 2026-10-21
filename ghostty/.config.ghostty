@@ -11,3 +11,33 @@ scrollback-limit = 25000000
 
 # --- Appearance ---
 macos-icon = xray
+background-opacity = 1
+maximize = true
+
+# --- General ---
+working-directory = ~/Repos
+
+# --- Cursor ---
+cursor-style = bar
+cursor-style-blink = true
+cursor-click-to-move = false
+
+# --- Mouse ---
+copy-on-select = clipboard
+mouse-hide-while-typing = true
+
+# --- Close behavior ---
+confirm-close-surface = true
+
+# --- Performance ---
+scrollback-limit = 25000000
+
+# --- Shell Integration ---
+shell-integration = zsh
+
+# --- Keybindings ---
+keybind = super+c=copy_to_clipboard
+keybind = super+v=paste_from_clipboard
+keybind = super+t=new_tab
+keybind = super+w=close_tab:this
+keybind = super+d=new_split:right
