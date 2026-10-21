@@ -1,12 +1,14 @@
-approval_policy = "on-request"
 personality = "pragmatic"
+model = "gpt-6.1-sol"
+model_provider = "custom"
+model_reasoning_effort = "high"
+model_reasoning_summary = "none"
+model_verbosity = "medium"
+
+approval_policy = "on-request"
 sandbox_mode = "workspace-write"
 approvals_reviewer = "auto_review"
-model_reasoning_summary = "none"
-model_provider = "custom"
-model = "gpt-6.1-sol"
-model_reasoning_effort = "high"
-model_verbosity = "medium"
+
 check_for_update_on_startup = false
 
 [features]
@@ -16,12 +18,17 @@ js_repl = false
 memories = false
 chronicle = false
 daemon_auto_start = false
+in_app_updates = false
+in_app_browser = false
+browser_use_external = true
+computer_use = false
 
 [tui]
 status_line_use_colors = true
 status_line = ["current-dir", "git-branch", "branch-changes", "model-with-reasoning", "context-used", "used-tokens", "total-input-tokens", "total-output-tokens", "approval-mode", "task-progress", "codex-version"]
 session_picker_view = "comfortable"
 screen_reader_detection_done = true
+auto_recap = false
 
 [memories]
 generate_memories = false

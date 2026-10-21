@@ -1,0 +1,24 @@
+[models]
+default = "custom"
+session_summary = "custom"
+
+[model."custom"]
+model = "Grok-4.7"
+name = "OneAPI"
+base_url = "https://example.com/v1"
+api_key = "sk-xxx"
+api_backend = "responses"
+context_window = 500000
+
+[ui]
+theme = "groknight"
+permission_mode = "always-approve"
+
+[cli]
+auto_update = false
+
+[features]
+codebase_indexing = false
+feedback = false
+telemetry = false
+terminal_theme = true

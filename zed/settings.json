@@ -1,0 +1,53 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+    "agent": {
+        "button": false,
+        "enabled": false,
+        "favorite_models": [],
+        "model_parameters": []
+    },
+    "auto_indent_on_paste": true,
+    "autosave": "on_focus_change",
+    "base_keymap": "VSCode",
+    "buffer_font_family": "CaskaydiaCove Nerd Font Mono",
+    "buffer_font_size": 14.0,
+    "confirm_quit": true,
+    "minimap": {
+        "max_width_columns": 80,
+        "show": "always"
+    },
+    "mouse_wheel_zoom": true,
+    "preferred_line_length": 180,
+    "preview_tabs": {
+        "enabled": false
+    },
+    "session": {
+        "trust_all_worktrees": true
+    },
+    "show_whitespaces": "all",
+    "soft_wrap": "bounded",
+    "soft_wrap_indent": "extra_one",
+    "telemetry": {
+        "anthropic_retention": false,
+        "diagnostics": false,
+        "metrics": false
+    },
+    "terminal": {
+        "copy_on_select": true,
+        "font_family": "MesloLGS Nerd Font Mono"
+    },
+    "theme": {
+        "dark": "One Dark",
+        "light": "One Light",
+        "mode": "system"
+    },
+    "ui_font_size": 16,
+    "use_system_path_prompts": false
+}
