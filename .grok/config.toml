@@ -1,8 +1,8 @@
 [models]
-default = "custom"
-session_summary = "custom"
+default = "grok-4.7"
+session_summary = "grok-4.7"
 
-[model."custom"]
+[model."grok-4.7"]
 model = "Grok-4.7"
 name = "OneAPI"
 base_url = "https://example.com/v1"
@@ -11,8 +11,17 @@ api_backend = "responses"
 context_window = 500000
 
 [ui]
-theme = "groknight"
+max_thoughts_width = 120
+theme = "terminal"
 permission_mode = "always-approve"
+remember_tool_approvals = true
+show_thinking_blocks = true
+
+[ui.status_line]
+type = "command"
+command = "~/.grok/statusline.sh"
+padding = 0
+refresh_interval = 10
 
 [cli]
 auto_update = false
@@ -22,3 +31,16 @@ codebase_indexing = false
 feedback = false
 telemetry = false
 terminal_theme = true
+session_recap = false
+trace_upload = false
+mixpanel_enabled = false
+campaigns = false
+
+[session]
+auto_compact_threshold_percent = 80
+
+[sandbox]
+profile = "workspace"
+
+[doom_loop_recovery]
+enabled = true

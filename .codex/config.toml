@@ -18,10 +18,6 @@ js_repl = false
 memories = false
 chronicle = false
 daemon_auto_start = false
-in_app_updates = false
-in_app_browser = false
-browser_use_external = true
-computer_use = false
 
 [tui]
 status_line_use_colors = true
@@ -43,3 +39,6 @@ name = "Custom"
 wire_api = "responses"
 requires_openai_auth = false
 base_url = "https://example.com/v1"
+
+[analytics]
+enabled = false

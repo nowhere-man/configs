@@ -1,20 +1,22 @@
 {
     "agentMode": "auto",
-    "artifactReviewPolicy": "always-proceed",
+    "artifactReviewPolicy": "asks-for-review",
     "colorScheme": "dark",
     "enableTelemetry": false,
     "model": "Gemini 3.8 Flash (High)",
     "notifications": true,
     "showFeedbackSurvey": false,
-    "toolPermission": "always-proceed",
+    "showTips": false,
+    "statusLine": {
+        "command": "",
+        "enabled": true,
+        "padding": 0,
+        "stack_with_default": true,
+        "type": "command"
+    },
+    "toolPermission": "proceed-in-sandbox",
     "trustedWorkspaces": [
         "/path/to"
     ],
-    "statusLine": {
-        "type": "command",
-        "command": "",
-        "padding": 0,
-        "enabled": true,
-        "stack_with_default": true
-    }
+    "verbosity": "medium"
 }

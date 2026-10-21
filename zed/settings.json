@@ -7,47 +7,101 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
-    "agent": {
-        "button": false,
-        "enabled": false,
-        "favorite_models": [],
-        "model_parameters": []
+  "accessible_mode": false,
+  "icon_theme": "Material Icon Theme",
+  "proxy": "",
+  "show_edit_predictions": false,
+  "disable_ai": true,
+  "collaboration_panel": {
+    "button": false,
+  },
+  "outline_panel": {
+    "dock": "right",
+  },
+  "title_bar": {
+    "show_menus": false,
+    "show_branch_status_icon": false,
+  },
+  "diagnostics": {
+    "button": true,
+  },
+  "status_bar": {
+    "show_active_file": false,
+    "cursor_position_button": true,
+  },
+  "project_panel": {
+    "hide_root": true,
+    "sticky_scroll": true,
+    "git_status_indicator": false,
+    "auto_fold_dirs": false,
+    "bold_folder_labels": true,
+    "dock": "left",
+    "button": true,
+  },
+  "scrollbar": {
+    "diagnostics": "warning",
+  },
+  "scroll_beyond_last_line": "one_page",
+  "diff_view_style": "split",
+  "git_panel": {
+    "show_count_badge": false,
+    "commit_editor": "expanded",
+    "entry_primary_click_action": "file_diff",
+    "diff_stats": true,
+    "folder_indicator": "icon",
+    "file_icons": false,
+    "tree_view": true,
+    "fallback_branch_name": "main",
+    "dock": "left",
+    "group_by": "staging",
+  },
+  "suggest_extensions": false,
+  "auto_update": false,
+  "terminal": {
+    "font_family": "MesloLGS Nerd Font Mono",
+    "copy_on_select": true,
+  },
+  "agent": {
+    "enable_feedback": false,
+    "threads_sidebar": {
+      "auto_open": false,
     },
-    "auto_indent_on_paste": true,
-    "autosave": "on_focus_change",
-    "base_keymap": "VSCode",
-    "buffer_font_family": "CaskaydiaCove Nerd Font Mono",
-    "buffer_font_size": 14.0,
-    "confirm_quit": true,
-    "minimap": {
-        "max_width_columns": 80,
-        "show": "always"
-    },
-    "mouse_wheel_zoom": true,
-    "preferred_line_length": 180,
-    "preview_tabs": {
-        "enabled": false
-    },
-    "session": {
-        "trust_all_worktrees": true
-    },
-    "show_whitespaces": "all",
-    "soft_wrap": "bounded",
-    "soft_wrap_indent": "extra_one",
-    "telemetry": {
-        "anthropic_retention": false,
-        "diagnostics": false,
-        "metrics": false
-    },
-    "terminal": {
-        "copy_on_select": true,
-        "font_family": "MesloLGS Nerd Font Mono"
-    },
-    "theme": {
-        "dark": "One Dark",
-        "light": "One Light",
-        "mode": "system"
-    },
-    "ui_font_size": 16,
-    "use_system_path_prompts": false
+    "enabled": false,
+    "button": false,
+    "favorite_models": [],
+    "model_parameters": [],
+  },
+  "preview_tabs": {
+    "enabled": false,
+  },
+  "mouse_wheel_zoom": true,
+  "minimap": {
+    "show": "always",
+    "max_width_columns": 80,
+  },
+  "use_system_path_prompts": false,
+  "autosave": "on_focus_change",
+  "confirm_quit": true,
+  "buffer_font_family": "CaskaydiaCove Nerd Font Mono",
+  "auto_indent_on_paste": true,
+  "show_whitespaces": "all",
+  "preferred_line_length": 180,
+  "soft_wrap_indent": "extra_one",
+  "soft_wrap": "bounded",
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false,
+    "anthropic_retention": false,
+  },
+  "session": {
+    "trust_all_worktrees": true,
+  },
+  "base_keymap": "VSCode",
+  "ui_font_size": 16,
+  "buffer_font_size": 14.0,
+  "theme": {
+    "mode": "system",
+    "light": "One Light",
+    "dark": "One Dark",
+  },
 }
