@@ -27,7 +27,7 @@
   "permissions": {
     "defaultMode": "bypassPermissions"
   },
-  "plansDirectory": "~/Documents/ClaudeCode/Plans",
+  "plansDirectory": "$HOME/Documents/ClaudeCode/Plans",
   "respondToBashCommands": false,
   "showThinkingSummaries": true,
   "skipDangerousModePermissionPrompt": true,
