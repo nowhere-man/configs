@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # Three-line Grok Build status line. Requires Bash 3.2+ and jq; Git is optional.
 # Foreground colors match ccstatusline colorLevel=2 (ANSI 256 colors).
-# No Python. A small temporary clock record keeps idle session time advancing.
-# Install: cp .grok/statusline.sh ~/.grok/statusline.sh
+# No Python. Temporary records cache Git for five seconds and advance idle time.
+# cp -f .grok/statusline.sh ~/.grok/statusline.sh
 set -euo pipefail
 export LC_NUMERIC=C
 
@@ -111,29 +111,128 @@ if [ "$REPORTED_MS" -ge 0 ] && [[ "$SESSION_ID" =~ ^[a-zA-Z0-9_-]{1,120}$ ]]; th
   fi
 fi
 
-# Bound the combined Git probes; never fetch or refresh the index.
-GIT_DEADLINE=$((SECONDS + 1))
+# Five-second Git cache shared by these two standalone status-line scripts.
+# Resolve .git without launching Git on cache hits; linked worktrees use their
+# own HEAD/index. Explicit Git environment overrides bypass the cache.
+git_cache_metadata() {
+  local directory marker target stamps
+  GIT_DIR_PATH="" GIT_CACHE_CWD="" GIT_HEAD_STAMP="" GIT_INDEX_STAMP=""
+  [ -z "${GIT_DIR+x}${GIT_WORK_TREE+x}${GIT_COMMON_DIR+x}${GIT_INDEX_FILE+x}" ] || return 1
+  GIT_CACHE_CWD=$(cd -- "$CWD" 2>/dev/null && pwd -P) || return 1
+  directory="$GIT_CACHE_CWD"
+  while :; do
+    if [ -d "$directory/.git" ]; then
+      target="$directory/.git"
+      break
+    elif [ -f "$directory/.git" ]; then
+      marker=""
+      IFS= read -r marker < "$directory/.git" || [ -n "$marker" ] || return 1
+      case "$marker" in
+        "gitdir: "*) target="${marker#gitdir: }" ;;
+        *) return 1 ;;
+      esac
+      case "$target" in /*) ;; *) target="$directory/$target" ;; esac
+      break
+    fi
+    [ "$directory" != / ] || return 1
+    directory="${directory%/*}"
+    [ -n "$directory" ] || directory=/
+  done
+  GIT_DIR_PATH=$(cd -- "$target" 2>/dev/null && pwd -P) || return 1
+  [ -f "$GIT_DIR_PATH/HEAD" ] || return 1
+  # BSD %Fm/%Fc retain fractional timestamps; inode/size catch replacements.
+  case "$OSTYPE" in
+    darwin*|*bsd*)
+      stamps=$(stat -f '%d:%i:%z:%Fm:%Fc' "$GIT_DIR_PATH/HEAD" "$GIT_DIR_PATH/index" 2>/dev/null || true) ;;
+    *)
+      stamps=$(stat -c '%d:%i:%s:%y:%z' "$GIT_DIR_PATH/HEAD" "$GIT_DIR_PATH/index" 2>/dev/null || true) ;;
+  esac
+  [ -n "$stamps" ] || return 1
+  GIT_HEAD_STAMP="${stamps%%$'\n'*}"
+  GIT_INDEX_STAMP=""
+  if [[ "$stamps" == *$'\n'* ]]; then GIT_INDEX_STAMP="${stamps#*$'\n'}"; fi
+}
+
+git_cache_read() {
+  local version directory gitdir head_stamp index_stamp timestamp ref divergence inserted deleted end
+  [ -f "$GIT_CACHE_FILE" ] && [ ! -L "$GIT_CACHE_FILE" ] && [ -O "$GIT_CACHE_FILE" ] || return 1
+  {
+    IFS= read -r version &&
+    IFS= read -r directory &&
+    IFS= read -r gitdir &&
+    IFS= read -r head_stamp &&
+    IFS= read -r index_stamp &&
+    IFS= read -r timestamp &&
+    IFS= read -r ref &&
+    IFS= read -r divergence &&
+    IFS= read -r inserted &&
+    IFS= read -r deleted &&
+    IFS= read -r end
+  } < "$GIT_CACHE_FILE" || return 1
+  [ "$version" = 1 ] && [ "$end" = end ] &&
+    [ "$directory" = "$GIT_CACHE_CWD" ] && [ "$gitdir" = "$GIT_DIR_PATH" ] &&
+    [ "$head_stamp" = "$GIT_HEAD_STAMP" ] && [ "$index_stamp" = "$GIT_INDEX_STAMP" ] || return 1
+  [[ "$timestamp" =~ ^[0-9]{1,12}$ ]] &&
+    [[ "$inserted" =~ ^[0-9]+$ ]] && [[ "$deleted" =~ ^[0-9]+$ ]] || return 1
+  timestamp=$((10#$timestamp))
+  [ "$GIT_CACHE_NOW" -ge "$timestamp" ] && [ "$((GIT_CACHE_NOW - timestamp))" -lt 5 ] || return 1
+  BRANCH="$ref" DIVERGENCE="$divergence" INSERTED="$inserted" DELETED="$deleted"
+}
+
+git_cache_write() {
+  local temporary old_directory old_head old_index
+  [ -n "$GIT_CACHE_FILE" ] && [ -n "$INSERTED" ] && [ -n "$DELETED" ] || return 0
+  old_directory="$GIT_DIR_PATH" old_head="$GIT_HEAD_STAMP" old_index="$GIT_INDEX_STAMP"
+  # Do not cache a snapshot across a concurrent branch/index change.
+  git_cache_metadata || return 0
+  [ "$old_directory" = "$GIT_DIR_PATH" ] &&
+    [ "$old_head" = "$GIT_HEAD_STAMP" ] && [ "$old_index" = "$GIT_INDEX_STAMP" ] || return 0
+  temporary=$(mktemp "$GIT_CACHE_DIR/.git.XXXXXX" 2>/dev/null) || return 0
+  if printf '%s\n' 1 "$GIT_CACHE_CWD" "$GIT_DIR_PATH" "$GIT_HEAD_STAMP" "$GIT_INDEX_STAMP" \
+      "$GIT_CACHE_NOW" "$BRANCH" "$DIVERGENCE" "$INSERTED" "$DELETED" end > "$temporary" &&
+      mv -f "$temporary" "$GIT_CACHE_FILE" 2>/dev/null; then
+    return 0
+  fi
+  rm -f "$temporary" 2>/dev/null || true
+}
+
+# Bound fresh Git probes; never fetch or refresh the index.
 git_call() {
   GIT_RESULT=""
   [ "$SECONDS" -ge "$GIT_DEADLINE" ] && return 1
   GIT_RESULT=$(GIT_OPTIONAL_LOCKS=0 run_bounded 1 git -C "$CWD" "$@" 2>/dev/null)
 }
 DIVERGENCE="" INSERTED="" DELETED=""
-if [ "$VCS_TYPE" = git ] && git_call rev-parse --is-inside-work-tree && [ "$GIT_RESULT" = true ]; then
-  if [ -z "$BRANCH" ] && git_call symbolic-ref --quiet --short HEAD; then BRANCH="$GIT_RESULT"; fi
-  if [ -z "$BRANCH" ] && git_call rev-parse --short HEAD; then BRANCH="$GIT_RESULT"; fi
+GIT_CACHE_FILE="" GIT_CACHE_HIT=false
+if [ "$VCS_TYPE" = git ] && git_cache_metadata; then
+  GIT_CACHE_DIR="${TMPDIR:-/tmp}/cli-statusline-git-${UID}"
+  if { [ -d "$GIT_CACHE_DIR" ] || mkdir -m 700 "$GIT_CACHE_DIR" 2>/dev/null; } &&
+      [ ! -L "$GIT_CACHE_DIR" ] && [ -O "$GIT_CACHE_DIR" ]; then
+    # Verify full paths on read as well, so checksum collisions cannot mix repos.
+    GIT_CACHE_KEY=$(printf '%s\n' "$GIT_CACHE_CWD" "$GIT_DIR_PATH" | cksum)
+    GIT_CACHE_KEY="${GIT_CACHE_KEY%% *}"
+    GIT_CACHE_FILE="$GIT_CACHE_DIR/git-$GIT_CACHE_KEY.cache"
+    GIT_CACHE_NOW=$(date +%s)
+    if git_cache_read; then GIT_CACHE_HIT=true; fi
+  fi
+fi
+GIT_DEADLINE=$((SECONDS + 1))
+if [ "$VCS_TYPE" = git ] && [ "$GIT_CACHE_HIT" = false ] &&
+    git_call rev-parse --is-inside-work-tree && [ "$GIT_RESULT" = true ]; then
+  # Local HEAD is authoritative; timer payloads can contain an old branch.
+  BRANCH=""
+  if git_call symbolic-ref --quiet --short HEAD; then BRANCH="$GIT_RESULT"
+  elif git_call rev-parse --short HEAD; then BRANCH="$GIT_RESULT"; fi
   if git_call rev-list --left-right --count 'HEAD...@{upstream}'; then
     if [[ "$GIT_RESULT" =~ ^[0-9]+[[:space:]]+[0-9]+$ ]]; then
       read -r AHEAD BEHIND <<< "$GIT_RESULT"
       DIVERGENCE="↑$AHEAD"" ↓$BEHIND"
     fi
   fi
-  # Net tracked changes relative to HEAD include staged and unstaged changes.
-  # Binary and untracked files do not contribute line counts.
+  # Match ccstatusline: sum staged and unstaged changes independently.
+  # This also works before the first commit; binary/untracked files add no lines.
   CHANGES="" HAVE_CHANGES=false
-  if git_call diff --no-ext-diff --no-textconv --numstat HEAD --; then
-    CHANGES="$GIT_RESULT"; HAVE_CHANGES=true
-  elif git_call diff --no-ext-diff --no-textconv --cached --numstat --; then
+  if git_call diff --no-ext-diff --no-textconv --cached --numstat --; then
     CHANGES="$GIT_RESULT"
     if git_call diff --no-ext-diff --no-textconv --numstat --; then
       CHANGES="$CHANGES"$'\n'"$GIT_RESULT"; HAVE_CHANGES=true
@@ -146,6 +245,7 @@ if [ "$VCS_TYPE" = git ] && git_call rev-parse --is-inside-work-tree && [ "$GIT_
         INSERTED=$((INSERTED + added)); DELETED=$((DELETED + removed))
       fi
     done <<< "$CHANGES"
+    git_cache_write
   fi
 fi
 
