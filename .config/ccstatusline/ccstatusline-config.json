@@ -13,7 +13,8 @@
       },
       {
         "id": "c3620f5a-2b00-46ae-ad42-4f20ae4aab97",
-        "type": "git-ahead-behind"
+        "type": "git-ahead-behind",
+        "rawValue": false
       },
       {
         "id": "511b6fb0-dda7-4382-b94b-333f1a04f936",
@@ -30,31 +31,6 @@
       {
         "id": "24e57811-9889-46ab-9c85-4b31659fda03",
         "type": "git-deletions"
-      },
-      {
-        "id": "1587bd11-ec75-47d9-b0b4-96dc220b5724",
-        "type": "separator"
-      },
-      {
-        "id": "2b20e126-8440-4e91-8172-1de7641f6475",
-        "type": "git-untracked",
-        "color": "blue"
-      },
-      {
-        "id": "93898471-0df5-4200-b2e4-fff45d1a4f11",
-        "type": "separator"
-      },
-      {
-        "id": "60e16e78-9ce3-463c-b3fc-e73dabb6de3a",
-        "type": "git-unstaged"
-      },
-      {
-        "id": "9f0bfb34-5095-402c-a7a4-4c08854b5410",
-        "type": "separator"
-      },
-      {
-        "id": "99ee1242-12d7-4dbe-bf81-c5636add1a44",
-        "type": "git-staged"
       },
       {
         "id": "24ddff34-e96b-480b-b8fe-359960bab2ef",
@@ -90,16 +66,6 @@
         "type": "separator"
       },
       {
-        "id": "e494a170-17e9-431d-b0e0-5e333f90cfe8",
-        "type": "version",
-        "color": "brightBlack",
-        "rawValue": true
-      },
-      {
-        "id": "0bcd0936-e568-45b6-845b-c92579f40410",
-        "type": "separator"
-      },
-      {
         "id": "6fd053ff-078d-42a2-bfd1-0bab68bb4632",
         "type": "input-speed"
       },
@@ -120,6 +86,14 @@
       {
         "id": "828ad903-c845-453c-a66f-e1b16d34f8b4",
         "type": "total-speed"
+      },
+      {
+        "id": "389cda98-d8a9-4ae3-9245-ef12b04e65f3",
+        "type": "separator"
+      },
+      {
+        "id": "34686743-c98a-486d-9e2b-0a5df391b7f2",
+        "type": "version"
       },
       {
         "id": "76bd5a0f-ab3a-4fed-8c05-10ff989dcb6f",
@@ -165,7 +139,11 @@
       },
       {
         "id": "e516b8b2-6322-4fcf-a528-2c945b438d28",
-        "type": "cache-hit-rate"
+        "type": "cache-hit-rate",
+        "rawValue": false,
+        "metadata": {
+          "label": "Hit: "
+        }
       },
       {
         "id": "713d5260-8b5d-4bc2-a67d-f26e7de78417",
@@ -202,6 +180,10 @@
     "endCaps": [],
     "autoAlign": false,
     "continueThemeAcrossLines": false
+  },
+  "installation": {
+    "method": "pinned",
+    "installedVersion": "2.2.32"
   },
   "exportedBy": "2.2.32"
 }
