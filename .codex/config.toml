@@ -1,7 +1,7 @@
 approval_policy = "on-request"
 personality = "pragmatic"
 sandbox_mode = "workspace-write"
-approvals_reviewer = "user"
+approvals_reviewer = "auto_review"
 model_reasoning_summary = "none"
 model_provider = "custom"
 model = "gpt-6.1-sol"
