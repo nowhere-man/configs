@@ -15,7 +15,7 @@ while [ "$#" -gt 0 ]; do
         printf 'Usage: %s [--width COLUMNS]\n' "$0" >&2; exit 2
       fi
       COLS_OVERRIDE="$2"; shift 2 ;;
-    --version) printf 'Antigravity statusline 1.0.1\n'; exit 0 ;;
+    --version) printf 'Antigravity statusline 1.0.2\n'; exit 0 ;;
     --help|-h)
       printf 'Usage: %s [--width COLUMNS]\nReads CLI JSON from stdin and prints three lines.\n' "$0"
       exit 0 ;;
@@ -23,27 +23,29 @@ while [ "$#" -gt 0 ]; do
   esac
 done
 
-# GNU timeout if installed; bounded child/watcher fallback on macOS.
+# Bash job control gives the command (including shell functions) its own group.
+# One watcher bounds the entire operation; descendants cannot keep stdout open.
 run_bounded() {
-  local seconds="$1"
+  local seconds="$1" monitor=false target watcher status
   shift
-  if command -v timeout >/dev/null 2>&1; then
-    timeout "$seconds" "$@"
-    return $?
-  fi
+  case "$-" in *m*) monitor=true ;; esac
+  set -m
   "$@" <&0 &
-  local target=$!
+  target=$!
+  if [ "$monitor" = false ]; then set +m; fi
   (
     sleep "$seconds" &
     sleep_pid=$!
     trap 'kill "$sleep_pid" 2>/dev/null || true; exit 0' TERM INT HUP
     wait "$sleep_pid" 2>/dev/null || exit 0
-    kill -TERM "$target" 2>/dev/null || true
+    kill -TERM -- "-$target" 2>/dev/null || true
     sleep 0.1
-    kill -KILL "$target" 2>/dev/null || true
+    kill -KILL -- "-$target" 2>/dev/null || true
   ) >/dev/null 2>&1 &
-  local watcher=$! status
+  watcher=$!
   if wait "$target" 2>/dev/null; then status=0; else status=$?; fi
+  # Also clean up children after a successful command, before cancelling its watcher.
+  kill -KILL -- "-$target" 2>/dev/null || true
   kill -TERM "$watcher" 2>/dev/null || true
   wait "$watcher" 2>/dev/null || true
   return "$status"
@@ -51,29 +53,33 @@ run_bounded() {
 
 INPUT_JSON=$(run_bounded 1 head -c 1048576 2>/dev/null || true)
 exec 0</dev/null
-# Sanitize metadata before using it for Git commands.
+STATUSLINE_NOW=""
+# Keep filesystem paths verbatim. NUL-delimited records preserve tabs/newlines;
+# only display metadata is sanitized. A filesystem path cannot contain NUL.
 parse_workspace() {
-  jq -sr '
+  jq -sj '
     def obj: if type == "object" then . else {} end;
+    def path:
+      if type == "string" and (contains("\u0000") | not) then . else "" end;
     def clean:
       if type == "string" then
-        gsub("\u001b\\[[0-?]*[ -/]*[@-~]"; "") | gsub("[\\p{Cc}\\p{Cf}]"; "")
+        .[:1024] | gsub("\u001b\\[[0-?]*[ -/]*[@-~]"; "") |
+        gsub("(?![\u200c\u200d])[\\p{Cc}\\p{Cf}]"; "")
       else "" end;
-    .[0] | obj as $d |
-    ($d.workspace | obj) as $w | ($d.vcs | obj) as $v |
-    (if ($w.current_dir | clean) != "" then $w.current_dir else $d.cwd end | clean),
-    ($v.type | clean), ($v.branch | clean), "end"
+    .[0] | obj as $d | ($d.workspace | obj) as $w | ($d.vcs | obj) as $v |
+    [(if ($w.current_dir | path) != "" then $w.current_dir else $d.cwd end | path),
+     ($v.type | clean), ($v.branch | clean), "end"] | .[] + "\u0000"
   ' <<< "$1"
 }
-if ! INFO=$(parse_workspace "$INPUT_JSON" 2>/dev/null); then
+if ! {
+  IFS= read -r -d '' CWD &&
+  IFS= read -r -d '' VCS_TYPE &&
+  IFS= read -r -d '' BRANCH &&
+  IFS= read -r -d '' PARSE_END && [ "$PARSE_END" = end ]
+} < <(parse_workspace "$INPUT_JSON" 2>/dev/null); then
   INPUT_JSON='{}'
-  INFO=$(parse_workspace "$INPUT_JSON")
+  CWD="" VCS_TYPE=git BRANCH=""
 fi
-{
-  IFS= read -r CWD
-  IFS= read -r VCS_TYPE
-  IFS= read -r BRANCH
-} <<< "$INFO"
 if [ -z "$CWD" ]; then CWD="$PWD"; fi
 if [ -z "$VCS_TYPE" ]; then VCS_TYPE=git; fi
 
@@ -84,7 +90,8 @@ git_cache_metadata() {
   local directory marker target stamps
   GIT_DIR_PATH="" GIT_CACHE_CWD="" GIT_HEAD_STAMP="" GIT_INDEX_STAMP=""
   [ -z "${GIT_DIR+x}${GIT_WORK_TREE+x}${GIT_COMMON_DIR+x}${GIT_INDEX_FILE+x}" ] || return 1
-  GIT_CACHE_CWD=$(cd -- "$CWD" 2>/dev/null && pwd -P) || return 1
+  GIT_CACHE_CWD=$(cd -- "$CWD" 2>/dev/null && pwd -P && printf '.') || return 1
+  GIT_CACHE_CWD="${GIT_CACHE_CWD%$'\n.'}"
   directory="$GIT_CACHE_CWD"
   while :; do
     if [ -d "$directory/.git" ]; then
@@ -104,7 +111,8 @@ git_cache_metadata() {
     directory="${directory%/*}"
     [ -n "$directory" ] || directory=/
   done
-  GIT_DIR_PATH=$(cd -- "$target" 2>/dev/null && pwd -P) || return 1
+  GIT_DIR_PATH=$(cd -- "$target" 2>/dev/null && pwd -P && printf '.') || return 1
+  GIT_DIR_PATH="${GIT_DIR_PATH%$'\n.'}"
   [ -f "$GIT_DIR_PATH/HEAD" ] || return 1
   # BSD %Fm/%Fc retain fractional timestamps; inode/size catch replacements.
   case "$OSTYPE" in
@@ -123,19 +131,19 @@ git_cache_read() {
   local version directory gitdir head_stamp index_stamp timestamp ref divergence inserted deleted end
   [ -f "$GIT_CACHE_FILE" ] && [ ! -L "$GIT_CACHE_FILE" ] && [ -O "$GIT_CACHE_FILE" ] || return 1
   {
-    IFS= read -r version &&
-    IFS= read -r directory &&
-    IFS= read -r gitdir &&
-    IFS= read -r head_stamp &&
-    IFS= read -r index_stamp &&
-    IFS= read -r timestamp &&
-    IFS= read -r ref &&
-    IFS= read -r divergence &&
-    IFS= read -r inserted &&
-    IFS= read -r deleted &&
-    IFS= read -r end
+    IFS= read -r -d '' version &&
+    IFS= read -r -d '' directory &&
+    IFS= read -r -d '' gitdir &&
+    IFS= read -r -d '' head_stamp &&
+    IFS= read -r -d '' index_stamp &&
+    IFS= read -r -d '' timestamp &&
+    IFS= read -r -d '' ref &&
+    IFS= read -r -d '' divergence &&
+    IFS= read -r -d '' inserted &&
+    IFS= read -r -d '' deleted &&
+    IFS= read -r -d '' end
   } < "$GIT_CACHE_FILE" || return 1
-  [ "$version" = 1 ] && [ "$end" = end ] &&
+  [ "$version" = 2 ] && [ "$end" = end ] &&
     [ "$directory" = "$GIT_CACHE_CWD" ] && [ "$gitdir" = "$GIT_DIR_PATH" ] &&
     [ "$head_stamp" = "$GIT_HEAD_STAMP" ] && [ "$index_stamp" = "$GIT_INDEX_STAMP" ] || return 1
   [[ "$timestamp" =~ ^[0-9]{1,12}$ ]] &&
@@ -154,7 +162,7 @@ git_cache_write() {
   [ "$old_directory" = "$GIT_DIR_PATH" ] &&
     [ "$old_head" = "$GIT_HEAD_STAMP" ] && [ "$old_index" = "$GIT_INDEX_STAMP" ] || return 0
   temporary=$(mktemp "$GIT_CACHE_DIR/.git.XXXXXX" 2>/dev/null) || return 0
-  if printf '%s\n' 1 "$GIT_CACHE_CWD" "$GIT_DIR_PATH" "$GIT_HEAD_STAMP" "$GIT_INDEX_STAMP" \
+  if printf '%s\0' 2 "$GIT_CACHE_CWD" "$GIT_DIR_PATH" "$GIT_HEAD_STAMP" "$GIT_INDEX_STAMP" \
       "$GIT_CACHE_NOW" "$BRANCH" "$DIVERGENCE" "$INSERTED" "$DELETED" end > "$temporary" &&
       mv -f "$temporary" "$GIT_CACHE_FILE" 2>/dev/null; then
     return 0
@@ -162,13 +170,51 @@ git_cache_write() {
   rm -f "$temporary" 2>/dev/null || true
 }
 
-# Bound fresh Git probes; never fetch or refresh the index.
-git_call() {
-  GIT_RESULT=""
-  [ "$SECONDS" -ge "$GIT_DEADLINE" ] && return 1
-  GIT_RESULT=$(GIT_OPTIONAL_LOCKS=0 run_bounded 1 git -C "$CWD" "$@" 2>/dev/null)
+# Stream completed fields so a slow probe leaves useful partial information.
+# One timeout covers all Git commands and aggregation; never refresh the index.
+collect_git() {
+  local result reference probe_status=0 branch="" changes added removed filename inserted=0 deleted=0
+  # One rev-parse discovers the worktree and normal branch. An unborn HEAD
+  # returns nonzero but still reports "true" first, so retain that observation.
+  result=$(git -C "$CWD" rev-parse --is-inside-work-tree --symbolic-full-name HEAD 2>/dev/null) || probe_status=$?
+  if [ "${result%%$'\n'*}" != true ]; then
+    printf 'absent\0'
+    return 0
+  fi
+  printf 'available\0'
+  reference="${result#*$'\n'}"
+  if [ "$probe_status" -eq 0 ] && [[ "$reference" == refs/heads/* ]]; then
+    branch="${reference#refs/heads/}"
+  elif [ "$probe_status" -eq 0 ] && [ "$reference" = HEAD ]; then
+    branch=$(git -C "$CWD" rev-parse --short HEAD 2>/dev/null) || branch=""
+  elif result=$(git -C "$CWD" symbolic-ref --quiet --short HEAD 2>/dev/null); then
+    branch="$result"
+  elif result=$(git -C "$CWD" rev-parse --short HEAD 2>/dev/null); then
+    branch="$result"
+  fi
+  printf 'branch\0%s\0' "$branch"
+  if result=$(git -C "$CWD" rev-list --left-right --count 'HEAD...@{upstream}' 2>/dev/null) &&
+      [[ "$result" =~ ^[0-9]+[[:space:]]+[0-9]+$ ]]; then
+    local ahead behind
+    read -r ahead behind <<< "$result"
+    printf 'divergence\0↑%s ↓%s\0' "$ahead" "$behind"
+  fi
+  # Sum staged and unstaged changes independently, including an unborn HEAD.
+  # Binary and untracked files contribute no lines; external diffs are disabled.
+  changes=$(git -C "$CWD" diff --no-ext-diff --no-textconv --cached --numstat -- 2>/dev/null) || return 0
+  result=$(git -C "$CWD" diff --no-ext-diff --no-textconv --numstat -- 2>/dev/null) || return 0
+  changes="$changes"$'\n'"$result"
+  while IFS=$'\t' read -r added removed filename; do
+    if [[ "$added" =~ ^[0-9]+$ ]] && [[ "$removed" =~ ^[0-9]+$ ]]; then
+      inserted=$((inserted + added)); deleted=$((deleted + removed))
+    fi
+  done <<< "$changes"
+  printf 'changes\0%s\0%s\0' "$inserted" "$deleted"
 }
+
 DIVERGENCE="" INSERTED="" DELETED=""
+GIT_STATUS=absent
+if [ "$VCS_TYPE" = git ]; then GIT_STATUS=unknown; fi
 GIT_CACHE_FILE="" GIT_CACHE_HIT=false
 if [ "$VCS_TYPE" = git ] && git_cache_metadata; then
   GIT_CACHE_DIR="${TMPDIR:-/tmp}/cli-statusline-git-${UID}"
@@ -178,52 +224,39 @@ if [ "$VCS_TYPE" = git ] && git_cache_metadata; then
     GIT_CACHE_KEY=$(printf '%s\n' "$GIT_CACHE_CWD" "$GIT_DIR_PATH" | cksum)
     GIT_CACHE_KEY="${GIT_CACHE_KEY%% *}"
     GIT_CACHE_FILE="$GIT_CACHE_DIR/git-$GIT_CACHE_KEY.cache"
-    GIT_CACHE_NOW=$(date +%s)
-    if git_cache_read; then GIT_CACHE_HIT=true; fi
+    GIT_CACHE_NOW="$STATUSLINE_NOW"
+    if [ -z "$GIT_CACHE_NOW" ]; then GIT_CACHE_NOW=$(date +%s); fi
+    if git_cache_read; then GIT_CACHE_HIT=true; GIT_STATUS=available; fi
   fi
 fi
-GIT_DEADLINE=$((SECONDS + 1))
-if [ "$VCS_TYPE" = git ] && [ "$GIT_CACHE_HIT" = false ] &&
-    git_call rev-parse --is-inside-work-tree && [ "$GIT_RESULT" = true ]; then
-  # Local HEAD is authoritative; timer payloads can contain an old branch.
-  BRANCH=""
-  if git_call symbolic-ref --quiet --short HEAD; then BRANCH="$GIT_RESULT"
-  elif git_call rev-parse --short HEAD; then BRANCH="$GIT_RESULT"; fi
-  if git_call rev-list --left-right --count 'HEAD...@{upstream}'; then
-    if [[ "$GIT_RESULT" =~ ^[0-9]+[[:space:]]+[0-9]+$ ]]; then
-      read -r AHEAD BEHIND <<< "$GIT_RESULT"
-      DIVERGENCE="↑$AHEAD"" ↓$BEHIND"
-    fi
-  fi
-  # Match ccstatusline: sum staged and unstaged changes independently.
-  # This also works before the first commit; binary/untracked files add no lines.
-  CHANGES="" HAVE_CHANGES=false
-  if git_call diff --no-ext-diff --no-textconv --cached --numstat --; then
-    CHANGES="$GIT_RESULT"
-    if git_call diff --no-ext-diff --no-textconv --numstat --; then
-      CHANGES="$CHANGES"$'\n'"$GIT_RESULT"; HAVE_CHANGES=true
-    fi
-  fi
-  if [ "$HAVE_CHANGES" = true ]; then
-    INSERTED=0 DELETED=0
-    while IFS=$'\t' read -r added removed filename; do
-      if [[ "$added" =~ ^[0-9]+$ ]] && [[ "$removed" =~ ^[0-9]+$ ]]; then
-        INSERTED=$((INSERTED + added)); DELETED=$((DELETED + removed))
-      fi
-    done <<< "$CHANGES"
-    git_cache_write
-  fi
+if [ "$VCS_TYPE" = git ] && [ "$GIT_CACHE_HIT" = false ]; then
+  while IFS= read -r -d '' field; do
+    case "$field" in
+      absent) GIT_STATUS=absent; BRANCH="" ;;
+      available) GIT_STATUS=available; BRANCH="" ;;
+      branch) IFS= read -r -d '' BRANCH || break ;;
+      divergence) IFS= read -r -d '' DIVERGENCE || break ;;
+      changes)
+        # Publish/cache counts only after both diff queries finished.
+        if IFS= read -r -d '' added && IFS= read -r -d '' removed; then
+          INSERTED="$added" DELETED="$removed"
+        fi ;;
+    esac
+  done < <(GIT_OPTIONAL_LOCKS=0 run_bounded 1 collect_git 2>/dev/null || true)
+  git_cache_write
 fi
 
 # jq handles numeric formatting and Unicode column widths in one render pass.
 # ANSI is added after measuring text; separators never inherit field colors.
-jq -sr --arg cwd "$CWD" --arg branch "$BRANCH" --arg divergence "$DIVERGENCE" \
+jq -sr --arg cwd "$CWD" --arg git_status "$GIT_STATUS" --arg branch "$BRANCH" --arg divergence "$DIVERGENCE" \
   --arg inserted "$INSERTED" --arg deleted "$DELETED" \
   --arg override "$COLS_OVERRIDE" --arg columns "${COLUMNS:-}" '
   def obj: if type == "object" then . else {} end;
   def clean:
     if type == "string" then
-      gsub("\u001b\\[[0-?]*[ -/]*[@-~]"; "") | gsub("[\\p{Cc}\\p{Cf}]"; "")
+      (if length > 1024 then .[:1023] + "…" else . end) |
+      gsub("\u001b\\[[0-?]*[ -/]*[@-~]"; "") |
+      gsub("(?![\u200c\u200d])[\\p{Cc}\\p{Cf}]"; "")
     else "" end;
   def num($fallback):
     if type == "number" and . >= 0 and . <= 1e15 then . else $fallback end;
@@ -242,7 +275,8 @@ jq -sr --arg cwd "$CWD" --arg branch "$BRANCH" --arg divergence "$DIVERGENCE" \
     (. * 10 | round) as $n |
     (($n / 10 | floor | tostring) + "." + ($n % 10 | tostring));
   def char_width:
-    if (. >= 768 and . <= 879) or (. >= 6832 and . <= 6911) or
+    if . == 8204 or . == 8205 or (. >= 127995 and . <= 127999) or
+       (. >= 768 and . <= 879) or (. >= 6832 and . <= 6911) or
        (. >= 7616 and . <= 7679) or (. >= 8400 and . <= 8447) or
        (. >= 65024 and . <= 65039) or (. >= 65056 and . <= 65071) then 0
     elif (. >= 4352 and . <= 4447) or . == 9001 or . == 9002 or
@@ -252,39 +286,70 @@ jq -sr --arg cwd "$CWD" --arg branch "$BRANCH" --arg divergence "$DIVERGENCE" \
          (. >= 65280 and . <= 65376) or (. >= 65504 and . <= 65510) or
          (. >= 127744 and . <= 129791) or (. >= 131072 and . <= 262141) then 2
     else 1 end;
-  def width: (explode | map(char_width) | add) // 0;
-  def shorten($limit; $tail):
-    if width <= $limit then .
-    elif $limit <= 0 then ""
+  # Printable ASCII needs no codepoint table. Joiners/modifiers add no columns;
+  # an emoji joined to another emoji shares its two-column cell.
+  def width:
+    if test("^[ -~]*$") then length
+    elif contains("\u200d") then
+      reduce explode[] as $c ({size: 0, emoji: false, joined: false};
+        ($c | char_width) as $w |
+        if $c == 8205 then .joined = .emoji
+        elif $w == 0 then .
+        else
+          ($c >= 127744 and $c <= 129791) as $emoji |
+          .size += (if .joined and $emoji then 0 else $w end) |
+          .emoji = $emoji | .joined = false
+        end) | .size
+    else (explode | map(char_width) | add) // 0 end;
+  def shorten_chars($limit; $tail; $characters):
+    length as $original |
+    (if $original > $characters then
+       if $tail then .[-$characters:] else .[:$characters] end
+     else . end) |
+    if $limit <= 0 or $characters <= 0 then ""
+    elif $original <= $characters and width <= $limit then .
     else
       (explode | if $tail then reverse else . end) |
       reduce .[] as $c ({chars: [], size: 0, done: false};
-        if .done or (.size + ($c | char_width) > $limit - 1) then .done = true
+        if .done or (.chars | length) >= $characters - 1 or
+            (.size + ($c | char_width) > $limit - 1) then .done = true
         else .chars += [$c] | .size += ($c | char_width) end) |
       .chars | if $tail then reverse | implode | "…" + . else implode + "…" end
     end;
+  def shorten($limit; $tail): shorten_chars($limit; $tail; 1024);
   def paint($color):
-    # These are ccstatusline palette entries, not terminal-theme ANSI 16 colors.
     ({red: 160, green: 70, blue: 26, magenta: 96, cyan: 30,
       brightBlack: 59, brightGreen: 155, brightBlue: 111,
       brightMagenta: 140, brightCyan: 80}[$color]) as $code |
     "\u001b[38;5;" + ($code | tostring) + "m" + . + "\u001b[39m";
+  def measure($color): . as $text | {text: $text, width: width, painted: paint($color)};
+  def left_width: (map(.width) | add) + ((length - 1) * 3);
+  def left_text: map(.painted) | join(" | " | paint("brightBlack"));
+  # Candidates/fields are measured once. Enforce both columns and the complete
+  # 1024-character output budget, including spaces, separators and ANSI escapes.
   def fit($fields; $variants; $cols):
-    ($fields | map(.[0]) | join(" | ") | width) as $left |
-    ($variants | map(select(width <= $cols - $left - 2)) | .[0]) as $right |
+    ($fields | left_width) as $left |
+    ($fields | left_text | length) as $characters |
+    (first($variants[] |
+      select(.width <= $cols - $left - 2 and
+        $characters + (.painted | length) + 2 <= 1024)) // null) as $right |
     if $right != null then {fields: $fields, right: $right}
     elif ($fields | length) > 1 then fit($fields[:-1]; $variants; $cols)
     else
-      ($variants[-1] | shorten(($cols / 2 | floor); true)) as $short |
-      {fields: [[($fields[0][0] | shorten($cols - ($short | width) - 2; false)),
-                 $fields[0][1]]], right: $short}
+      ($variants[-1].text | shorten_chars(($cols / 2 | floor); true; 480) |
+        measure($variants[-1].color)) as $short |
+      ($fields[0].text | shorten_chars($cols - $short.width - 2; false;
+        1024 - ($short.painted | length) - ("" | paint($fields[0].color) | length) - 2) |
+        measure($fields[0].color)) as $field |
+      {fields: [$field], right: $short}
     end;
   def line($fields; $variants; $color; $cols):
-    fit($fields; $variants; $cols) as $f |
-    ($f.fields | map(.[0]) | join(" | ") | width) as $left |
-    ([$cols - $left - ($f.right | width), 0] | max) as $gap |
-    ($f.fields | map(.[1] as $c | .[0] | paint($c)) | join(" | " | paint("brightBlack"))) +
-    (" " * $gap) + ($f.right | paint($color));
+    fit(($fields | map(.[1] as $c | .[0] | measure($c) + {color: $c}));
+        ($variants | map(measure($color) + {color: $color})); $cols) as $f |
+    ($f.fields | left_text) as $left |
+    ([$cols - ($f.fields | left_width) - $f.right.width,
+      1024 - ($left | length) - ($f.right.painted | length)] | min | if . < 0 then 0 else . end) as $gap |
+    $left + (" " * $gap) + $f.right.painted;
   def bar($size):
     (. * $size / 100 | round) as $filled |
     "[" + ("█" * $filled) + ("░" * ($size - $filled)) + "]";
@@ -297,8 +362,8 @@ jq -sr --arg cwd "$CWD" --arg branch "$BRANCH" --arg divergence "$DIVERGENCE" \
   ([($override | tonumber? // 0), ($d.terminal_width | num(0)),
     ($columns | tonumber? // 0), 80] | map(select(. > 0)) | .[0]) as $detected |
   ([([$detected, 1000] | min), 2] | max | floor | . - 1) as $cols |
-  ($cwd | clean) as $path |
-  (if ($branch | clean) != "" then ($branch | clean) else "no git" end) as $ref |
+  ($cwd | if length > 1024 then "…" + .[-1023:] else . end | clean) as $path |
+  (if ($branch | clean) != "" then ($branch | clean) elif $git_status == "absent" then "no git" else "git ?" end) as $ref |
   ([["⎇ " + $ref, "magenta"]] +
    (if $divergence != "" then [[$divergence, "cyan"]] else [] end) +
    (if $inserted != "" then [["+" + $inserted, "green"], ["-" + $deleted, "red"]] else [] end)) as $git |
