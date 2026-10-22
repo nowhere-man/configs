@@ -1,41 +1,41 @@
 {
+  "env": {
+    "CLAUDE_CODE_ATTRIBUTION_HEADER": "0",
+    "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+    "ANTHROPIC_BASE_URL": "https://example.com",
+    "ANTHROPIC_AUTH_TOKEN": "sk-xxx",
+    "CLAUDE_CODE_AUTO_MODE_SERVER": "0",
+    "CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS": "1",
+    "DISABLE_AUTOUPDATER": "1"
+  },
   "attribution": {
     "commit": "",
     "pr": "",
     "sessionUrl": false
   },
-  "autoMemoryEnabled": false,
-  "autoScrollEnabled": false,
-  "awaySummaryEnabled": false,
-  "disableDeepLinkRegistration": "disable",
-  "effortLevel": "high",
+  "permissions": {
+    "defaultMode": "bypassPermissions"
+  },
+  "respondToBashCommands": false,
+  "statusLine": {
+    "type": "command",
+    "command": "ccstatusline",
+    "padding": 0,
+    "refreshInterval": 10
+  },
   "enabledPlugins": {
     "code-simplifier@claude-plugins-official": true,
     "feature-dev@claude-plugins-official": true,
     "gopls-lsp@claude-plugins-official": true
   },
-  "env": {
-    "ANTHROPIC_AUTH_TOKEN": "sk-xxx",
-    "ANTHROPIC_BASE_URL": "https://example.com",
-    "CLAUDE_CODE_ATTRIBUTION_HEADER": "0",
-    "CLAUDE_CODE_AUTO_MODE_SERVER": "0",
-    "CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS": "1",
-    "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
-    "DISABLE_AUTOUPDATER": "1"
-  },
   "language": "simplified chinese",
-  "permissions": {
-    "defaultMode": "bypassPermissions"
-  },
+  "effortLevel": "high",
+  "awaySummaryEnabled": false,
   "plansDirectory": "$HOME/Documents/ClaudeCode/Plans",
-  "respondToBashCommands": false,
+  "tui": "default",
+  "autoMemoryEnabled": false,
   "showThinkingSummaries": true,
   "skipDangerousModePermissionPrompt": true,
-  "statusLine": {
-    "command": "ccstatusline",
-    "padding": 0,
-    "refreshInterval": 10,
-    "type": "command"
-  },
-  "tui": "default"
+  "autoScrollEnabled": false,
+  "disableDeepLinkRegistration": "disable"
 }

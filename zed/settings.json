@@ -7,7 +7,7 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
-  "accessible_mode": false,
+  "accessible_mode": true,
   "icon_theme": "Material Icon Theme",
   "proxy": "",
   "show_edit_predictions": false,
@@ -102,6 +102,6 @@
   "theme": {
     "mode": "system",
     "light": "One Light",
-    "dark": "One Dark",
+    "dark": "VSCode Dark Modern",
   },
 }

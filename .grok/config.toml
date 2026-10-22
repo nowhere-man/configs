@@ -10,6 +10,8 @@ api_key = "sk-xxx"
 api_backend = "responses"
 context_window = 500000
 
+[marketplace]
+
 [ui]
 max_thoughts_width = 120
 theme = "terminal"

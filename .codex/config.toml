@@ -1,16 +1,13 @@
-personality = "pragmatic"
-model = "gpt-6.1-sol"
-model_provider = "custom"
-model_reasoning_effort = "high"
-model_reasoning_summary = "none"
-model_verbosity = "medium"
-
 approval_policy = "on-request"
+personality = "pragmatic"
 sandbox_mode = "workspace-write"
 approvals_reviewer = "user"
-
+model_reasoning_summary = "none"
+model_provider = "custom"
+model = "gpt-6.1-sol"
+model_reasoning_effort = "high"
+model_verbosity = "medium"
 check_for_update_on_startup = false
-
 [features]
 hooks = true
 goals = true
