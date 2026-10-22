@@ -47,16 +47,27 @@ alias ll='eza -lah --icons'
 alias la='eza -a --icons'
 alias lt='eza --tree --level=2 --icons'
 
+# yazi
+function y() {
+	local tmp cwd; tmp="$(mktemp -t "yazi-cwd.XXXXXX")"
+	command yazi "$@" --cwd-file="$tmp"
+	IFS= read -r -d '' cwd < "$tmp"
+	[ "$cwd" != "$PWD" ] && [ -d "$cwd" ] && builtin cd -- "$cwd" || builtin true
+	command rm -f -- "$tmp"
+}
+
 # homebrew
-HOMEBREW_NO_AUTO_UPDATE=true
-HOMEBREW_NO_ENV_HINTS=1
+export HOMEBREW_NO_AUTO_UPDATE=true
+export HOMEBREW_NO_ENV_HINTS=1
 
 # node
 PATH=/opt/homebrew/opt/node@24/bin:$PATH
 
+export LG_CONFIG_FILE="$HOME/.config/lazygit/config.yml"
+
 # golang
 export GOPATH="$HOME/Documents/Packages/go"
-export PATH="$PATH:$GOPATH/bin"
+PATH="$PATH:$GOPATH/bin"
 
 # export PATH
 export PATH

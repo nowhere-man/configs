@@ -1,3 +1,18 @@
 # yazi.toml
 [mgr]
 show_hidden = true
+show_symlink = true
+linemode = "size"
+sort_by = "natural"
+ratio = [1, 4, 3]
+prepend_keymap = [
+  { on = ["g", "r"], run = "cd ~/Repos", desc = "Go to repositories" },
+]
+
+[opener]
+edit = [
+  { run = "zed %s", desc = "Zed", for = "macos", orphan = true },
+  { run = "code %s", desc = "VS Code", for = "macos", orphan = true },
+  { run = "zed --wait %s", desc = "Zed (wait)", for = "macos", block = true },
+  { run = "vi %s", desc = "vi", for = "unix", block = true },
+]

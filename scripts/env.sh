@@ -3,7 +3,7 @@
 set -e
 
 ## git
-git config --global user.name "jack"
+git config --global user.name "nowhere-man"
 git config --global user.email "jack.strider@outlook.com"
 
 git config --global core.pager delta

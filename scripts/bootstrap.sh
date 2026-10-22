@@ -18,7 +18,7 @@ git clone https://github.com/zsh-users/zsh-syntax-highlighting.git "${ZSH_CUSTOM
 git clone https://github.com/zsh-users/zsh-completions.git "${ZSH_CUSTOM:-$HOME/.oh-my-zsh/custom}/plugins/zsh-completions"
 
 
-## 4. edit ~/.zshrc
+## 4. replace ~/.zshrc
 touch "$zshrc"
 
 tmpfile=$(mktemp)
