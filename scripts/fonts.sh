@@ -2,7 +2,7 @@
 
 set -euo pipefail
 
-fonts_dir="$HOME/Library/Fonts"
+fonts_dir="${BOOTSTRAP_FONTS_DIR:-$HOME/Library/Fonts}"
 tmpdir=$(mktemp -d)
 
 cleanup() {

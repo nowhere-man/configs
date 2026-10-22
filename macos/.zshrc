@@ -24,7 +24,7 @@ HIST_STAMPS="yyyy-mm-dd"
 # Custom plugins may be added to $ZSH_CUSTOM/plugins/
 plugins=(git brew zsh-autosuggestions zsh-syntax-highlighting zsh-completions fzf zoxide)
 
-source $ZSH/oh-my-zsh.sh
+source "$ZSH/oh-my-zsh.sh"
 
 export LANG=en_US.UTF-8
 
@@ -59,11 +59,18 @@ function y() {
 # homebrew
 export HOMEBREW_NO_AUTO_UPDATE=true
 export HOMEBREW_NO_ENV_HINTS=1
+if [[ -x /opt/homebrew/bin/brew ]]; then
+  eval "$(/opt/homebrew/bin/brew shellenv)"
+elif [[ -x /usr/local/bin/brew ]]; then
+  eval "$(/usr/local/bin/brew shellenv)"
+fi
 
 # node
-PATH=/opt/homebrew/opt/node@24/bin:$PATH
+if [[ -n "${HOMEBREW_PREFIX:-}" ]]; then
+  PATH="$HOMEBREW_PREFIX/opt/node@24/bin:$PATH"
+fi
 
-export LG_CONFIG_FILE="$HOME/.config/lazygit/config.yml"
+export LG_CONFIG_FILE="${XDG_CONFIG_HOME:-$HOME/.config}/lazygit/config.yml"
 
 # golang
 export GOPATH="$HOME/Documents/Packages/go"
