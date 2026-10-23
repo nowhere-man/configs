@@ -11,8 +11,7 @@ prepend_keymap = [
 
 [opener]
 edit = [
-  { run = "zed %s", desc = "Zed", for = "macos", orphan = true },
-  { run = "code %s", desc = "VS Code", for = "macos", orphan = true },
-  { run = "zed --wait %s", desc = "Zed (wait)", for = "macos", block = true },
+  { run = "zed %s", desc = "Zed", for = "unix", orphan = true },
+  { run = "zed --wait %s", desc = "Zed (wait)", for = "unix", block = true },
   { run = "vi %s", desc = "vi", for = "unix", block = true },
 ]

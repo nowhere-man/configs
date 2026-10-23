@@ -10,14 +10,7 @@ HIST_STAMPS="yyyy-mm-dd"
 
 plugins=(git zsh-autosuggestions zsh-syntax-highlighting zsh-completions fzf zoxide)
 
-export GOPATH="${GOPATH:-$HOME/go}"
-export GOBIN="$HOME/.local/bin"
 export LG_CONFIG_FILE="${XDG_CONFIG_HOME:-$HOME/.config}/lazygit/config.yml"
-
-# User-installed Node/npm, uv, Go tools, Rust tools, AI CLIs and desktop launchers.
-typeset -U path PATH
-path=("$HOME/.local/bin" "$HOME/.cargo/bin" "$HOME/.grok/bin" "$GOPATH/bin" $path)
-export PATH
 
 source "$ZSH/oh-my-zsh.sh"
 [[ ! -f "$HOME/.p10k.zsh" ]] || source "$HOME/.p10k.zsh"
@@ -27,7 +20,6 @@ alias ll='eza -lah --icons'
 alias la='eza -a --icons'
 alias lt='eza --tree --level=2 --icons'
 
-# Yazi shell wrapper using a GNU-compatible mktemp template.
 function y() {
   local tmp cwd
   tmp="$(mktemp "${TMPDIR:-/tmp}/yazi-cwd.XXXXXX")" || return
@@ -36,3 +28,8 @@ function y() {
   [[ -n "$cwd" && "$cwd" != "$PWD" && -d "$cwd" ]] && builtin cd -- "$cwd"
   command rm -f -- "$tmp"
 }
+
+export ARCHFLAGS="-arch $(uname -m)"
+
+# Antigravity CLI
+export PATH="$HOME/.local/bin:$PATH"
