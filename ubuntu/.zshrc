@@ -8,7 +8,7 @@ ZSH_THEME="powerlevel10k/powerlevel10k"
 zstyle ':omz:update' mode reminder
 HIST_STAMPS="yyyy-mm-dd"
 
-plugins=(git zsh-autosuggestions zsh-syntax-highlighting zsh-completions fzf zoxide)
+plugins=(git brew zsh-autosuggestions zsh-syntax-highlighting zsh-completions fzf zoxide)
 
 export LG_CONFIG_FILE="${XDG_CONFIG_HOME:-$HOME/.config}/lazygit/config.yml"
 
@@ -29,7 +29,34 @@ function y() {
   command rm -f -- "$tmp"
 }
 
+# Preferred editor for local and remote sessions
+if [[ -n $SSH_CONNECTION ]]; then
+  export EDITOR='vim'
+else
+  export EDITOR='nvim'
+fi
+
+# homebrew
+export HOMEBREW_NO_AUTO_UPDATE=true
+export HOMEBREW_NO_ENV_HINTS=1
+if [[ -x /home/linuxbrew/.linuxbrew/bin/brew ]]; then
+  eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
+elif [[ -x "$HOME/.linuxbrew/bin/brew" ]]; then
+  eval "$("$HOME/.linuxbrew/bin/brew" shellenv)"
+fi
+
+# node
+if [[ -n "${HOMEBREW_PREFIX:-}" ]]; then
+  PATH="$HOMEBREW_PREFIX/opt/node@24/bin:$PATH"
+fi
+
+# golang
+export GOPATH="$HOME/Documents/Packages/go"
+PATH="$PATH:$GOPATH/bin"
+
 export ARCHFLAGS="-arch $(uname -m)"
 
-# Antigravity CLI
-export PATH="$HOME/.local/bin:$PATH"
+# local bin
+PATH="$HOME/.local/bin:$PATH"
+
+export PATH

@@ -8,6 +8,7 @@ model = "gpt-6.1-sol"
 model_reasoning_effort = "high"
 model_verbosity = "medium"
 check_for_update_on_startup = false
+
 [features]
 hooks = true
 goals = true

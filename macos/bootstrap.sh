@@ -13,6 +13,7 @@ installer_tmpdir=""
 current_step=""
 step_running=false
 bootstrap_completed=false
+total_steps=17
 
 # Append every command's stdout/stderr to the log while displaying it.
 exec > >(/usr/bin/tee -a "$log_file") 2>&1
@@ -58,7 +59,7 @@ confirm_step() {
   local answer=""
 
   while true; do
-    if [[ "$step_number" == 17 ]]; then
+    if [[ "$step_number" == "$total_steps" ]]; then
       log_info "All steps have succeeded. Enter y to confirm completion, or n/q to stop."
     else
       log_info "Step $step_number has succeeded. Enter y to continue, or n/q to stop."
@@ -155,6 +156,11 @@ install_homebrew() {
     brew_prefix="/usr/local"
   fi
 
+  if ! xcode-select -p >/dev/null 2>&1; then
+    log_info "Xcode Command Line Tools not found. Requesting installation..."
+    run_cmd xcode-select --install || true
+  fi
+
   if [[ ! -x "$brew_prefix/bin/brew" ]]; then
     run_cmd /bin/bash -e -c \
       'installer="$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"; /bin/bash -c "$installer"'
@@ -244,7 +250,7 @@ configure_cli_tools() {
 }
 
 configure_ghostty() {
-  copy_file "$repo_dir/ghostty/.config.ghostty" "$config_dir/ghostty/config"
+  copy_file "$script_dir/ghostty/.config.ghostty" "$config_dir/ghostty/config"
 }
 
 configure_zed() {
@@ -252,12 +258,12 @@ configure_zed() {
 }
 
 load_zshrc() {
-  log_info "ACTION: Load $zshrc in an interactive child Zsh and verify Homebrew/Node."
+  log_info "ACTION: Load $zshrc in an interactive child Zsh and verify tools."
   # Do not source Oh My Zsh into a noninteractive shell with nounset enabled.
   # This checks the deployed file; the invoking terminal keeps its environment.
   run_cmd env POWERLEVEL9K_DISABLE_CONFIGURATION_WIZARD=true \
     ZDOTDIR="${zshrc:h}" zsh -f -i -c \
-    'set -e; source "$1"; command -v brew; node --version; npm --version' \
+    'set -e; source "$1"; command -v brew; command -v claude || true; command -v codex || true; command -v grok || true; command -v agy || true; command -v ghostty || true; command -v zed || true; command -v nvim || true; node --version || true; npm --version || true' \
     bootstrap-zshrc "$zshrc"
   log_info "Open a new terminal to load the new configuration in your session."
 }

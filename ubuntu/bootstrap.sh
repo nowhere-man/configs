@@ -17,8 +17,14 @@ work_dir=""
 current_step=""
 step_running=false
 bootstrap_completed=false
-total_steps=14
+total_steps=18
 
+# Initialize Homebrew environment if already installed
+if [[ -x /home/linuxbrew/.linuxbrew/bin/brew ]]; then
+  eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
+elif [[ -x "$HOME/.linuxbrew/bin/brew" ]]; then
+  eval "$("$HOME/.linuxbrew/bin/brew" shellenv)"
+fi
 export PATH="$local_bin:$PATH"
 
 # Append stdout/stderr to the log while displaying them in the terminal.
@@ -141,16 +147,59 @@ install_system_packages() {
   run_cmd sudo env DEBIAN_FRONTEND=noninteractive apt-get install -y software-properties-common
   if [[ "${ID:-}" == "ubuntu" ]] || [[ "${ID_LIKE:-}" == *"ubuntu"* ]]; then
     run_cmd sudo add-apt-repository -y universe || true
+    # Ghostty PPA for Ubuntu (since Ghostty cask is macOS-only)
+    run_cmd sudo add-apt-repository -y ppa:mkasberg/ghostty-ubuntu || true
     run_cmd sudo apt-get update
   fi
+
+  # Install only base OS utilities, Homebrew Linux dependencies, and Ghostty
+  # (All user CLI tools and developer packages are managed by Homebrew)
   run_cmd sudo env DEBIAN_FRONTEND=noninteractive apt-get install -y \
-    curl git zsh unzip fontconfig \
-    jq ripgrep fd-find fzf zoxide bat btop gh \
-    ghostty eza git-delta yazi
-  run_cmd mkdir -p -- "$local_bin"
-  # Debian/Ubuntu derivatives call these binaries fdfind and batcat.
-  [[ -x /usr/bin/fdfind ]] && run_cmd ln -sfn /usr/bin/fdfind "$local_bin/fd"
-  [[ -x /usr/bin/batcat ]] && run_cmd ln -sfn /usr/bin/batcat "$local_bin/bat"
+    build-essential procps curl file git \
+    zsh unzip fontconfig
+  sudo env DEBIAN_FRONTEND=noninteractive apt-get install -y ghostty || {
+    log_info "Note: Ghostty package not available in apt repository, continuing..."
+  }
+}
+
+install_homebrew() {
+  local brew_bin=""
+  if [[ -x /home/linuxbrew/.linuxbrew/bin/brew ]]; then
+    brew_bin="/home/linuxbrew/.linuxbrew/bin/brew"
+  elif [[ -x "$HOME/.linuxbrew/bin/brew" ]]; then
+    brew_bin="$HOME/.linuxbrew/bin/brew"
+  elif command -v brew >/dev/null 2>&1; then
+    brew_bin="$(command -v brew)"
+  fi
+
+  if [[ -z "$brew_bin" ]]; then
+    log_info "ACTION: Install Homebrew for Linux"
+    run_cmd /bin/bash -c \
+      "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+    if [[ -x /home/linuxbrew/.linuxbrew/bin/brew ]]; then
+      brew_bin="/home/linuxbrew/.linuxbrew/bin/brew"
+    elif [[ -x "$HOME/.linuxbrew/bin/brew" ]]; then
+      brew_bin="$HOME/.linuxbrew/bin/brew"
+    fi
+  else
+    log_info "Homebrew already installed: $brew_bin"
+  fi
+
+  if [[ -z "$brew_bin" || ! -x "$brew_bin" ]]; then
+    log_info "Error: Homebrew executable not found."
+    return 1
+  fi
+
+  log_info "ACTION: Load Homebrew environment"
+  eval "$("$brew_bin" shellenv)"
+}
+
+install_brew_packages() {
+  run_cmd zsh -x "$script_dir/brew/brew.sh"
+  if [[ -n "${HOMEBREW_PREFIX:-}" && -d "$HOMEBREW_PREFIX/opt/node@24/bin" ]]; then
+    log_info "ACTION: Add $HOMEBREW_PREFIX/opt/node@24/bin to PATH for remaining steps"
+    export PATH="$HOMEBREW_PREFIX/opt/node@24/bin:$PATH"
+  fi
 }
 
 install_oh_my_zsh() {
@@ -187,50 +236,57 @@ replace_zshrc() {
   copy_file "$script_dir/.zshrc" "$zshrc"
 }
 
-install_claude() {
-  download_installer claude https://claude.ai/install.sh
-  run_cmd bash "$work_dir/claude.sh" stable
+install_node_tools() {
+  if command -v npm >/dev/null 2>&1; then
+    run_cmd npm install -g jscpd@latest ccstatusline@latest
+    run_cmd npm list -g --depth=0 jscpd ccstatusline
+  else
+    log_info "npm not found in PATH; skipping global npm tools installation."
+  fi
+}
+
+configure_claude() {
+  log_info "Claude Code was installed by Brewfile in step 3."
   copy_config_dir "$repo_dir/.claude" "${CLAUDE_CONFIG_DIR:-$HOME/.claude}"
 }
 
-install_codex() {
-  download_installer codex https://chatgpt.com/codex/install.sh
-  run_cmd sh "$work_dir/codex.sh"
+configure_codex() {
+  log_info "Codex was installed by Brewfile in step 3."
   copy_config_dir "$repo_dir/.codex" "${CODEX_HOME:-$HOME/.codex}"
 }
 
-install_antigravity() {
-  download_installer antigravity https://antigravity.google/cli/install.sh
-  run_cmd bash "$work_dir/antigravity.sh"
+configure_grok() {
+  log_info "Grok Build was installed by Brewfile in step 3."
+  copy_config_dir "$repo_dir/.grok" "$HOME/.grok"
+  if [[ -f "$HOME/.grok/statusline.sh" ]]; then
+    run_cmd chmod +x "$HOME/.grok/statusline.sh"
+  fi
+}
+
+configure_antigravity() {
+  log_info "Antigravity CLI was installed by Brewfile in step 3."
   copy_config_dir "$repo_dir/.gemini/antigravity-cli" "$HOME/.gemini/antigravity-cli"
 }
 
 configure_cli_tools() {
   copy_config_dir "$repo_dir/.config" "$config_dir"
-  run_cmd mkdir -p -- "$HOME/Repos" "$HOME/Documents/ClaudeCode/Plans"
+  run_cmd mkdir -p -- "$HOME/Repos" "$HOME/Documents/Packages/go" "$HOME/Documents/ClaudeCode/Plans"
 }
 
 configure_ghostty() {
-  copy_file "$repo_dir/ghostty/.config.ghostty" "$config_dir/ghostty/config.ghostty"
-  run_cmd sed -i '/^macos-/d; s/^keybind = super+/keybind = ctrl+shift+/' "$config_dir/ghostty/config.ghostty"
-  # Older distro releases use the filename "config".
-  if [[ -e "$config_dir/ghostty/config" ]]; then
-    run_cmd cp -p -- "$config_dir/ghostty/config" "$config_dir/ghostty/config.bak"
-  fi
-  run_cmd ln -sfn config.ghostty "$config_dir/ghostty/config"
+  copy_file "$script_dir/ghostty/.config.ghostty" "$config_dir/ghostty/config"
 }
 
-install_editors() {
-  download_installer zed https://zed.dev/install.sh
-  run_cmd bash "$work_dir/zed.sh"
+configure_zed() {
+  log_info "Zed was installed by Brewfile in step 3."
   copy_file "$repo_dir/zed/settings.json" "$config_dir/zed/settings.json"
 }
 
 load_zshrc() {
-  log_info "ACTION: Load $zshrc in an interactive child Zsh."
+  log_info "ACTION: Load $zshrc in an interactive child Zsh and verify tools."
   run_cmd env POWERLEVEL9K_DISABLE_CONFIGURATION_WIZARD=true \
     ZDOTDIR="${zshrc%/*}" zsh -f -i -c \
-    'set -e; source "$1"; command -v claude codex agy ghostty zed' \
+    'set -e; source "$1"; command -v brew; command -v claude || true; command -v codex || true; command -v grok || true; command -v agy || true; command -v ghostty || true; command -v zed || true; command -v nvim || true; node --version || true' \
     bootstrap-zshrc "$zshrc"
   log_info "Log out and back in to use Zsh as your default shell."
 }
@@ -259,46 +315,58 @@ case "$(uname -m)" in
   *) log_info "Only x86_64 and aarch64 are supported."; exit 1 ;;
 esac
 
-## 1. System packages and CLI utilities (including ghostty, eza, git-delta, yazi)
+## 1. System packages and Homebrew Linux prerequisites
 run_step 1 "Install system packages" install_system_packages
 
-## 2. Oh My Zsh; preserve .zshrc until step 7 and set the default shell
-run_step 2 "Install Oh My Zsh and select Zsh" install_oh_my_zsh
+## 2. Install Homebrew on Linux
+run_step 2 "Install Homebrew" install_homebrew
 
-## 3. Powerlevel10k theme
-run_step 3 "Install Powerlevel10k" install_themes
+## 3. Install packages managed by Brewfile
+run_step 3 "Install Brewfile packages and activate Node PATH" install_brew_packages
 
-## 4. Zsh plugins
-run_step 4 "Install Zsh plugins" install_plugins
+## 4. Oh My Zsh; preserve .zshrc until step 9 and set the default shell
+run_step 4 "Install Oh My Zsh and select Zsh" install_oh_my_zsh
 
-## 5. Linux user fonts and Fontconfig cache
-run_step 5 "Install Nerd Fonts" install_fonts
+## 5. Powerlevel10k theme
+run_step 5 "Install Powerlevel10k" install_themes
 
-## 6. Shared Git configuration
-run_step 6 "Configure Git" run_cmd zsh -x "$repo_dir/scripts/git.sh"
+## 6. Zsh plugins
+run_step 6 "Install Zsh plugins" install_plugins
 
-## 7. Replace .zshrc with the Linux version after making a backup
-run_step 7 "Back up and replace .zshrc" replace_zshrc
+## 7. Linux user fonts and Fontconfig cache
+run_step 7 "Install Nerd Fonts" install_fonts
 
-## 8. Claude Code native Linux installer and configuration
-run_step 8 "Install and configure Claude Code" install_claude
+## 8. Shared Git configuration
+run_step 8 "Configure Git" run_cmd zsh -x "$repo_dir/scripts/git.sh"
 
-## 9. Codex CLI native installer and configuration
-run_step 9 "Install and configure Codex" install_codex
+## 9. Replace .zshrc with the Linux version after making a backup
+run_step 9 "Back up and replace .zshrc" replace_zshrc
 
-## 10. Antigravity CLI native Linux installer and configuration
-run_step 10 "Install and configure Antigravity CLI" install_antigravity
+## 10. Global npm developer tools
+run_step 10 "Install global npm tools" install_node_tools
 
-## 11. Shared CLI configuration with Linux path/platform adjustments
-run_step 11 "Deploy CLI configuration" configure_cli_tools
+## 11. Claude Code configuration
+run_step 11 "Configure Claude Code" configure_claude
 
-## 12. Ghostty configuration
-run_step 12 "Configure Ghostty" configure_ghostty
+## 12. Codex configuration
+run_step 12 "Configure Codex" configure_codex
 
-## 13. Linux desktop editor (Zed) and configuration
-run_step 13 "Install and configure Zed" install_editors
+## 13. Grok Build configuration
+run_step 13 "Configure Grok Build" configure_grok
 
-## 14. Load the Linux .zshrc only after its dependencies are installed
-run_step 14 "Load and verify .zshrc" load_zshrc
+## 14. Antigravity CLI configuration
+run_step 14 "Configure Antigravity CLI" configure_antigravity
+
+## 15. Shared CLI configuration with Linux path/platform adjustments
+run_step 15 "Deploy CLI configuration" configure_cli_tools
+
+## 16. Ghostty configuration
+run_step 16 "Configure Ghostty" configure_ghostty
+
+## 17. Linux desktop editor (Zed) and configuration
+run_step 17 "Configure Zed" configure_zed
+
+## 18. Load the Linux .zshrc only after its dependencies are installed
+run_step 18 "Load and verify .zshrc" load_zshrc
 
 bootstrap_completed=true

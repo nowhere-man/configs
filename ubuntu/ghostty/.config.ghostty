@@ -2,35 +2,28 @@
 font-family = "MesloLGS Nerd Font Mono"
 font-size = 14
 
+# --- General ---
+working-directory = ~/Repos
+
 # --- Mouse ---
 mouse-hide-while-typing = true
 copy-on-select = clipboard
-
-# --- Performance ---
-scrollback-limit = 25000000
-
-# --- Appearance ---
-macos-icon = xray
-background-opacity = 1
-maximize = true
-
-# --- General ---
-working-directory = ~/Repos
+right-click-action = paste
 
 # --- Cursor ---
 cursor-style = bar
 cursor-style-blink = true
 cursor-click-to-move = false
 
-# --- Mouse ---
-copy-on-select = clipboard
-mouse-hide-while-typing = true
-
-# --- Close behavior ---
-confirm-close-surface = true
+# --- Appearance ---
+background-opacity = 1
+maximize = true
 
 # --- Performance ---
 scrollback-limit = 25000000
+
+# --- Close behavior ---
+confirm-close-surface = true
 
 # --- Shell Integration ---
 shell-integration = zsh

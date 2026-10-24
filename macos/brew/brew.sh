@@ -7,8 +7,14 @@ source_brewfile="$script_dir/.Brewfile"
 export HOMEBREW_NO_AUTO_UPDATE=true
 
 if ! command -v brew >/dev/null 2>&1; then
-  print -u2 "Homebrew is not installed or not available in PATH."
-  exit 1
+  if [[ -x /opt/homebrew/bin/brew ]]; then
+    eval "$(/opt/homebrew/bin/brew shellenv)"
+  elif [[ -x /usr/local/bin/brew ]]; then
+    eval "$(/usr/local/bin/brew shellenv)"
+  else
+    print -u2 "Homebrew is not installed or not available in PATH."
+    exit 1
+  fi
 fi
 
 if [[ ! -f "$source_brewfile" ]]; then

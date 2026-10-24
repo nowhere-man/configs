@@ -1,19 +1,19 @@
 {
-    "agentMode": "auto",
-    "artifactReviewPolicy": "asks-for-review",
-    "colorScheme": "dark",
-    "enableTelemetry": false,
-    "model": "Gemini 3.8 Flash (High)",
-    "notifications": true,
-    "showFeedbackSurvey": false,
-    "showTips": false,
-    "statusLine": {
-        "command": "$HOME/.gemini/antigravity-cli/statusline.sh",
-        "enabled": true,
-        "padding": 0,
-        "stack_with_default": true,
-        "type": "command"
-    },
-    "toolPermission": "proceed-in-sandbox",
-    "verbosity": "medium"
+  "agentMode": "auto",
+  "artifactReviewPolicy": "always-proceed",
+  "colorScheme": "dark",
+  "enableTelemetry": false,
+  "model": "Gemini 3.8 Flash (High)",
+  "notifications": true,
+  "showFeedbackSurvey": false,
+  "showTips": false,
+  "statusLine": {
+    "type": "command",
+    "command": "$HOME/.gemini/antigravity-cli/statusline.sh",
+    "enabled": true,
+    "padding": 0,
+    "stack_with_default": false
+  },
+  "toolPermission": "always-proceed",
+  "verbosity": "high"
 }

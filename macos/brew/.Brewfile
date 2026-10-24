@@ -80,6 +80,7 @@ cask "battery"
 # Editors / Notes
 # ------------------------------------------------------------
 
+brew "neovim"
 cask "zed"
 cask "visual-studio-code"
 cask "markedit"
