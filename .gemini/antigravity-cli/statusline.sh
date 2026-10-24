@@ -320,7 +320,8 @@ jq -sr --arg cwd "$CWD" --arg git_status "$GIT_STATUS" --arg branch "$BRANCH" --
   def paint($color):
     ({red: 160, green: 70, blue: 26, magenta: 96, cyan: 30,
       brightBlack: 59, brightGreen: 155, brightBlue: 111,
-      brightMagenta: 140, brightCyan: 80}[$color]) as $code |
+      brightMagenta: 140, brightCyan: 80,
+      yellow: 221, orange: 208, white: 231}[$color]) as $code |
     "\u001b[38;5;" + ($code | tostring) + "m" + . + "\u001b[39m";
   def measure($color): . as $text | {text: $text, width: width, painted: paint($color)};
   def left_width: (map(.width) | add) + ((length - 1) * 3);
@@ -344,7 +345,7 @@ jq -sr --arg cwd "$CWD" --arg git_status "$GIT_STATUS" --arg branch "$BRANCH" --
       {fields: [$field], right: $short}
     end;
   def line($fields; $variants; $color; $cols):
-    fit(($fields | map(.[1] as $c | .[0] | measure($c) + {color: $c}));
+    fit(($fields | map(if type == "object" then . else (.[1] as $c | .[0] | measure($c) + {color: $c}) end));
         ($variants | map(measure($color) + {color: $color})); $cols) as $f |
     ($f.fields | left_text) as $left |
     ([$cols - ($f.fields | left_width) - $f.right.width,
@@ -365,7 +366,14 @@ jq -sr --arg cwd "$CWD" --arg git_status "$GIT_STATUS" --arg branch "$BRANCH" --
   ($cwd | if length > 1024 then "…" + .[-1023:] else . end | clean) as $path |
   (if ($branch | clean) != "" then ($branch | clean) elif $git_status == "absent" then "no git" else "git ?" end) as $ref |
   ([["⎇ " + $ref, "magenta"]] +
-   (if $divergence != "" then [[$divergence, "cyan"]] else [] end) +
+   (if $divergence != "" then
+      ($divergence | split(" ")) as $parts |
+      if ($parts | length) == 2 then
+        [{text: $divergence, width: ($divergence | width),
+          painted: (($parts[0] | paint("yellow")) + " " + ($parts[1] | paint("orange"))),
+          color: "yellow"}]
+      else [[$divergence, "yellow"]] end
+    else [] end) +
    (if $inserted != "" then [["+" + $inserted, "green"], ["-" + $deleted, "red"]] else [] end)) as $git |
   (if $model | test("claude|gpt|anthropic|openai|\\bo[134]\\b|3p"; "i")
    then "3p-5h" else "gemini-5h" end) as $bucket |
@@ -391,7 +399,7 @@ jq -sr --arg cwd "$CWD" --arg git_status "$GIT_STATUS" --arg branch "$BRANCH" --
   line($git; [$path, ($path | shorten(([$cols / 3 | floor, 12] | max); true)),
        ($path | split("/") | last | shorten(12; true))]; "cyan"; $cols),
   line([[$model, "brightCyan"],
-        [(if ($d.execution_mode | clean) != "" then ($d.execution_mode | clean) else "—" end), "brightCyan"],
+        [(if ($d.cycle_mode | clean) != "" then ($d.cycle_mode | clean) else "—" end), "cyan"],
         [(if ($d.version | clean) != "" then "v" + ($d.version | clean | ltrimstr("v")) else "—" end), "brightBlack"]];
        $quota; "brightMagenta"; $cols),
   line([["In: " + ($ctx.total_input_tokens | num(0) | human), "brightBlue"],
