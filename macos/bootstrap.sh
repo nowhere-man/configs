@@ -110,7 +110,7 @@ copy_file() {
   fi
 
   run_cmd mkdir -p -- "${target_file:h}"
-  if [[ -e "$target_file" ]]; then
+  if [[ -e "$target_file" || -L "$target_file" ]]; then
     run_cmd cp -p -- "$target_file" "$target_file.bak"
   fi
   run_cmd cp -p -- "$source_file" "$target_file"
@@ -175,7 +175,12 @@ install_homebrew() {
 }
 
 install_brew_packages() {
-  run_cmd zsh -x "$script_dir/brew/brew.sh"
+  if brew bundle check --file="$script_dir/brew/.Brewfile" >/dev/null 2>&1; then
+    log_info "All Brewfile dependencies are already satisfied. Skipping installation."
+  else
+    log_info "Unsatisfied Brewfile dependencies found; installing missing packages..."
+    run_cmd zsh -x "$script_dir/brew/brew.sh"
+  fi
   log_info "ACTION: Add $HOMEBREW_PREFIX/opt/node@24/bin to PATH for remaining steps"
   export PATH="$HOMEBREW_PREFIX/opt/node@24/bin:$PATH"
 }
@@ -219,6 +224,10 @@ replace_zshrc() {
 }
 
 install_node_tools() {
+  if command -v jscpd >/dev/null 2>&1 && command -v ccstatusline >/dev/null 2>&1; then
+    log_info "Global npm tools (jscpd, ccstatusline) already installed. Skipping."
+    return
+  fi
   run_cmd npm install -g jscpd@latest ccstatusline@latest
   run_cmd npm list -g --depth=0 jscpd ccstatusline
 }

@@ -17,6 +17,20 @@ install_fonts() {
   local archive_name="$1"
   shift
 
+  local all_installed=true
+  local font_file
+  for font_file in "$@"; do
+    if [[ ! -f "$fonts_dir/$font_file" ]]; then
+      all_installed=false
+      break
+    fi
+  done
+
+  if [[ "$all_installed" == true ]]; then
+    print -r -- "[INFO] Fonts for ${archive_name} already installed in $fonts_dir. Skipping."
+    return 0
+  fi
+
   local archive_path="$tmpdir/${archive_name}.zip"
 
   curl -fL \
