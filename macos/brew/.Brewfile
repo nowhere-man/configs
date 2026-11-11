@@ -11,8 +11,6 @@ brew "python3"
 brew "uv"
 brew "node@24"
 
-# brew "rust"
-
 # ------------------------------------------------------------
 # Git
 # ------------------------------------------------------------
@@ -20,8 +18,6 @@ brew "node@24"
 brew "gh"
 brew "lazygit"
 brew "git-delta"
-
-# brew "git"
 
 # ------------------------------------------------------------
 # CLI Tools
@@ -70,11 +66,7 @@ cask "ghostty"
 cask "appcleaner"
 cask "the-unarchiver"
 cask "battery"
-
-# cask "orbstack"
-# cask "karabiner-elements"
-# cask "easydict"
-# cask "keyclu"
+cask "orbstack"
 
 # ------------------------------------------------------------
 # Editors / Notes
@@ -84,9 +76,6 @@ brew "neovim"
 cask "zed"
 cask "visual-studio-code"
 cask "markedit"
-
-# cask "notion"
-# cask "coteditor"
 
 # ------------------------------------------------------------
 # AI Development
@@ -98,13 +87,11 @@ cask "antigravity-cli"
 cask "grok-build"
 cask "cc-switch"
 
-# cask "chatgpt"
-# cask "claude"
+cask "chatgpt"
+cask "claude"
 
 # ------------------------------------------------------------
 # Database / Data Tools
 # ------------------------------------------------------------
 
-# cask "dbx"
-# cask "zedis"
-# cask "elasticvue"
+cask "dbx"

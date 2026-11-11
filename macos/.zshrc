@@ -42,10 +42,10 @@ export ARCHFLAGS="-arch $(uname -m)"
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
 
 # personal aliases
-alias ls='eza --icons'
-alias ll='eza -lah --icons'
-alias la='eza -a --icons'
-alias lt='eza --tree --level=2 --icons'
+alias ls='eza --icons=auto'
+alias ll='eza -lah --icons=auto'
+alias la='eza -a --icons=auto'
+alias lt='eza --tree --level=2 --icons=auto'
 
 # yazi
 function y() {

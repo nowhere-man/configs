@@ -31,7 +31,7 @@
   "language": "simplified chinese",
   "effortLevel": "high",
   "awaySummaryEnabled": false,
-  "plansDirectory": "$HOME/Documents/ClaudeCode/Plans",
+  "plansDirectory": "/home/jack/Documents/Claude/Plans",
   "tui": "default",
   "autoMemoryEnabled": false,
   "showThinkingSummaries": true,
