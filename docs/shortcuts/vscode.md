@@ -35,6 +35,7 @@
 | `Cmd+S`           | 保存当前文件       |
 | `Cmd+Shift+S`     | 另存为          |
 | `Cmd+W`           | 关闭当前Tab      |
+| `Cmd+Option+T`    | 关闭其他Tab      |
 | `Cmd+K → Cmd+W`   | 关闭全部Tab      |
 | `Cmd+1` … `Cmd+9` | 切换Tab        |
 | `Cmd+Shift+T`     | 重新打开已关闭的Tab  |

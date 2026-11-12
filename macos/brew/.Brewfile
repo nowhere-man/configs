@@ -9,6 +9,7 @@
 brew "go"
 brew "python3"
 brew "uv"
+brew "lua"
 brew "node@24"
 
 # ------------------------------------------------------------
@@ -45,8 +46,8 @@ brew "mole"
 # Media Utilities
 # ------------------------------------------------------------
 
-# brew "ffmpeg"
-# brew "media-info"
+brew "ffmpeg"
+brew "media-info"
 
 
 # ============================================================
@@ -65,7 +66,6 @@ cask "ghostty"
 
 cask "appcleaner"
 cask "the-unarchiver"
-cask "battery"
 cask "orbstack"
 
 # ------------------------------------------------------------
@@ -85,10 +85,11 @@ cask "codex"
 cask "claude-code"
 cask "antigravity-cli"
 cask "grok-build"
-cask "cc-switch"
 
 cask "chatgpt"
 cask "claude"
+
+cask "cc-switch"
 
 # ------------------------------------------------------------
 # Database / Data Tools
