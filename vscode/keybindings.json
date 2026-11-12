@@ -27,5 +27,127 @@
             "triggerSearch": true
         },
         "when": "editorTextFocus && editorHasSelection"
+    },
+    {
+        "key": "cmd+g",
+        "command": "workbench.action.gotoLine"
+    },
+    {
+        "key": "cmd+1",
+        "command": "workbench.action.openEditorAtIndex1"
+    },
+    {
+        "key": "cmd+2",
+        "command": "workbench.action.openEditorAtIndex2"
+    },
+    {
+        "key": "cmd+3",
+        "command": "workbench.action.openEditorAtIndex3"
+    },
+    {
+        "key": "cmd+4",
+        "command": "workbench.action.openEditorAtIndex4"
+    },
+    {
+        "key": "cmd+5",
+        "command": "workbench.action.openEditorAtIndex5"
+    },
+    {
+        "key": "cmd+6",
+        "command": "workbench.action.openEditorAtIndex6"
+    },
+    {
+        "key": "cmd+7",
+        "command": "workbench.action.openEditorAtIndex7"
+    },
+    {
+        "key": "cmd+8",
+        "command": "workbench.action.openEditorAtIndex8"
+    },
+    {
+        "key": "cmd+9",
+        "command": "workbench.action.openEditorAtIndex9"
+    },
+    {
+        "key": "ctrl+shift+g",
+        "command": "-workbench.view.scm"
+    },
+    {
+        "key": "cmd+shift+g",
+        "command": "workbench.view.scm"
+    },
+    {
+        "key": "cmd+w",
+        "command": "workbench.action.terminal.kill",
+        "when": "terminalFocus && !terminalEditorFocus"
+    },
+    {
+        "key": "cmd+t",
+        "command": "workbench.action.terminal.new",
+        "args": {
+            "location": 1
+        },
+        "when": "terminalFocus && !terminalEditorFocus"
+    },
+    {
+        "key": "cmd+d",
+        "command": "workbench.action.terminal.split",
+        "when": "terminalFocus && !terminalEditorFocus"
+    },
+    // 按终端标签组切换，避免分屏窗格占用标签编号。
+    {
+        "key": "cmd+1",
+        "command": "workbench.action.terminal.switchTerminal",
+        "args": "1: ",
+        "when": "terminalFocus && !terminalEditorFocus"
+    },
+    {
+        "key": "cmd+2",
+        "command": "workbench.action.terminal.switchTerminal",
+        "args": "2: ",
+        "when": "terminalFocus && !terminalEditorFocus"
+    },
+    {
+        "key": "cmd+3",
+        "command": "workbench.action.terminal.switchTerminal",
+        "args": "3: ",
+        "when": "terminalFocus && !terminalEditorFocus"
+    },
+    {
+        "key": "cmd+4",
+        "command": "workbench.action.terminal.switchTerminal",
+        "args": "4: ",
+        "when": "terminalFocus && !terminalEditorFocus"
+    },
+    {
+        "key": "cmd+5",
+        "command": "workbench.action.terminal.switchTerminal",
+
+        "args": "5: ",
+        "when": "terminalFocus && !terminalEditorFocus"
+    },
+    {
+        "key": "cmd+6",
+        "command": "workbench.action.terminal.switchTerminal",
+        "args": "6: ",
+        "when": "terminalFocus && !terminalEditorFocus"
+    },
+    {
+        "key": "cmd+7",
+        "command": "workbench.action.terminal.switchTerminal",
+        "args": "7: ",
+        "when": "terminalFocus && !terminalEditorFocus"
+    },
+    {
+        "key": "cmd+8",
+        "command": "workbench.action.terminal.switchTerminal",
+        "args": "8: ",
+        "when": "terminalFocus && !terminalEditorFocus"
+    },
+    {
+        "key": "cmd+9",
+        "command": "workbench.action.terminal.switchTerminal",
+        "args": "9: ",
+        "when": "terminalFocus && !terminalEditorFocus"
     }
 ]
