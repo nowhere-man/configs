@@ -32,7 +32,8 @@
     "editor.allowVariableFontsInAccessibilityMode": true,
     "editor.autoIndentOnPaste": true,
     "editor.bracketPairColorization.independentColorPoolPerBracketType": true,
-    "editor.fontFamily": "IBM Plex Mono",
+    "editor.fontFamily": "CaskaydiaCove Nerd Font Mono",
+    "editor.fontSize": 14,
     "editor.formatOnPaste": true,
     "editor.minimap.autohide": "mouseover",
     "editor.minimap.maxColumn": 80,
@@ -70,15 +71,20 @@
     "remote.autoForwardPortsSource": "hybrid",
     "scm.defaultViewMode": "tree",
     "search.defaultViewMode": "tree",
+    "security.workspace.trust.enabled": true,
     "security.workspace.trust.untrustedFiles": "open",
     "telemetry.feedback.enabled": false,
     "terminal.integrated.copyOnSelection": true,
     "terminal.integrated.defaultProfile.linux": "bash",
-    "terminal.integrated.fontFamily": "MesloLGS NF",
+    "terminal.integrated.fontFamily": "MesloLGS Nerd Font Mono",
     "terminal.integrated.ignoreBracketedPasteMode": true,
     "window.confirmBeforeClose": "always",
     "window.titleBarStyle": "custom",
     "workbench.editor.enablePreview": false,
+    "workbench.editorAssociations": {
+        "*.csv": "default"
+    },
     "workbench.experimental.modernUI": true,
-    "workbench.iconTheme": "material-icon-theme"
+    "workbench.iconTheme": "material-icon-theme",
+    "workbench.settings.editor": "json"
 }
