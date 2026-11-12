@@ -43,6 +43,8 @@
 | `Cmd+K → R`       | 在 Finder 中显示 |
 | `Cmd+Shift+N`     | 新建窗口         |
 | `Cmd+Shift+W`     | 关闭当前窗口       |
+| `Ctrl+↓`          | 显示打开的所有窗口 |
+| `Cmd+反引号`       | 快速切换 VS Code 窗口（按住 Cmd 连续按反引号选择，松开 Cmd 切换） |
 | `Cmd+Q`           | 退出 VS Code   |
 | `Cmd+K → F`       | 关闭当前文件夹或工作区  |
 | `Cmd+K → O`       | 在新窗口打开当前文件   |

@@ -15,6 +15,16 @@
         "command": "workbench.action.terminal.toggleTerminal"
     },
     {
+        "key": "cmd+[Backquote]",
+        "command": "workbench.action.quickSwitchWindow",
+        "when": "!inWindowsPicker"
+    },
+    {
+        "key": "cmd+[Backquote]",
+        "command": "workbench.action.quickOpenNavigateNext",
+        "when": "inWindowsPicker"
+    },
+    {
         "key": "cmd+h",
         "command": "editor.action.startFindReplaceAction"
     },

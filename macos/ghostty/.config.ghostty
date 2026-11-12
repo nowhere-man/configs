@@ -31,7 +31,3 @@ shell-integration = zsh
 
 # --- Key Bindings ---
 keybind = super+alt+t=close_tab:other
-keybind = super+g=unbind
-keybind = super+shift+g=unbind
-keybind = f3=navigate_search:next
-keybind = shift+f3=navigate_search:previous
