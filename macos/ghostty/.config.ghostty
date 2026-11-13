@@ -18,6 +18,7 @@ cursor-click-to-move = false
 # --- Appearance ---
 macos-icon = xray
 background-opacity = 1
+background-blur = 0
 maximize = true
 
 # --- Performance ---
@@ -29,5 +30,13 @@ confirm-close-surface = true
 # --- Shell Integration ---
 shell-integration = zsh
 
+# --- Quick Terminal ---
+quick-terminal-position = top
+quick-terminal-size = 50%
+
 # --- Key Bindings ---
 keybind = super+alt+t=close_tab:other
+keybind = ctrl+backquote=toggle_quick_terminal
+
+# --- Updates ---
+auto-update = off
