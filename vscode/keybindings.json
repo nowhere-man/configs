@@ -29,6 +29,10 @@
         "command": "editor.action.startFindReplaceAction"
     },
     {
+        "key": "cmd+shift+b",
+        "command": "outline.focus"
+    },
+    {
         "key": "cmd+shift+e",
         "command": "workbench.action.findInFiles",
         "args": {

@@ -183,6 +183,7 @@
 | `Cmd+J`           | 显示或隐藏面板  |
 | `Cmd+Shift+E`     | 打开资源管理器  |
 | `Cmd+Shift+G`     | 打开源代码管理  |
+| `Cmd+Shift+B`     | 打开 Outline  |
 | `Cmd+Shift+D`     | 打开运行和调试  |
 | `Cmd+Shift+X`     | 打开扩展视图   |
 | `Cmd+Shift+M`     | 打开问题面板   |

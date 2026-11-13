@@ -264,6 +264,7 @@ configure_ghostty() {
 
 configure_zed() {
   copy_file "$repo_dir/zed/settings.json" "$config_dir/zed/settings.json"
+  copy_file "$repo_dir/zed/keymap.json" "$config_dir/zed/keymap.json"
 }
 
 load_zshrc() {
