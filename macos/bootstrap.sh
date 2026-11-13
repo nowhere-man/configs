@@ -342,7 +342,7 @@ run_step 12 "Configure Grok Build" configure_grok
 ## 13. antigravity configuration (installed in step 2)
 run_step 13 "Configure Antigravity CLI" configure_antigravity
 
-## 14. config: btop, yazi, lazygit, ccstatusline
+## 14. config: btop, yazi, lazygit, ccstatusline, nvim
 run_step 14 "Deploy CLI configuration" configure_cli_tools
 
 ## 15. ghostty

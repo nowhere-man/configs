@@ -16,7 +16,9 @@ brew "lldb"
 brew "clang-format"
 brew "cmake"
 brew "ninja"
+brew "gopls"
 brew "uv"
+brew "ty"
 
 # ------------------------------------------------------------
 # Git
@@ -79,6 +81,7 @@ cask "orbstack"
 # ------------------------------------------------------------
 
 brew "neovim"
+brew "tree-sitter-cli"
 cask "zed"
 cask "visual-studio-code"
 cask "markedit"

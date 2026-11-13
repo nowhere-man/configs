@@ -20,17 +20,15 @@ macos-icon = xray
 background-opacity = 1
 background-blur = 0
 maximize = true
-# theme = Catppuccin Macchiato
-theme = Catppuccin Mocha
-# theme = TokyoNight
-
+theme = TokyoNight
 
 # --- Performance ---
-# 10MB
 scrollback-limit = 10000000
 
-# --- Close behavior ---
+# --- Behavior ---
 confirm-close-surface = true
+macos-option-as-alt = true
+auto-update = off
 
 # --- Shell Integration ---
 shell-integration = zsh
@@ -42,6 +40,3 @@ quick-terminal-size = 50%
 # --- Key Bindings ---
 keybind = super+alt+t=close_tab:other
 keybind = ctrl+backquote=toggle_quick_terminal
-
-# --- Updates ---
-auto-update = off
