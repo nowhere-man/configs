@@ -7,6 +7,7 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "enable_language_server": false,
   "accessible_mode": true,
   "icon_theme": "Material Icon Theme",
   "proxy": "",
@@ -23,6 +24,9 @@
     "show_branch_status_icon": false,
   },
   "diagnostics": {
+    "lsp_pull_diagnostics": {
+      "enabled": false
+    },
     "button": true,
   },
   "status_bar": {
@@ -102,6 +106,7 @@
   "theme": {
     "mode": "system",
     "light": "One Light",
-    "dark": "VSCode Dark Modern",
+    "dark": "Tokyo Night",
   },
+  "colorize_brackets": true,
 }
