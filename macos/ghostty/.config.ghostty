@@ -26,7 +26,8 @@ theme = Catppuccin Mocha
 
 
 # --- Performance ---
-scrollback-limit = 25000000
+# 10MB
+scrollback-limit = 10000000
 
 # --- Close behavior ---
 confirm-close-surface = true
