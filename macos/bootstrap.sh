@@ -13,7 +13,7 @@ installer_tmpdir=""
 current_step=""
 step_running=false
 bootstrap_completed=false
-total_steps=17
+total_steps=18
 
 # Append every command's stdout/stderr to the log while displaying it.
 exec > >(/usr/bin/tee -a "$log_file") 2>&1
@@ -181,8 +181,8 @@ install_brew_packages() {
     log_info "Unsatisfied Brewfile dependencies found; installing missing packages..."
     run_cmd zsh -x "$script_dir/brew/brew.sh"
   fi
-  log_info "ACTION: Add $HOMEBREW_PREFIX/opt/node@24/bin to PATH for remaining steps"
-  export PATH="$HOMEBREW_PREFIX/opt/node@24/bin:$PATH"
+  log_info "ACTION: Add Homebrew Node and rustup to PATH for remaining steps"
+  export PATH="$HOMEBREW_PREFIX/opt/rustup/bin:$HOMEBREW_PREFIX/opt/node@24/bin:$PATH"
 }
 
 install_oh_my_zsh() {
@@ -232,6 +232,12 @@ install_node_tools() {
   run_cmd npm list -g --depth=0 jscpd ccstatusline
 }
 
+install_rust_toolchain() {
+  run_cmd rustup toolchain install stable
+  run_cmd rustup default stable
+  run_cmd rustup component add rust-analyzer --toolchain stable
+}
+
 configure_claude() {
   log_info "Claude Code was installed by Brewfile in step 2."
   copy_config_dir "$repo_dir/.claude" "${CLAUDE_CONFIG_DIR:-$HOME/.claude}"
@@ -273,7 +279,7 @@ load_zshrc() {
   # This checks the deployed file; the invoking terminal keeps its environment.
   run_cmd env POWERLEVEL9K_DISABLE_CONFIGURATION_WIZARD=true \
     ZDOTDIR="${zshrc:h}" zsh -f -i -c \
-    'set -e; source "$1"; command -v brew; command -v claude || true; command -v codex || true; command -v grok || true; command -v agy || true; command -v ghostty || true; command -v zed || true; command -v nvim || true; node --version || true; npm --version || true' \
+    'set -e; source "$1"; command -v brew; command -v claude || true; command -v codex || true; command -v grok || true; command -v agy || true; command -v ghostty || true; command -v zed || true; command -v nvim || true; node --version || true; npm --version || true; rustc --version; cargo --version; rust-analyzer --version' \
     bootstrap-zshrc "$zshrc"
   log_info "Open a new terminal to load the new configuration in your session."
 }
@@ -301,7 +307,7 @@ fi
 run_step 1 "Install Homebrew" install_homebrew
 
 ## 2. brew install, including desktop apps and AI CLIs
-run_step 2 "Install Brewfile packages and activate Node PATH" install_brew_packages
+run_step 2 "Install Brewfile packages and activate Node and rustup PATH" install_brew_packages
 
 ## 3. install oh-my-zsh without replacing .zshrc or launching a shell
 run_step 3 "Install Oh My Zsh" install_oh_my_zsh
@@ -345,7 +351,10 @@ run_step 15 "Configure Ghostty" configure_ghostty
 ## 16. zed
 run_step 16 "Configure Zed" configure_zed
 
-## 17. source zshrc in a child shell
-run_step 17 "Load and verify .zshrc" load_zshrc
+## 17. rust toolchain and language server
+run_step 17 "Install Rust stable and rust-analyzer" install_rust_toolchain
+
+## 18. source zshrc in a child shell
+run_step 18 "Load and verify .zshrc" load_zshrc
 
 bootstrap_completed=true

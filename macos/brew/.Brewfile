@@ -6,11 +6,17 @@
 # Programming Languages & Runtimes
 # ------------------------------------------------------------
 
-brew "go"
 brew "python3"
-brew "uv"
-brew "lua"
 brew "node@24"
+brew "go"
+brew "rustup"
+brew "llvm"
+brew "lld"
+brew "lldb"
+brew "clang-format"
+brew "cmake"
+brew "ninja"
+brew "uv"
 
 # ------------------------------------------------------------
 # Git

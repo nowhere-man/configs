@@ -70,11 +70,16 @@ if [[ -n "${HOMEBREW_PREFIX:-}" ]]; then
   PATH="$HOMEBREW_PREFIX/opt/node@24/bin:$PATH"
 fi
 
-export LG_CONFIG_FILE="${XDG_CONFIG_HOME:-$HOME/.config}/lazygit/config.yml"
+# rust
+if [[ -n "${HOMEBREW_PREFIX:-}" ]]; then
+  PATH="$HOMEBREW_PREFIX/opt/rustup/bin:$PATH"
+fi
 
 # golang
 export GOPATH="$HOME/Documents/Packages/go"
 PATH="$PATH:$GOPATH/bin"
+
+export LG_CONFIG_FILE="${XDG_CONFIG_HOME:-$HOME/.config}/lazygit/config.yml"
 
 # local bin
 PATH="$HOME/.local/bin:$PATH"
