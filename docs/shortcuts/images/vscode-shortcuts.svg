@@ -1,0 +1,996 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3840" height="2160" viewBox="0 0 3840 2160">
+<rect x="0.0" y="0.0" width="3840.0" height="2160.0" rx="0.0" fill="#090f1b"/>
+<path d="M0.0,0.0 L0.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M64.0,0.0 L64.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M128.0,0.0 L128.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M192.0,0.0 L192.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M256.0,0.0 L256.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M320.0,0.0 L320.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M384.0,0.0 L384.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M448.0,0.0 L448.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M512.0,0.0 L512.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M576.0,0.0 L576.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M640.0,0.0 L640.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M704.0,0.0 L704.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M768.0,0.0 L768.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M832.0,0.0 L832.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M896.0,0.0 L896.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M960.0,0.0 L960.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1024.0,0.0 L1024.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1088.0,0.0 L1088.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1152.0,0.0 L1152.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1216.0,0.0 L1216.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1280.0,0.0 L1280.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1344.0,0.0 L1344.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1408.0,0.0 L1408.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1472.0,0.0 L1472.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1536.0,0.0 L1536.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1600.0,0.0 L1600.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1664.0,0.0 L1664.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1728.0,0.0 L1728.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1792.0,0.0 L1792.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1856.0,0.0 L1856.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1920.0,0.0 L1920.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1984.0,0.0 L1984.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M2048.0,0.0 L2048.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M2112.0,0.0 L2112.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M2176.0,0.0 L2176.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M2240.0,0.0 L2240.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M2304.0,0.0 L2304.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M2368.0,0.0 L2368.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M2432.0,0.0 L2432.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M2496.0,0.0 L2496.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M2560.0,0.0 L2560.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M2624.0,0.0 L2624.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M2688.0,0.0 L2688.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M2752.0,0.0 L2752.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M2816.0,0.0 L2816.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M2880.0,0.0 L2880.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M2944.0,0.0 L2944.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M3008.0,0.0 L3008.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M3072.0,0.0 L3072.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M3136.0,0.0 L3136.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M3200.0,0.0 L3200.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M3264.0,0.0 L3264.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M3328.0,0.0 L3328.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M3392.0,0.0 L3392.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M3456.0,0.0 L3456.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M3520.0,0.0 L3520.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M3584.0,0.0 L3584.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M3648.0,0.0 L3648.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M3712.0,0.0 L3712.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M3776.0,0.0 L3776.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M3840.0,0.0 L3840.0,2160.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,0.0 L3840.0,0.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,64.0 L3840.0,64.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,128.0 L3840.0,128.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,192.0 L3840.0,192.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,256.0 L3840.0,256.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,320.0 L3840.0,320.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,384.0 L3840.0,384.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,448.0 L3840.0,448.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,512.0 L3840.0,512.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,576.0 L3840.0,576.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,640.0 L3840.0,640.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,704.0 L3840.0,704.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,768.0 L3840.0,768.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,832.0 L3840.0,832.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,896.0 L3840.0,896.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,960.0 L3840.0,960.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1024.0 L3840.0,1024.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1088.0 L3840.0,1088.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1152.0 L3840.0,1152.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1216.0 L3840.0,1216.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1280.0 L3840.0,1280.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1344.0 L3840.0,1344.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1408.0 L3840.0,1408.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1472.0 L3840.0,1472.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1536.0 L3840.0,1536.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1600.0 L3840.0,1600.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1664.0 L3840.0,1664.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1728.0 L3840.0,1728.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1792.0 L3840.0,1792.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1856.0 L3840.0,1856.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1920.0 L3840.0,1920.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1984.0 L3840.0,1984.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,2048.0 L3840.0,2048.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,2112.0 L3840.0,2112.0" stroke="#101829" stroke-width="1.0"/>
+<rect x="68.0" y="47.0" width="8.0" height="100.0" rx="4.0" fill="#53d8f8"/>
+<text x="96.0" y="132.14453125" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="86.0" font-weight="600" fill="#f2f6fc">VS Code</text>
+<text x="468.9951171875" y="124.505859375" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="45.0" font-weight="400" fill="#b5c4da">快捷键速查</text>
+<text x="68.0" y="192.169921875" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="25.0" font-weight="400" fill="#a6b7cf">⌘ Command    ⌥ Option    ⌃ Control    ⇧ Shift    ⇥ Tab    ↵ Enter    ⌫ Backspace</text>
+<path d="M68.0,209.0 L3772.0,209.0" stroke="#26354b" stroke-width="1.0"/>
+<rect x="68.0" y="225.0" width="906.5" height="242.54545454545456" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="91.0" y="248.0" width="4.0" height="30.0" rx="2.0" fill="#53d8f8"/>
+<text x="110.0" y="272.302734375" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#53d8f8">01</text>
+<text x="153.0" y="276.00390625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">命令面板与设置</text>
+<text x="915.5" y="272.3359375" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">4</text>
+<path d="M93.0,285.0 L949.5,285.0" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="vscode:0:0">
+<rect x="93.0" y="296.8181818181818" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="322.9881036931818" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌘ ⇧ P</text>
+<text x="405.0" y="323.77189275568185" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">打开命令面板</text>
+</g>
+<path d="M405.0,332.6363636363636 L949.5,332.6363636363636" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:0:1">
+<rect x="93.0" y="337.45454545454544" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="363.62446732954544" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌘ P</text>
+<text x="405.0" y="364.4082563920455" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">快速打开文件</text>
+</g>
+<path d="M405.0,373.27272727272725 L949.5,373.27272727272725" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:0:2">
+<rect x="93.0" y="378.09090909090907" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="404.26083096590907" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌘ ,</text>
+<text x="405.0" y="405.0446200284091" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">打开用户设置</text>
+</g>
+<path d="M405.0,413.9090909090909 L949.5,413.9090909090909" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:0:3">
+<rect x="93.0" y="418.7272727272727" width="163.0869140625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="444.8971946022727" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌘ K → ⌘ S</text>
+<text x="405.0" y="445.6809836647727" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">打开键盘快捷方式</text>
+</g>
+<rect x="68.0" y="487.54545454545456" width="906.5" height="858.4545454545454" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="91.0" y="510.54545454545456" width="4.0" height="30.0" rx="2.0" fill="#53d8f8"/>
+<text x="110.0" y="534.8481889204545" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#53d8f8">02</text>
+<text x="153.0" y="538.5493607954545" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">文件、保存与窗口</text>
+<text x="915.5" y="534.8813920454545" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">18</text>
+<path d="M93.0,547.5454545454545 L949.5,547.5454545454545" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="vscode:1:0">
+<rect x="93.0" y="559.3636363636364" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="585.5335582386364" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌘ N</text>
+<text x="405.0" y="586.3173473011364" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">新建空白文件</text>
+</g>
+<path d="M405.0,595.1818181818181 L949.5,595.1818181818181" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:1:1">
+<rect x="93.0" y="600.0" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="626.169921875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌘ O</text>
+<text x="405.0" y="626.9537109375" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">打开文件或文件夹</text>
+</g>
+<path d="M405.0,635.8181818181818 L949.5,635.8181818181818" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:1:2">
+<rect x="93.0" y="640.6363636363636" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="666.8062855113636" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌘ S</text>
+<text x="405.0" y="667.5900745738636" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">保存当前文件</text>
+</g>
+<path d="M405.0,676.4545454545454 L949.5,676.4545454545454" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:1:3">
+<rect x="93.0" y="681.2727272727273" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="707.4426491477273" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌘ ⇧ S</text>
+<text x="405.0" y="708.2264382102272" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">另存为</text>
+</g>
+<path d="M405.0,717.090909090909 L949.5,717.090909090909" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:1:4">
+<rect x="93.0" y="721.9090909090909" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="748.0790127840909" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌘ W</text>
+<text x="405.0" y="748.8628018465909" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">关闭当前Tab</text>
+</g>
+<path d="M405.0,757.7272727272726 L949.5,757.7272727272726" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:1:5">
+<rect x="93.0" y="762.5454545454545" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="788.7153764204545" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌘ ⌥ T</text>
+<text x="405.0" y="789.4991654829545" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">关闭其他Tab</text>
+</g>
+<path d="M405.0,798.3636363636363 L949.5,798.3636363636363" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:1:6">
+<rect x="93.0" y="803.1818181818181" width="163.0869140625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="829.3517400568181" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌘ K → ⌘ W</text>
+<text x="405.0" y="830.1355291193181" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">关闭全部Tab</text>
+</g>
+<path d="M405.0,838.9999999999999 L949.5,838.9999999999999" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:1:7">
+<rect x="93.0" y="843.8181818181818" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="869.9881036931818" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌘ 1–9</text>
+<text x="405.0" y="870.7718927556817" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">切换Tab</text>
+</g>
+<path d="M405.0,879.6363636363635 L949.5,879.6363636363635" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:1:8">
+<rect x="93.0" y="884.4545454545454" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="910.6244673295454" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌘ ⇧ T</text>
+<text x="405.0" y="911.4082563920454" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">重新打开已关闭的Tab</text>
+</g>
+<path d="M405.0,920.2727272727271 L949.5,920.2727272727271" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:1:9">
+<rect x="93.0" y="925.090909090909" width="132.1787109375" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="951.260830965909" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌘ K → P</text>
+<text x="405.0" y="952.044620028409" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">复制当前文件路径</text>
+</g>
+<path d="M405.0,960.9090909090908 L949.5,960.9090909090908" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:1:10">
+<rect x="93.0" y="965.7272727272726" width="132.1787109375" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="991.8971946022726" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌘ K → R</text>
+<text x="405.0" y="992.6809836647726" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">在 Finder 中显示</text>
+</g>
+<path d="M405.0,1001.5454545454544 L949.5,1001.5454545454544" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:1:11">
+<rect x="93.0" y="1006.3636363636363" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1032.5335582386363" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌘ ⇧ N</text>
+<text x="405.0" y="1033.3173473011361" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">新建窗口</text>
+</g>
+<path d="M405.0,1042.181818181818 L949.5,1042.181818181818" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:1:12">
+<rect x="93.0" y="1046.9999999999998" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1073.1699218749998" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌘ ⇧ W</text>
+<text x="405.0" y="1073.9537109374999" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">关闭当前窗口</text>
+</g>
+<path d="M405.0,1082.8181818181818 L949.5,1082.8181818181818" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:1:13">
+<rect x="93.0" y="1087.6363636363635" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1113.8062855113635" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌃ ↓</text>
+<text x="405.0" y="1114.5900745738636" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">显示打开的所有窗口</text>
+</g>
+<path d="M405.0,1123.4545454545455 L949.5,1123.4545454545455" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:1:14">
+<rect x="93.0" y="1128.2727272727273" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1154.4426491477273" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌘ `</text>
+<text x="405.0" y="1155.2264382102273" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">切换窗口（松开 ⌘ 确认）</text>
+</g>
+<path d="M405.0,1164.0909090909092 L949.5,1164.0909090909092" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:1:15">
+<rect x="93.0" y="1168.909090909091" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1195.079012784091" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌘ Q</text>
+<text x="405.0" y="1195.862801846591" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">退出 VS Code</text>
+</g>
+<path d="M405.0,1204.727272727273 L949.5,1204.727272727273" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:1:16">
+<rect x="93.0" y="1209.5454545454547" width="132.1787109375" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1235.7153764204547" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌘ K → F</text>
+<text x="405.0" y="1236.4991654829548" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">关闭当前文件夹或工作区</text>
+</g>
+<path d="M405.0,1245.3636363636367 L949.5,1245.3636363636367" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:1:17">
+<rect x="93.0" y="1250.1818181818185" width="132.1787109375" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1276.3517400568185" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌘ K → O</text>
+<text x="405.0" y="1277.1355291193186" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">在新窗口打开当前文件</text>
+</g>
+<path d="M93.0,1292.0000000000005 L949.5,1292.0000000000005" stroke="#28364a" stroke-width="1.0"/>
+<text x="93.0" y="1323.2695312500005" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="22.0" font-weight="400" fill="#53d8f8">·</text>
+<text x="112.0" y="1323.3027343750005" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="21.0" font-weight="400" fill="#8aa0bc">窗口概览不含已最小化窗口</text>
+<rect x="68.0" y="1366.0" width="906.5" height="574.0" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="91.0" y="1389.0" width="4.0" height="30.0" rx="2.0" fill="#53d8f8"/>
+<text x="110.0" y="1413.302734375" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#53d8f8">03</text>
+<text x="153.0" y="1417.00390625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">侧栏、面板与专注模式</text>
+<text x="915.5" y="1413.3359375" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">11</text>
+<path d="M93.0,1426.0 L949.5,1426.0" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="vscode:11:0">
+<rect x="93.0" y="1437.8181818181818" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1463.9881036931818" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌘ B</text>
+<text x="405.0" y="1464.7718927556818" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">显示或隐藏主侧栏</text>
+</g>
+<path d="M405.0,1473.6363636363637 L949.5,1473.6363636363637" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:11:1">
+<rect x="93.0" y="1478.4545454545455" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1504.6244673295455" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌘ J</text>
+<text x="405.0" y="1505.4082563920456" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">显示或隐藏面板</text>
+</g>
+<path d="M405.0,1514.2727272727275 L949.5,1514.2727272727275" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:11:2">
+<rect x="93.0" y="1519.0909090909092" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1545.2608309659092" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌘ ⇧ E</text>
+<text x="405.0" y="1546.0446200284093" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">打开资源管理器</text>
+</g>
+<path d="M405.0,1554.9090909090912 L949.5,1554.9090909090912" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:11:3">
+<rect x="93.0" y="1559.727272727273" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1585.897194602273" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌘ ⇧ G</text>
+<text x="405.0" y="1586.680983664773" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">打开源代码管理</text>
+</g>
+<path d="M405.0,1595.545454545455 L949.5,1595.545454545455" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:11:4">
+<rect x="93.0" y="1600.3636363636367" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1626.5335582386367" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌘ ⇧ D</text>
+<text x="405.0" y="1627.3173473011368" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">打开运行和调试</text>
+</g>
+<path d="M405.0,1636.1818181818187 L949.5,1636.1818181818187" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:11:5">
+<rect x="93.0" y="1641.0000000000005" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1667.1699218750005" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌘ ⇧ X</text>
+<text x="405.0" y="1667.9537109375005" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">打开扩展视图</text>
+</g>
+<path d="M405.0,1676.8181818181824 L949.5,1676.8181818181824" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:11:6">
+<rect x="93.0" y="1681.6363636363642" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1707.8062855113642" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌘ ⇧ M</text>
+<text x="405.0" y="1708.5900745738643" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">打开问题面板</text>
+</g>
+<path d="M405.0,1717.4545454545462 L949.5,1717.4545454545462" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:11:7">
+<rect x="93.0" y="1722.272727272728" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1748.442649147728" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌘ ⇧ U</text>
+<text x="405.0" y="1749.226438210228" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">打开输出面板</text>
+</g>
+<path d="M405.0,1758.09090909091 L949.5,1758.09090909091" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:11:8">
+<rect x="93.0" y="1762.9090909090917" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1789.0790127840917" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌘ ⇧ Y</text>
+<text x="405.0" y="1789.8628018465918" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">打开调试面板</text>
+</g>
+<path d="M405.0,1798.7272727272737 L949.5,1798.7272727272737" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:11:9">
+<rect x="93.0" y="1803.5454545454554" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1829.7153764204554" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌘ ⌃ F</text>
+<text x="405.0" y="1830.4991654829555" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">切换全屏</text>
+</g>
+<path d="M405.0,1839.3636363636374 L949.5,1839.3636363636374" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:11:10">
+<rect x="93.0" y="1844.1818181818192" width="163.0869140625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1870.3517400568192" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌘ = / ⌘ -</text>
+<text x="405.0" y="1871.1355291193192" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">放大或缩小界面</text>
+</g>
+<path d="M93.0,1886.0000000000011 L949.5,1886.0000000000011" stroke="#28364a" stroke-width="1.0"/>
+<text x="93.0" y="1917.2695312500011" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="22.0" font-weight="400" fill="#53d8f8">·</text>
+<text x="112.0" y="1917.3027343750011" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="21.0" font-weight="400" fill="#8aa0bc">⌘⇧E：未选中文本时打开资源管理器</text>
+<rect x="1000.5" y="225.0" width="906.5" height="405.09090909090907" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="1023.5" y="248.0" width="4.0" height="30.0" rx="2.0" fill="#b7a1ff"/>
+<text x="1042.5" y="272.302734375" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#b7a1ff">04</text>
+<text x="1085.5" y="276.00390625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">当前文件搜索与替换</text>
+<text x="1848.0" y="272.3359375" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">8</text>
+<path d="M1025.5,285.0 L1882.0,285.0" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="vscode:2:0">
+<rect x="1025.5" y="296.8181818181818" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="322.9881036931818" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">⌘ F</text>
+<text x="1337.5" y="323.77189275568185" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">当前文件搜索</text>
+</g>
+<path d="M1337.5,332.6363636363636 L1882.0,332.6363636363636" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:2:1">
+<rect x="1025.5" y="337.45454545454544" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="363.62446732954544" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">⌘ H</text>
+<text x="1337.5" y="364.4082563920455" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">当前文件替换</text>
+</g>
+<path d="M1337.5,373.27272727272725 L1882.0,373.27272727272725" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:2:2">
+<rect x="1025.5" y="378.09090909090907" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="404.26083096590907" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">⌘ E</text>
+<text x="1337.5" y="405.0446200284091" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">当前文件搜索选中文本</text>
+</g>
+<path d="M1337.5,413.9090909090909 L1882.0,413.9090909090909" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:2:3">
+<rect x="1025.5" y="418.7272727272727" width="54.908203125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="444.8971946022727" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">F3</text>
+<text x="1337.5" y="445.6809836647727" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">下一个匹配</text>
+</g>
+<path d="M1337.5,454.5454545454545 L1882.0,454.5454545454545" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:2:4">
+<rect x="1025.5" y="459.3636363636363" width="85.81640625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="485.5335582386363" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">⇧ F3</text>
+<text x="1337.5" y="486.31734730113635" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">上一个匹配</text>
+</g>
+<path d="M1337.5,495.18181818181813 L1882.0,495.18181818181813" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:2:5">
+<rect x="1025.5" y="499.99999999999994" width="69.95947265625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="526.169921875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">⌥ ↵</text>
+<text x="1337.5" y="526.9537109375" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">选中全部查找匹配</text>
+</g>
+<path d="M1337.5,535.8181818181818 L1882.0,535.8181818181818" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:2:6">
+<rect x="1025.5" y="540.6363636363636" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="566.8062855113636" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">⌘ ⌥ L</text>
+<text x="1337.5" y="567.5900745738636" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">在选区内查找（查找栏中）</text>
+</g>
+<path d="M1337.5,576.4545454545454 L1882.0,576.4545454545454" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:2:7">
+<rect x="1025.5" y="581.2727272727273" width="69.95947265625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="607.4426491477273" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">⌘ ↵</text>
+<text x="1337.5" y="608.2264382102272" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">替换全部匹配（替换栏中）</text>
+</g>
+<rect x="1000.5" y="650.090909090909" width="906.5" height="330.1818181818182" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="1023.5" y="673.090909090909" width="4.0" height="30.0" rx="2.0" fill="#b7a1ff"/>
+<text x="1042.5" y="697.393643465909" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#b7a1ff">05</text>
+<text x="1085.5" y="701.094815340909" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">全局搜索与替换</text>
+<text x="1848.0" y="697.426846590909" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">5</text>
+<path d="M1025.5,710.090909090909 L1882.0,710.090909090909" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="vscode:3:0">
+<rect x="1025.5" y="721.9090909090909" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="748.0790127840909" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">⌘ ⇧ E</text>
+<text x="1337.5" y="748.8628018465909" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">全局搜索选中文本</text>
+</g>
+<path d="M1337.5,757.7272727272726 L1882.0,757.7272727272726" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:3:1">
+<rect x="1025.5" y="762.5454545454545" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="788.7153764204545" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">⌘ ⇧ F</text>
+<text x="1337.5" y="789.4991654829545" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">全局搜索</text>
+</g>
+<path d="M1337.5,798.3636363636363 L1882.0,798.3636363636363" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:3:2">
+<rect x="1025.5" y="803.1818181818181" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="829.3517400568181" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">⌘ ⇧ H</text>
+<text x="1337.5" y="830.1355291193181" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">全局替换</text>
+</g>
+<path d="M1337.5,838.9999999999999 L1882.0,838.9999999999999" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:3:3">
+<rect x="1025.5" y="843.8181818181818" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="869.9881036931818" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">⌘ ⇧ J</text>
+<text x="1337.5" y="870.7718927556817" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">显示详细搜索条件</text>
+</g>
+<path d="M1337.5,879.6363636363635 L1882.0,879.6363636363635" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:3:4">
+<rect x="1025.5" y="884.4545454545454" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="910.6244673295454" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">↑ / ↓</text>
+<text x="1337.5" y="911.4082563920454" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">切换搜索结果（结果列表中）</text>
+</g>
+<path d="M1025.5,926.2727272727271 L1882.0,926.2727272727271" stroke="#28364a" stroke-width="1.0"/>
+<text x="1025.5" y="957.5422585227271" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="22.0" font-weight="400" fill="#b7a1ff">·</text>
+<text x="1044.5" y="957.5754616477271" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="21.0" font-weight="400" fill="#8aa0bc">⌘⇧E：需在编辑区选中文本</text>
+<rect x="1000.5" y="1000.2727272727273" width="906.5" height="405.09090909090907" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="1023.5" y="1023.2727272727273" width="4.0" height="30.0" rx="2.0" fill="#b7a1ff"/>
+<text x="1042.5" y="1047.5754616477273" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#b7a1ff">06</text>
+<text x="1085.5" y="1051.2766335227273" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">文件、符号与历史导航</text>
+<text x="1848.0" y="1047.6086647727273" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">8</text>
+<path d="M1025.5,1060.2727272727273 L1882.0,1060.2727272727273" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="vscode:5:0">
+<rect x="1025.5" y="1072.090909090909" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1098.260830965909" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">⌘ ←</text>
+<text x="1337.5" y="1099.044620028409" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">上一个导航位置</text>
+</g>
+<path d="M1337.5,1107.909090909091 L1882.0,1107.909090909091" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:5:1">
+<rect x="1025.5" y="1112.7272727272727" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1138.8971946022727" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">⌘ →</text>
+<text x="1337.5" y="1139.6809836647728" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">下一个导航位置</text>
+</g>
+<path d="M1337.5,1148.5454545454547 L1882.0,1148.5454545454547" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:5:2">
+<rect x="1025.5" y="1153.3636363636365" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1179.5335582386365" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">⌘ G</text>
+<text x="1337.5" y="1180.3173473011366" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">跳到指定行</text>
+</g>
+<path d="M1337.5,1189.1818181818185 L1882.0,1189.1818181818185" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:5:3">
+<rect x="1025.5" y="1194.0000000000002" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1220.1699218750002" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">⌘ T</text>
+<text x="1337.5" y="1220.9537109375003" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">跳到工作区符号定义</text>
+</g>
+<path d="M1337.5,1229.8181818181822 L1882.0,1229.8181818181822" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:5:4">
+<rect x="1025.5" y="1234.636363636364" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1260.806285511364" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">⌘ ⇧ O</text>
+<text x="1337.5" y="1261.590074573864" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">跳到当前文件定义的符号</text>
+</g>
+<path d="M1337.5,1270.454545454546 L1882.0,1270.454545454546" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:5:5">
+<rect x="1025.5" y="1275.2727272727277" width="69.95947265625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1301.4426491477277" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">⌃ ⇥</text>
+<text x="1337.5" y="1302.2264382102278" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">切换最近使用的编辑器</text>
+</g>
+<path d="M1337.5,1311.0909090909097 L1882.0,1311.0909090909097" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:5:6">
+<rect x="1025.5" y="1315.9090909090914" width="100.86767578125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1342.0790127840914" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">⌃ ⇧ ⇥</text>
+<text x="1337.5" y="1342.8628018465915" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">反向切换编辑器</text>
+</g>
+<path d="M1337.5,1351.7272727272734 L1882.0,1351.7272727272734" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:5:7">
+<rect x="1025.5" y="1356.5454545454552" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1382.7153764204552" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">⌃ ⇧ M</text>
+<text x="1337.5" y="1383.4991654829553" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">切换 Tab 的焦点移动模式</text>
+</g>
+<rect x="1000.5" y="1425.3636363636363" width="906.5" height="201.90909090909093" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="1023.5" y="1448.3636363636363" width="4.0" height="30.0" rx="2.0" fill="#b7a1ff"/>
+<text x="1042.5" y="1472.6663707386363" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#b7a1ff">07</text>
+<text x="1085.5" y="1476.3675426136363" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">编辑器分组与布局</text>
+<text x="1848.0" y="1472.6995738636363" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">3</text>
+<path d="M1025.5,1485.3636363636363 L1882.0,1485.3636363636363" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="vscode:10:0">
+<rect x="1025.5" y="1497.181818181818" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1523.351740056818" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">⌘ \</text>
+<text x="1337.5" y="1524.135529119318" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">拆分编辑器</text>
+</g>
+<path d="M1337.5,1533.0 L1882.0,1533.0" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:10:1">
+<rect x="1025.5" y="1537.8181818181818" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1563.9881036931818" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">⌃ ⌘ →</text>
+<text x="1337.5" y="1564.7718927556818" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">将当前标签移到下一个编辑器组</text>
+</g>
+<path d="M1337.5,1573.6363636363637 L1882.0,1573.6363636363637" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:10:2">
+<rect x="1025.5" y="1578.4545454545455" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1604.6244673295455" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">⌃ ⌘ ←</text>
+<text x="1337.5" y="1605.4082563920456" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">将当前标签移到上一个编辑器组</text>
+</g>
+<rect x="1000.5" y="1647.2727272727273" width="906.5" height="445.7272727272727" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="1023.5" y="1670.2727272727273" width="4.0" height="30.0" rx="2.0" fill="#b7a1ff"/>
+<text x="1042.5" y="1694.5754616477273" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#b7a1ff">08</text>
+<text x="1085.5" y="1698.2766335227273" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">运行、调试与断点</text>
+<text x="1848.0" y="1694.6086647727273" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">9</text>
+<path d="M1025.5,1707.2727272727273 L1882.0,1707.2727272727273" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="vscode:14:0">
+<rect x="1025.5" y="1719.090909090909" width="54.908203125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1745.260830965909" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">F5</text>
+<text x="1337.5" y="1746.044620028409" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">启动或继续调试</text>
+</g>
+<path d="M1337.5,1754.909090909091 L1882.0,1754.909090909091" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:14:1">
+<rect x="1025.5" y="1759.7272727272727" width="85.81640625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1785.8971946022727" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">⌃ F5</text>
+<text x="1337.5" y="1786.6809836647728" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">不调试直接运行</text>
+</g>
+<path d="M1337.5,1795.5454545454547 L1882.0,1795.5454545454547" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:14:2">
+<rect x="1025.5" y="1800.3636363636365" width="85.81640625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1826.5335582386365" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">⇧ F5</text>
+<text x="1337.5" y="1827.3173473011366" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">停止调试</text>
+</g>
+<path d="M1337.5,1836.1818181818185 L1882.0,1836.1818181818185" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:14:3">
+<rect x="1025.5" y="1841.0000000000002" width="116.724609375" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1867.1699218750002" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">⌘ ⇧ F5</text>
+<text x="1337.5" y="1867.9537109375003" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">重启调试会话</text>
+</g>
+<path d="M1337.5,1876.8181818181822 L1882.0,1876.8181818181822" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:14:4">
+<rect x="1025.5" y="1881.636363636364" width="54.908203125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1907.806285511364" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">F9</text>
+<text x="1337.5" y="1908.590074573864" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">切换断点</text>
+</g>
+<path d="M1337.5,1917.454545454546 L1882.0,1917.454545454546" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:14:5">
+<rect x="1025.5" y="1922.2727272727277" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1948.4426491477277" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">F10</text>
+<text x="1337.5" y="1949.2264382102278" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">单步跳过</text>
+</g>
+<path d="M1337.5,1958.0909090909097 L1882.0,1958.0909090909097" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:14:6">
+<rect x="1025.5" y="1962.9090909090914" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1989.0790127840914" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">F11</text>
+<text x="1337.5" y="1989.8628018465915" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">单步进入</text>
+</g>
+<path d="M1337.5,1998.7272727272734 L1882.0,1998.7272727272734" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:14:7">
+<rect x="1025.5" y="2003.5454545454552" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="2029.7153764204552" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">⇧ F11</text>
+<text x="1337.5" y="2030.4991654829553" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">单步跳出</text>
+</g>
+<path d="M1337.5,2039.3636363636372 L1882.0,2039.3636363636372" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:14:8">
+<rect x="1025.5" y="2044.181818181819" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="2070.351740056819" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">⌘ ⇧ Y</text>
+<text x="1337.5" y="2071.135529119319" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">切换调试控制台</text>
+</g>
+<rect x="1933.0" y="225.0" width="906.5" height="892.7272727272726" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="1956.0" y="248.0" width="4.0" height="30.0" rx="2.0" fill="#7be0bd"/>
+<text x="1975.0" y="272.302734375" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#7be0bd">09</text>
+<text x="2018.0" y="276.00390625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">编辑、代码行与注释</text>
+<text x="2780.5" y="272.3359375" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">20</text>
+<path d="M1958.0,285.0 L2814.5,285.0" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="vscode:4:0">
+<rect x="1958.0" y="296.8181818181818" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="322.9881036931818" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌘ Z</text>
+<text x="2270.0" y="323.77189275568185" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">撤销</text>
+</g>
+<path d="M2270.0,332.6363636363636 L2814.5,332.6363636363636" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:4:1">
+<rect x="1958.0" y="337.45454545454544" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="363.62446732954544" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌘ ⇧ Z</text>
+<text x="2270.0" y="364.4082563920455" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">重做</text>
+</g>
+<path d="M2270.0,373.27272727272725 L2814.5,373.27272727272725" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:4:2">
+<rect x="1958.0" y="378.09090909090907" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="404.26083096590907" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌘ C</text>
+<text x="2270.0" y="405.0446200284091" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">复制选区或当前行</text>
+</g>
+<path d="M2270.0,413.9090909090909 L2814.5,413.9090909090909" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:4:3">
+<rect x="1958.0" y="418.7272727272727" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="444.8971946022727" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌘ X</text>
+<text x="2270.0" y="445.6809836647727" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">剪切选区或当前行</text>
+</g>
+<path d="M2270.0,454.5454545454545 L2814.5,454.5454545454545" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:4:4">
+<rect x="1958.0" y="459.3636363636363" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="485.5335582386363" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌘ V</text>
+<text x="2270.0" y="486.31734730113635" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">粘贴</text>
+</g>
+<path d="M2270.0,495.18181818181813 L2814.5,495.18181818181813" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:4:5">
+<rect x="1958.0" y="499.99999999999994" width="163.0869140625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="526.169921875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌥ ↑ / ⌥ ↓</text>
+<text x="2270.0" y="526.9537109375" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">上移或下移代码行</text>
+</g>
+<path d="M2270.0,535.8181818181818 L2814.5,535.8181818181818" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:4:6">
+<rect x="1958.0" y="540.6363636363636" width="224.9033203125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="566.8062855113636" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌥ ⇧ ↑ / ⌥ ⇧ ↓</text>
+<text x="2270.0" y="567.5900745738636" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">向上或向下复制代码行</text>
+</g>
+<path d="M2270.0,576.4545454545454 L2814.5,576.4545454545454" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:4:7">
+<rect x="1958.0" y="581.2727272727273" width="69.95947265625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="607.4426491477273" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌘ ↵</text>
+<text x="2270.0" y="608.2264382102272" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">在下方插入空行</text>
+</g>
+<path d="M2270.0,617.090909090909 L2814.5,617.090909090909" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:4:8">
+<rect x="1958.0" y="621.9090909090909" width="100.86767578125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="648.0790127840909" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌘ ⇧ ↵</text>
+<text x="2270.0" y="648.8628018465909" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">在上方插入空行</text>
+</g>
+<path d="M2270.0,657.7272727272726 L2814.5,657.7272727272726" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:4:9">
+<rect x="1958.0" y="662.5454545454545" width="39.05126953125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="688.7153764204545" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⇥</text>
+<text x="2270.0" y="689.4991654829545" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">增加缩进</text>
+</g>
+<path d="M2270.0,698.3636363636363 L2814.5,698.3636363636363" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:4:10">
+<rect x="1958.0" y="703.1818181818181" width="69.95947265625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="729.3517400568181" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⇧ ⇥</text>
+<text x="2270.0" y="730.1355291193181" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">减少缩进</text>
+</g>
+<path d="M2270.0,738.9999999999999 L2814.5,738.9999999999999" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:4:11">
+<rect x="1958.0" y="743.8181818181818" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="769.9881036931818" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌘ /</text>
+<text x="2270.0" y="770.7718927556817" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">切换行注释</text>
+</g>
+<path d="M2270.0,779.6363636363635 L2814.5,779.6363636363635" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:4:12">
+<rect x="1958.0" y="784.4545454545454" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="810.6244673295454" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌥ ⇧ A</text>
+<text x="2270.0" y="811.4082563920454" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">切换块注释</text>
+</g>
+<path d="M2270.0,820.2727272727271 L2814.5,820.2727272727271" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:4:13">
+<rect x="1958.0" y="825.090909090909" width="163.0869140625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="851.260830965909" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌘ K → ⌘ X</text>
+<text x="2270.0" y="852.044620028409" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">删除行尾空白</text>
+</g>
+<path d="M2270.0,860.9090909090908 L2814.5,860.9090909090908" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:4:14">
+<rect x="1958.0" y="865.7272727272726" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="891.8971946022726" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌥ Z</text>
+<text x="2270.0" y="892.6809836647726" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">切换自动换行显示</text>
+</g>
+<path d="M2270.0,901.5454545454544 L2814.5,901.5454545454544" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:4:15">
+<rect x="1958.0" y="906.3636363636363" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="932.5335582386363" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌫</text>
+<text x="2270.0" y="933.3173473011362" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">向前删除字符</text>
+</g>
+<path d="M2270.0,942.181818181818 L2814.5,942.181818181818" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:4:16">
+<rect x="1958.0" y="946.9999999999999" width="85.81640625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="973.1699218749999" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">fn ⌫</text>
+<text x="2270.0" y="973.9537109374999" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">向后删除字符</text>
+</g>
+<path d="M2270.0,982.8181818181816 L2814.5,982.8181818181816" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:4:17">
+<rect x="1958.0" y="987.6363636363635" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1013.8062855113635" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌘ ⌫</text>
+<text x="2270.0" y="1014.5900745738635" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">删除到行首</text>
+</g>
+<path d="M2270.0,1023.4545454545453 L2814.5,1023.4545454545453" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:4:18">
+<rect x="1958.0" y="1028.272727272727" width="116.724609375" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1054.442649147727" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">fn ⌘ ⌫</text>
+<text x="2270.0" y="1055.2264382102271" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">删除到行尾</text>
+</g>
+<path d="M2270.0,1064.090909090909 L2814.5,1064.090909090909" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:4:19">
+<rect x="1958.0" y="1068.9090909090908" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1095.0790127840908" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌃ J</text>
+<text x="2270.0" y="1095.8628018465909" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">合并下一行到当前行</text>
+</g>
+<rect x="1933.0" y="1137.7272727272725" width="906.5" height="364.45454545454544" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="1956.0" y="1160.7272727272725" width="4.0" height="30.0" rx="2.0" fill="#7be0bd"/>
+<text x="1975.0" y="1185.0300071022725" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#7be0bd">10</text>
+<text x="2018.0" y="1188.7311789772725" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">多光标与矩形选区</text>
+<text x="2780.5" y="1185.0632102272725" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">7</text>
+<path d="M1958.0,1197.7272727272725 L2814.5,1197.7272727272725" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="vscode:7:0">
+<rect x="1958.0" y="1209.5454545454543" width="102.51158658364662" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1235.7153764204543" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌥ 单击</text>
+<text x="2270.0" y="1236.4991654829544" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">添加光标</text>
+</g>
+<path d="M2270.0,1245.3636363636363 L2814.5,1245.3636363636363" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:7:1">
+<rect x="1958.0" y="1250.181818181818" width="224.9033203125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1276.351740056818" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌘ ⌥ ↑ / ⌘ ⌥ ↓</text>
+<text x="2270.0" y="1277.135529119318" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">在上方或下方添加光标</text>
+</g>
+<path d="M2270.0,1286.0 L2814.5,1286.0" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:7:2">
+<rect x="1958.0" y="1290.8181818181818" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1316.9881036931818" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌘ D</text>
+<text x="2270.0" y="1317.7718927556818" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">逐个选择相同文本</text>
+</g>
+<path d="M2270.0,1326.6363636363637 L2814.5,1326.6363636363637" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:7:3">
+<rect x="1958.0" y="1331.4545454545455" width="163.0869140625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1357.6244673295455" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌘ K → ⌘ D</text>
+<text x="2270.0" y="1358.4082563920456" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">跳过当前匹配</text>
+</g>
+<path d="M2270.0,1367.2727272727275 L2814.5,1367.2727272727275" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:7:4">
+<rect x="1958.0" y="1372.0909090909092" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1398.2608309659092" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌘ ⇧ L</text>
+<text x="2270.0" y="1399.0446200284093" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">选中全部相同文本</text>
+</g>
+<path d="M2270.0,1407.9090909090912 L2814.5,1407.9090909090912" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:7:5">
+<rect x="1958.0" y="1412.727272727273" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1438.897194602273" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌥ ⇧ I</text>
+<text x="2270.0" y="1439.680983664773" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">在选中各行的行尾添加光标</text>
+</g>
+<path d="M2270.0,1448.545454545455 L2814.5,1448.545454545455" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:7:6">
+<rect x="1958.0" y="1453.3636363636367" width="181.02317316729324" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1479.5335582386367" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌥ ⇧ 拖动鼠标</text>
+<text x="2270.0" y="1480.3173473011368" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">创建矩形选区</text>
+</g>
+<rect x="1933.0" y="1522.181818181818" width="906.5" height="445.7272727272727" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="1956.0" y="1545.181818181818" width="4.0" height="30.0" rx="2.0" fill="#7be0bd"/>
+<text x="1975.0" y="1569.484552556818" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#7be0bd">11</text>
+<text x="2018.0" y="1573.185724431818" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">补全、格式化、重构与定义</text>
+<text x="2780.5" y="1569.517755681818" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">9</text>
+<path d="M1958.0,1582.181818181818 L2814.5,1582.181818181818" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="vscode:8:0">
+<rect x="1958.0" y="1593.9999999999998" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1620.1699218749998" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌥ ⇧ F</text>
+<text x="2270.0" y="1620.9537109374999" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">格式化整个文档</text>
+</g>
+<path d="M2270.0,1629.8181818181818 L2814.5,1629.8181818181818" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:8:1">
+<rect x="1958.0" y="1634.6363636363635" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1660.8062855113635" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">F12</text>
+<text x="2270.0" y="1661.5900745738636" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">跳到定义</text>
+</g>
+<path d="M2270.0,1670.4545454545455 L2814.5,1670.4545454545455" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:8:2">
+<rect x="1958.0" y="1675.2727272727273" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1701.4426491477273" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌥ F12</text>
+<text x="2270.0" y="1702.2264382102273" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">预览定义</text>
+</g>
+<path d="M2270.0,1711.0909090909092 L2814.5,1711.0909090909092" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:8:3">
+<rect x="1958.0" y="1715.909090909091" width="163.0869140625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1742.079012784091" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌘ K → F12</text>
+<text x="2270.0" y="1742.862801846591" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">在旁边打开定义</text>
+</g>
+<path d="M2270.0,1751.727272727273 L2814.5,1751.727272727273" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:8:4">
+<rect x="1958.0" y="1756.5454545454547" width="150.11497004229324" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1782.7153764204547" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌘ 单击符号</text>
+<text x="2270.0" y="1783.4991654829548" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">跳到定义</text>
+</g>
+<path d="M2270.0,1792.3636363636367 L2814.5,1792.3636363636367" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:8:5">
+<rect x="1958.0" y="1797.1818181818185" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1823.3517400568185" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⇧ F12</text>
+<text x="2270.0" y="1824.1355291193186" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">查看引用</text>
+</g>
+<path d="M2270.0,1833.0000000000005 L2814.5,1833.0000000000005" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:8:6">
+<rect x="1958.0" y="1837.8181818181822" width="54.908203125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1863.9881036931822" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">F2</text>
+<text x="2270.0" y="1864.7718927556823" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">重命名符号</text>
+</g>
+<path d="M2270.0,1873.6363636363642 L2814.5,1873.6363636363642" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:8:7">
+<rect x="1958.0" y="1878.454545454546" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1904.624467329546" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌘ .</text>
+<text x="2270.0" y="1905.408256392046" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">打开快速修复或重构</text>
+</g>
+<path d="M2270.0,1914.272727272728 L2814.5,1914.272727272728" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:8:8">
+<rect x="1958.0" y="1919.0909090909097" width="132.1787109375" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1945.2608309659097" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌘ K → M</text>
+<text x="2270.0" y="1946.0446200284098" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">切换语言模式</text>
+</g>
+<rect x="2865.5" y="225.0" width="906.5" height="608.2727272727273" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="2888.5" y="248.0" width="4.0" height="30.0" rx="2.0" fill="#ffc77a"/>
+<text x="2907.5" y="272.302734375" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#ffc77a">12</text>
+<text x="2950.5" y="276.00390625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">光标移动与文本选择</text>
+<text x="3713.0" y="272.3359375" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">13</text>
+<path d="M2890.5,285.0 L3747.0,285.0" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="vscode:6:0">
+<rect x="2890.5" y="296.8181818181818" width="163.0869140625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="322.9881036931818" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">⌘ ↑ / ⌘ ↓</text>
+<text x="3202.5" y="323.77189275568185" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">移到文件开头或结尾</text>
+</g>
+<path d="M3202.5,332.6363636363636 L3747.0,332.6363636363636" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:6:1">
+<rect x="2890.5" y="337.45454545454544" width="163.0869140625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="363.62446732954544" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">⇧ ←/→/↑/↓</text>
+<text x="3202.5" y="364.4082563920455" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">按字符或行扩展选区</text>
+</g>
+<path d="M3202.5,373.27272727272725 L3747.0,373.27272727272725" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:6:2">
+<rect x="2890.5" y="378.09090909090907" width="224.9033203125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="404.26083096590907" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">⌥ ⇧ ← / ⌥ ⇧ →</text>
+<text x="3202.5" y="405.0446200284091" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">按单词扩展选区</text>
+</g>
+<path d="M3202.5,413.9090909090909 L3747.0,413.9090909090909" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:6:3">
+<rect x="2890.5" y="418.7272727272727" width="224.9033203125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="444.8971946022727" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">⌘ ⇧ ← / ⌘ ⇧ →</text>
+<text x="3202.5" y="445.6809836647727" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">选择到行首或行尾</text>
+</g>
+<path d="M3202.5,454.5454545454545 L3747.0,454.5454545454545" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:6:4">
+<rect x="2890.5" y="459.3636363636363" width="224.9033203125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="485.5335582386363" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">⌘ ⇧ ↑ / ⌘ ⇧ ↓</text>
+<text x="3202.5" y="486.31734730113635" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">选择到文件开头或结尾</text>
+</g>
+<path d="M3202.5,495.18181818181813 L3747.0,495.18181818181813" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:6:5">
+<rect x="2890.5" y="499.99999999999994" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="526.169921875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">⌘ A</text>
+<text x="3202.5" y="526.9537109375" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">全选</text>
+</g>
+<path d="M3202.5,535.8181818181818 L3747.0,535.8181818181818" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:6:6">
+<rect x="2890.5" y="540.6363636363636" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="566.8062855113636" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">⌘ L</text>
+<text x="3202.5" y="567.5900745738636" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">选择当前行</text>
+</g>
+<path d="M3202.5,576.4545454545454 L3747.0,576.4545454545454" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:6:7">
+<rect x="2890.5" y="581.2727272727273" width="132.1787109375" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="607.4426491477273" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">⌘ ⌃ ⇧ →</text>
+<text x="3202.5" y="608.2264382102272" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">智能扩大选区</text>
+</g>
+<path d="M3202.5,617.090909090909 L3747.0,617.090909090909" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:6:8">
+<rect x="2890.5" y="621.9090909090909" width="132.1787109375" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="648.0790127840909" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">⌘ ⌃ ⇧ ←</text>
+<text x="3202.5" y="648.8628018465909" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">智能缩小选区</text>
+</g>
+<path d="M3202.5,657.7272727272726 L3747.0,657.7272727272726" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:6:9">
+<rect x="2890.5" y="662.5454545454545" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="688.7153764204545" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">⌘ ⇧ \</text>
+<text x="3202.5" y="689.4991654829545" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">跳到匹配的括号</text>
+</g>
+<path d="M3202.5,698.3636363636363 L3747.0,698.3636363636363" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:6:10">
+<rect x="2890.5" y="703.1818181818181" width="224.9033203125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="729.3517400568181" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">← / → / ↑ / ↓</text>
+<text x="3202.5" y="730.1355291193181" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">按字符或行移动光标</text>
+</g>
+<path d="M3202.5,738.9999999999999 L3747.0,738.9999999999999" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:6:11">
+<rect x="2890.5" y="743.8181818181818" width="193.9951171875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="769.9881036931818" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">PgUp / PgDn</text>
+<text x="3202.5" y="770.7718927556817" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">向上或向下移动一页</text>
+</g>
+<path d="M3202.5,779.6363636363635 L3747.0,779.6363636363635" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:6:12">
+<rect x="2890.5" y="784.4545454545454" width="163.0869140625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="810.6244673295454" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">⌃ A / ⌃ E</text>
+<text x="3202.5" y="811.4082563920454" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">移到逻辑行首或行尾</text>
+</g>
+<rect x="2865.5" y="853.2727272727273" width="906.5" height="161.27272727272728" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="2888.5" y="876.2727272727273" width="4.0" height="30.0" rx="2.0" fill="#ffc77a"/>
+<text x="2907.5" y="900.5754616477273" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#ffc77a">13</text>
+<text x="2950.5" y="904.2766335227273" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">代码折叠与视口滚动</text>
+<text x="3713.0" y="900.6086647727273" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">2</text>
+<path d="M2890.5,913.2727272727273 L3747.0,913.2727272727273" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="vscode:9:0">
+<rect x="2890.5" y="925.0909090909091" width="163.0869140625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="951.2608309659091" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">⌘ K → ⌘ 0</text>
+<text x="3202.5" y="952.0446200284091" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">折叠全部区域</text>
+</g>
+<path d="M3202.5,960.9090909090909 L3747.0,960.9090909090909" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:9:1">
+<rect x="2890.5" y="965.7272727272727" width="163.0869140625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="991.8971946022727" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">⌘ K → ⌘ J</text>
+<text x="3202.5" y="992.6809836647727" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">展开全部区域</text>
+</g>
+<rect x="2865.5" y="1034.5454545454545" width="906.5" height="370.8181818181818" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="2888.5" y="1057.5454545454545" width="4.0" height="30.0" rx="2.0" fill="#ffc77a"/>
+<text x="2907.5" y="1081.8481889204545" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#ffc77a">14</text>
+<text x="2950.5" y="1085.5493607954545" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">集成终端：管理</text>
+<text x="3713.0" y="1081.8813920454545" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">6</text>
+<path d="M2890.5,1094.5454545454545 L3747.0,1094.5454545454545" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="vscode:12:0">
+<rect x="2890.5" y="1106.3636363636363" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1132.5335582386363" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">⌃ `</text>
+<text x="3202.5" y="1133.3173473011364" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">显示或隐藏终端</text>
+</g>
+<path d="M3202.5,1142.1818181818182 L3747.0,1142.1818181818182" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:12:1">
+<rect x="2890.5" y="1147.0" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1173.169921875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">⌃ ⇧ `</text>
+<text x="3202.5" y="1173.9537109375" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">新建终端</text>
+</g>
+<path d="M3202.5,1182.818181818182 L3747.0,1182.818181818182" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:12:2">
+<rect x="2890.5" y="1187.6363636363637" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1213.8062855113637" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">⌘ W</text>
+<text x="3202.5" y="1214.5900745738638" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">关闭当前终端</text>
+</g>
+<path d="M3202.5,1223.4545454545457 L3747.0,1223.4545454545457" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:12:3">
+<rect x="2890.5" y="1228.2727272727275" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1254.4426491477275" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">⌘ T</text>
+<text x="3202.5" y="1255.2264382102276" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">新建终端标签</text>
+</g>
+<path d="M3202.5,1264.0909090909095 L3747.0,1264.0909090909095" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:12:4">
+<rect x="2890.5" y="1268.9090909090912" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1295.0790127840912" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">⌘ D</text>
+<text x="3202.5" y="1295.8628018465913" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">分屏当前终端</text>
+</g>
+<path d="M3202.5,1304.7272727272732 L3747.0,1304.7272727272732" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:12:5">
+<rect x="2890.5" y="1309.545454545455" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1335.715376420455" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">⌘ 1–9</text>
+<text x="3202.5" y="1336.499165482955" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">切换终端标签</text>
+</g>
+<path d="M2890.5,1351.363636363637 L3747.0,1351.363636363637" stroke="#28364a" stroke-width="1.0"/>
+<text x="2890.5" y="1382.633167613637" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="22.0" font-weight="400" fill="#ffc77a">·</text>
+<text x="2909.5" y="1382.666370738637" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="21.0" font-weight="400" fill="#8aa0bc">⌘W / T / D / 数字：需底部终端焦点</text>
+<rect x="2865.5" y="1425.3636363636363" width="906.5" height="452.09090909090907" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="2888.5" y="1448.3636363636363" width="4.0" height="30.0" rx="2.0" fill="#ffc77a"/>
+<text x="2907.5" y="1472.6663707386363" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#ffc77a">15</text>
+<text x="2950.5" y="1476.3675426136363" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">集成终端：操作</text>
+<text x="3713.0" y="1472.6995738636363" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">8</text>
+<path d="M2890.5,1485.3636363636363 L3747.0,1485.3636363636363" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="vscode:13:0">
+<rect x="2890.5" y="1497.181818181818" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1523.351740056818" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">⌘ C</text>
+<text x="3202.5" y="1524.135529119318" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">复制选中的终端文字</text>
+</g>
+<path d="M3202.5,1533.0 L3747.0,1533.0" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:13:1">
+<rect x="2890.5" y="1537.8181818181818" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1563.9881036931818" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">⌘ V</text>
+<text x="3202.5" y="1564.7718927556818" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">粘贴到终端</text>
+</g>
+<path d="M3202.5,1573.6363636363637 L3747.0,1573.6363636363637" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:13:2">
+<rect x="2890.5" y="1578.4545454545455" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1604.6244673295455" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">⌘ F</text>
+<text x="3202.5" y="1605.4082563920456" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">搜索终端输出</text>
+</g>
+<path d="M3202.5,1614.2727272727275 L3747.0,1614.2727272727275" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:13:3">
+<rect x="2890.5" y="1619.0909090909092" width="163.0869140625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1645.2608309659092" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">⌘ ↑ / ⌘ ↓</text>
+<text x="3202.5" y="1646.0446200284093" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">跳到上一条或下一条命令</text>
+</g>
+<path d="M3202.5,1654.9090909090912 L3747.0,1654.9090909090912" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:13:4">
+<rect x="2890.5" y="1659.727272727273" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1685.897194602273" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">⌃ C</text>
+<text x="3202.5" y="1686.680983664773" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">中断前台进程</text>
+</g>
+<path d="M3202.5,1695.545454545455 L3747.0,1695.545454545455" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:13:5">
+<rect x="2890.5" y="1700.3636363636367" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1726.5335582386367" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">⌃ D</text>
+<text x="3202.5" y="1727.3173473011368" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">发送 EOF</text>
+</g>
+<path d="M3202.5,1736.1818181818187 L3747.0,1736.1818181818187" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:13:6">
+<rect x="2890.5" y="1741.0000000000005" width="54.908203125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1767.1699218750005" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">F3</text>
+<text x="3202.5" y="1767.9537109375005" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">下一个终端查找匹配</text>
+</g>
+<path d="M3202.5,1776.8181818181824 L3747.0,1776.8181818181824" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:13:7">
+<rect x="2890.5" y="1781.6363636363642" width="85.81640625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1807.8062855113642" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">⇧ F3</text>
+<text x="3202.5" y="1808.5900745738643" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">上一个终端查找匹配</text>
+</g>
+<path d="M2890.5,1823.4545454545462 L3747.0,1823.4545454545462" stroke="#28364a" stroke-width="1.0"/>
+<text x="2890.5" y="1854.7240767045462" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="22.0" font-weight="400" fill="#ffc77a">·</text>
+<text x="2909.5" y="1854.7572798295462" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="21.0" font-weight="400" fill="#8aa0bc">⌘↑/↓：需关闭屏幕阅读器模式</text>
+<rect x="2865.5" y="1897.4545454545453" width="906.5" height="161.27272727272728" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="2888.5" y="1920.4545454545453" width="4.0" height="30.0" rx="2.0" fill="#ffc77a"/>
+<text x="2907.5" y="1944.7572798295453" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#ffc77a">16</text>
+<text x="2950.5" y="1948.4584517045453" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">Markdown 预览</text>
+<text x="3713.0" y="1944.7904829545453" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">2</text>
+<path d="M2890.5,1957.4545454545453 L3747.0,1957.4545454545453" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="vscode:15:0">
+<rect x="2890.5" y="1969.272727272727" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1995.442649147727" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">⌘ ⇧ V</text>
+<text x="3202.5" y="1996.2264382102271" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">打开 Markdown 预览</text>
+</g>
+<path d="M3202.5,2005.090909090909 L3747.0,2005.090909090909" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="vscode:15:1">
+<rect x="2890.5" y="2009.9090909090908" width="132.1787109375" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="2036.0790127840908" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">⌘ K → V</text>
+<text x="3202.5" y="2036.8628018465909" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="28.5" font-weight="400" fill="#cad7e8">在侧边打开 Markdown 预览</text>
+</g>
+</svg>

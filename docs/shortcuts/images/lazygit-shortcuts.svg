@@ -1,0 +1,1665 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3840" height="4055" viewBox="0 0 3840 4055">
+<rect x="0.0" y="0.0" width="3840.0" height="4055.0" rx="0.0" fill="#090f1b"/>
+<path d="M0.0,0.0 L0.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M64.0,0.0 L64.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M128.0,0.0 L128.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M192.0,0.0 L192.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M256.0,0.0 L256.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M320.0,0.0 L320.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M384.0,0.0 L384.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M448.0,0.0 L448.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M512.0,0.0 L512.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M576.0,0.0 L576.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M640.0,0.0 L640.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M704.0,0.0 L704.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M768.0,0.0 L768.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M832.0,0.0 L832.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M896.0,0.0 L896.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M960.0,0.0 L960.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1024.0,0.0 L1024.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1088.0,0.0 L1088.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1152.0,0.0 L1152.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1216.0,0.0 L1216.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1280.0,0.0 L1280.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1344.0,0.0 L1344.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1408.0,0.0 L1408.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1472.0,0.0 L1472.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1536.0,0.0 L1536.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1600.0,0.0 L1600.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1664.0,0.0 L1664.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1728.0,0.0 L1728.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1792.0,0.0 L1792.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1856.0,0.0 L1856.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1920.0,0.0 L1920.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1984.0,0.0 L1984.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M2048.0,0.0 L2048.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M2112.0,0.0 L2112.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M2176.0,0.0 L2176.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M2240.0,0.0 L2240.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M2304.0,0.0 L2304.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M2368.0,0.0 L2368.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M2432.0,0.0 L2432.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M2496.0,0.0 L2496.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M2560.0,0.0 L2560.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M2624.0,0.0 L2624.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M2688.0,0.0 L2688.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M2752.0,0.0 L2752.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M2816.0,0.0 L2816.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M2880.0,0.0 L2880.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M2944.0,0.0 L2944.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M3008.0,0.0 L3008.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M3072.0,0.0 L3072.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M3136.0,0.0 L3136.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M3200.0,0.0 L3200.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M3264.0,0.0 L3264.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M3328.0,0.0 L3328.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M3392.0,0.0 L3392.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M3456.0,0.0 L3456.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M3520.0,0.0 L3520.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M3584.0,0.0 L3584.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M3648.0,0.0 L3648.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M3712.0,0.0 L3712.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M3776.0,0.0 L3776.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M3840.0,0.0 L3840.0,4055.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,0.0 L3840.0,0.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,64.0 L3840.0,64.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,128.0 L3840.0,128.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,192.0 L3840.0,192.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,256.0 L3840.0,256.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,320.0 L3840.0,320.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,384.0 L3840.0,384.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,448.0 L3840.0,448.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,512.0 L3840.0,512.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,576.0 L3840.0,576.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,640.0 L3840.0,640.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,704.0 L3840.0,704.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,768.0 L3840.0,768.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,832.0 L3840.0,832.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,896.0 L3840.0,896.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,960.0 L3840.0,960.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1024.0 L3840.0,1024.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1088.0 L3840.0,1088.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1152.0 L3840.0,1152.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1216.0 L3840.0,1216.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1280.0 L3840.0,1280.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1344.0 L3840.0,1344.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1408.0 L3840.0,1408.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1472.0 L3840.0,1472.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1536.0 L3840.0,1536.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1600.0 L3840.0,1600.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1664.0 L3840.0,1664.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1728.0 L3840.0,1728.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1792.0 L3840.0,1792.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1856.0 L3840.0,1856.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1920.0 L3840.0,1920.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1984.0 L3840.0,1984.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,2048.0 L3840.0,2048.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,2112.0 L3840.0,2112.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,2176.0 L3840.0,2176.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,2240.0 L3840.0,2240.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,2304.0 L3840.0,2304.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,2368.0 L3840.0,2368.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,2432.0 L3840.0,2432.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,2496.0 L3840.0,2496.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,2560.0 L3840.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,2624.0 L3840.0,2624.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,2688.0 L3840.0,2688.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,2752.0 L3840.0,2752.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,2816.0 L3840.0,2816.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,2880.0 L3840.0,2880.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,2944.0 L3840.0,2944.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,3008.0 L3840.0,3008.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,3072.0 L3840.0,3072.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,3136.0 L3840.0,3136.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,3200.0 L3840.0,3200.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,3264.0 L3840.0,3264.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,3328.0 L3840.0,3328.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,3392.0 L3840.0,3392.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,3456.0 L3840.0,3456.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,3520.0 L3840.0,3520.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,3584.0 L3840.0,3584.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,3648.0 L3840.0,3648.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,3712.0 L3840.0,3712.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,3776.0 L3840.0,3776.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,3840.0 L3840.0,3840.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,3904.0 L3840.0,3904.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,3968.0 L3840.0,3968.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,4032.0 L3840.0,4032.0" stroke="#101829" stroke-width="1.0"/>
+<rect x="68.0" y="47.0" width="8.0" height="100.0" rx="4.0" fill="#53d8f8"/>
+<text x="96.0" y="132.14453125" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="86.0" font-weight="600" fill="#f2f6fc">Lazygit</text>
+<text x="414.9931640625" y="124.505859375" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="45.0" font-weight="400" fill="#b5c4da">快捷键速查</text>
+<text x="68.0" y="192.169921875" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="25.0" font-weight="400" fill="#a6b7cf">⌘ Command    ⌥ Option    ⌃ Control    ⇧ Shift    ⇥ Tab    ↵ Enter    ⌫ Backspace</text>
+<path d="M68.0,209.0 L3772.0,209.0" stroke="#26354b" stroke-width="1.0"/>
+<rect x="68.0" y="225.0" width="906.5" height="874.0000000000001" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="91.0" y="248.0" width="4.0" height="30.0" rx="2.0" fill="#53d8f8"/>
+<text x="110.0" y="272.302734375" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#53d8f8">01</text>
+<text x="153.0" y="276.00390625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">面板导航与列表移动</text>
+<text x="915.5" y="272.3359375" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">17</text>
+<path d="M93.0,285.0 L949.5,285.0" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="lazygit:0:0">
+<rect x="93.0" y="299.8529411764706" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="326.0228630514706" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">1 … 5</text>
+<text x="308.0" y="328.6406364889706" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">聚焦对应的左侧面板</text>
+</g>
+<path d="M308.0,338.70588235294116 L949.5,338.70588235294116" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:0:1">
+<rect x="93.0" y="346.55882352941177" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="372.72874540441177" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">0</text>
+<text x="308.0" y="375.34651884191175" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">聚焦主 diff/详情面板</text>
+</g>
+<path d="M308.0,385.4117647058823 L949.5,385.4117647058823" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:0:2">
+<rect x="93.0" y="393.2647058823529" width="39.05126953125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="419.4346277573529" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⇥</text>
+<text x="308.0" y="422.0524011948529" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">聚焦下一个侧边面板</text>
+</g>
+<path d="M308.0,432.1176470588235 L949.5,432.1176470588235" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:0:3">
+<rect x="93.0" y="439.9705882352941" width="69.95947265625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="466.1405101102941" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⇧ ⇥</text>
+<text x="308.0" y="468.75828354779406" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">聚焦上一个侧边面板</text>
+</g>
+<path d="M308.0,478.82352941176464 L949.5,478.82352941176464" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:0:4">
+<rect x="93.0" y="486.67647058823525" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="512.8463924632352" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">k</text>
+<text x="308.0" y="515.4641659007352" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">选择上一项</text>
+</g>
+<path d="M308.0,525.5294117647059 L949.5,525.5294117647059" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:0:5">
+<rect x="93.0" y="533.3823529411765" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="559.5522748161765" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">j</text>
+<text x="308.0" y="562.1700482536764" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">选择下一项</text>
+</g>
+<path d="M308.0,572.2352941176471 L949.5,572.2352941176471" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:0:6">
+<rect x="93.0" y="580.0882352941177" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="606.2581571691177" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">,</text>
+<text x="308.0" y="608.8759306066177" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">列表向上翻一页</text>
+</g>
+<path d="M308.0,618.9411764705883 L949.5,618.9411764705883" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:0:7">
+<rect x="93.0" y="626.7941176470589" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="652.9640395220589" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">.</text>
+<text x="308.0" y="655.5818129595589" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">列表向下翻一页</text>
+</g>
+<path d="M308.0,665.6470588235295 L949.5,665.6470588235295" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:0:8">
+<rect x="93.0" y="673.5000000000001" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="699.6699218750001" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">&lt;</text>
+<text x="308.0" y="702.2876953125001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">跳到列表顶部</text>
+</g>
+<path d="M308.0,712.3529411764707 L949.5,712.3529411764707" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:0:9">
+<rect x="93.0" y="720.2058823529413" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="746.3758042279413" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">&gt;</text>
+<text x="308.0" y="748.9935776654413" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">跳到列表底部</text>
+</g>
+<path d="M308.0,759.0588235294119 L949.5,759.0588235294119" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:0:10">
+<rect x="93.0" y="766.9117647058825" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="793.0816865808825" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">H</text>
+<text x="308.0" y="795.6994600183825" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">横向向左滚动</text>
+</g>
+<path d="M308.0,805.7647058823532 L949.5,805.7647058823532" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:0:11">
+<rect x="93.0" y="813.6176470588238" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="839.7875689338238" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">L</text>
+<text x="308.0" y="842.4053423713237" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">横向向右滚动</text>
+</g>
+<path d="M308.0,852.4705882352944 L949.5,852.4705882352944" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:0:12">
+<rect x="93.0" y="860.323529411765" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="886.493451286765" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">[</text>
+<text x="308.0" y="889.111224724265" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">切到当前面板的前一个标签</text>
+</g>
+<path d="M308.0,899.1764705882356 L949.5,899.1764705882356" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:0:13">
+<rect x="93.0" y="907.0294117647062" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="933.1993336397062" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">]</text>
+<text x="308.0" y="935.8171070772062" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">切到当前面板的下一个标签</text>
+</g>
+<path d="M308.0,945.8823529411768 L949.5,945.8823529411768" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:0:14">
+<rect x="93.0" y="953.7352941176474" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="979.9052159926474" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">v</text>
+<text x="308.0" y="982.5229894301474" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">开启/关闭连续范围选择</text>
+</g>
+<path d="M308.0,992.588235294118 L949.5,992.588235294118" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:0:15">
+<rect x="93.0" y="1000.4411764705886" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1026.6110983455887" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⇧ ↓</text>
+<text x="308.0" y="1029.2288717830886" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">向下扩展范围选择</text>
+</g>
+<path d="M308.0,1039.2941176470592 L949.5,1039.2941176470592" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:0:16">
+<rect x="93.0" y="1047.1470588235297" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1073.3169806985297" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⇧ ↑</text>
+<text x="308.0" y="1075.9347541360298" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">向上扩展范围选择</text>
+</g>
+<rect x="68.0" y="1119.0" width="906.5" height="360.235294117647" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="91.0" y="1142.0" width="4.0" height="30.0" rx="2.0" fill="#53d8f8"/>
+<text x="110.0" y="1166.302734375" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#53d8f8">02</text>
+<text x="153.0" y="1170.00390625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">搜索、过滤与比较</text>
+<text x="915.5" y="1166.3359375" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">6</text>
+<path d="M93.0,1179.0 L949.5,1179.0" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="lazygit:1:0">
+<rect x="93.0" y="1193.8529411764705" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1220.0228630514705" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">/</text>
+<text x="308.0" y="1222.6406364889706" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">搜索当前列表 / diff</text>
+</g>
+<path d="M308.0,1232.7058823529412 L949.5,1232.7058823529412" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:1:1">
+<rect x="93.0" y="1240.5588235294117" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1266.7287454044117" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">n</text>
+<text x="308.0" y="1269.3465188419118" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">当前搜索状态：下一个匹配</text>
+</g>
+<path d="M308.0,1279.4117647058824 L949.5,1279.4117647058824" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:1:2">
+<rect x="93.0" y="1287.264705882353" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1313.434627757353" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">N</text>
+<text x="308.0" y="1316.052401194853" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">当前搜索状态：上一个匹配</text>
+</g>
+<path d="M308.0,1326.1176470588236 L949.5,1326.1176470588236" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:1:3">
+<rect x="93.0" y="1333.9705882352941" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1360.1405101102941" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌃ S</text>
+<text x="308.0" y="1362.7582835477942" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">打开提交日志过滤选项</text>
+</g>
+<path d="M308.0,1372.8235294117649 L949.5,1372.8235294117649" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:1:4">
+<rect x="93.0" y="1380.6764705882354" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1406.8463924632354" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌃ E</text>
+<text x="308.0" y="1409.4641659007355" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">打开 diff 比较选项</text>
+</g>
+<path d="M308.0,1419.529411764706 L949.5,1419.529411764706" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:1:5">
+<rect x="93.0" y="1427.3823529411766" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1453.5522748161766" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌃ G</text>
+<text x="308.0" y="1456.1700482536767" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">选择文件并跳到对应 diff</text>
+</g>
+<rect x="68.0" y="1499.235294117647" width="906.5" height="593.7647058823528" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="91.0" y="1522.235294117647" width="4.0" height="30.0" rx="2.0" fill="#53d8f8"/>
+<text x="110.0" y="1546.538028492647" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#53d8f8">03</text>
+<text x="153.0" y="1550.239200367647" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">全局帮助、退出、刷新与布局</text>
+<text x="915.5" y="1546.571231617647" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">11</text>
+<path d="M93.0,1559.235294117647 L949.5,1559.235294117647" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="lazygit:2:0">
+<rect x="93.0" y="1574.0882352941176" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1600.2581571691176" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">?</text>
+<text x="308.0" y="1602.8759306066177" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">快捷键菜单</text>
+</g>
+<path d="M308.0,1612.9411764705883 L949.5,1612.9411764705883" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:2:1">
+<rect x="93.0" y="1620.7941176470588" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1646.9640395220588" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">q</text>
+<text x="308.0" y="1649.5818129595589" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">退出</text>
+</g>
+<path d="M308.0,1659.6470588235295 L949.5,1659.6470588235295" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:2:2">
+<rect x="93.0" y="1667.5" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1693.669921875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">Q</text>
+<text x="308.0" y="1696.2876953125" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">退出并保持 shell 原目录</text>
+</g>
+<path d="M308.0,1706.3529411764707 L949.5,1706.3529411764707" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:2:3">
+<rect x="93.0" y="1714.2058823529412" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1740.3758042279412" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌃ Z</text>
+<text x="308.0" y="1742.9935776654413" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">暂停并回到 shell（fg 恢复）</text>
+</g>
+<path d="M308.0,1753.058823529412 L949.5,1753.058823529412" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:2:4">
+<rect x="93.0" y="1760.9117647058824" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1787.0816865808824" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">R</text>
+<text x="308.0" y="1789.6994600183825" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">刷新 Git 状态和面板</text>
+</g>
+<path d="M308.0,1799.7647058823532 L949.5,1799.7647058823532" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:2:5">
+<rect x="93.0" y="1807.6176470588236" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1833.7875689338236" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌃ R</text>
+<text x="308.0" y="1836.4053423713237" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">打开最近仓库列表</text>
+</g>
+<path d="M308.0,1846.4705882352944 L949.5,1846.4705882352944" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:2:6">
+<rect x="93.0" y="1854.3235294117649" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1880.4934512867649" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">+</text>
+<text x="308.0" y="1883.111224724265" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">向前切换屏幕显示模式</text>
+</g>
+<path d="M308.0,1893.1764705882356 L949.5,1893.1764705882356" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:2:7">
+<rect x="93.0" y="1901.029411764706" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1927.199333639706" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">_</text>
+<text x="308.0" y="1929.8171070772062" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">向后切换屏幕显示模式</text>
+</g>
+<path d="M308.0,1939.8823529411768 L949.5,1939.8823529411768" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:2:8">
+<rect x="93.0" y="1947.7352941176473" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1973.9052159926473" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">:</text>
+<text x="308.0" y="1976.5229894301474" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">输入并执行 shell 命令</text>
+</g>
+<path d="M308.0,1986.588235294118 L949.5,1986.588235294118" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:2:9">
+<rect x="93.0" y="1994.4411764705885" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="2020.6110983455885" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">@</text>
+<text x="308.0" y="2023.2288717830886" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">打开命令日志选项</text>
+</g>
+<path d="M308.0,2033.2941176470592 L949.5,2033.2941176470592" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:2:10">
+<rect x="93.0" y="2041.1470588235297" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="2067.3169806985297" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌥ ⇧ C</text>
+<text x="308.0" y="2069.93475413603" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">编辑 Lazygit 配置</text>
+</g>
+<rect x="1000.5" y="225.0" width="906.5" height="266.82352941176464" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="1023.5" y="248.0" width="4.0" height="30.0" rx="2.0" fill="#b7a1ff"/>
+<text x="1042.5" y="272.302734375" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#b7a1ff">04</text>
+<text x="1085.5" y="276.00390625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">远程同步与历史撤销</text>
+<text x="1848.0" y="272.3359375" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">4</text>
+<path d="M1025.5,285.0 L1882.0,285.0" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="lazygit:3:0">
+<rect x="1025.5" y="299.8529411764706" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="326.0228630514706" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">P</text>
+<text x="1240.5" y="328.6406364889706" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">push 当前分支到 upstream</text>
+</g>
+<path d="M1240.5,338.70588235294116 L1882.0,338.70588235294116" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:3:1">
+<rect x="1025.5" y="346.55882352941177" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="372.72874540441177" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">p</text>
+<text x="1240.5" y="375.34651884191175" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">pull 当前分支</text>
+</g>
+<path d="M1240.5,385.4117647058823 L1882.0,385.4117647058823" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:3:2">
+<rect x="1025.5" y="393.2647058823529" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="419.4346277573529" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">z</text>
+<text x="1240.5" y="422.0524011948529" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">撤销可恢复的 Git 操作</text>
+</g>
+<path d="M1240.5,432.1176470588235 L1882.0,432.1176470588235" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:3:3">
+<rect x="1025.5" y="439.9705882352941" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="466.1405101102941" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">Z</text>
+<text x="1240.5" y="468.75828354779406" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">重做 Git 操作</text>
+</g>
+<rect x="1000.5" y="511.82352941176464" width="906.5" height="313.52941176470586" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="1023.5" y="534.8235294117646" width="4.0" height="30.0" rx="2.0" fill="#b7a1ff"/>
+<text x="1042.5" y="559.1262637867646" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#b7a1ff">05</text>
+<text x="1085.5" y="562.8274356617646" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">状态面板</text>
+<text x="1848.0" y="559.1594669117646" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">5</text>
+<path d="M1025.5,571.8235294117646 L1882.0,571.8235294117646" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="lazygit:4:0">
+<rect x="1025.5" y="586.6764705882352" width="39.05126953125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="612.8463924632352" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">↵</text>
+<text x="1240.5" y="615.4641659007352" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">打开最近仓库列表并切换仓库</text>
+</g>
+<path d="M1240.5,625.5294117647059 L1882.0,625.5294117647059" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:4:1">
+<rect x="1025.5" y="633.3823529411765" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="659.5522748161765" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">a</text>
+<text x="1240.5" y="662.1700482536764" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">显示/循环全部分支日志视图</text>
+</g>
+<path d="M1240.5,672.2352941176471 L1882.0,672.2352941176471" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:4:2">
+<rect x="1025.5" y="680.0882352941177" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="706.2581571691177" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">A</text>
+<text x="1240.5" y="708.8759306066177" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">反向循环全部分支日志视图</text>
+</g>
+<path d="M1240.5,718.9411764705883 L1882.0,718.9411764705883" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:4:3">
+<rect x="1025.5" y="726.7941176470589" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="752.9640395220589" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">e</text>
+<text x="1240.5" y="755.5818129595589" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">在外部编辑器打开配置文件</text>
+</g>
+<path d="M1240.5,765.6470588235295 L1882.0,765.6470588235295" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:4:4">
+<rect x="1025.5" y="773.5000000000001" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="799.6699218750001" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">u</text>
+<text x="1240.5" y="802.2876953125001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">检查 Lazygit 更新</text>
+</g>
+<rect x="1000.5" y="845.3529411764705" width="906.5" height="1014.1176470588238" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="1023.5" y="868.3529411764705" width="4.0" height="30.0" rx="2.0" fill="#b7a1ff"/>
+<text x="1042.5" y="892.6556755514705" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#b7a1ff">06</text>
+<text x="1085.5" y="896.3568474264705" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">文件面板：暂存、查看与管理</text>
+<text x="1848.0" y="892.6888786764705" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">20</text>
+<path d="M1025.5,905.3529411764705 L1882.0,905.3529411764705" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="lazygit:5:0">
+<rect x="1025.5" y="920.2058823529411" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="946.3758042279411" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">Space</text>
+<text x="1240.5" y="948.9935776654411" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">暂存 / 取消暂存当前文件</text>
+</g>
+<path d="M1240.5,959.0588235294117 L1882.0,959.0588235294117" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:5:1">
+<rect x="1025.5" y="966.9117647058823" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="993.0816865808823" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">a</text>
+<text x="1240.5" y="995.6994600183823" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">暂存 / 取消暂存全部文件</text>
+</g>
+<path d="M1240.5,1005.7647058823529 L1882.0,1005.7647058823529" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:5:2">
+<rect x="1025.5" y="1013.6176470588235" width="39.05126953125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1039.7875689338234" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">↵</text>
+<text x="1240.5" y="1042.4053423713235" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">进入文件 diff / 折叠展开目录</text>
+</g>
+<path d="M1240.5,1052.4705882352941 L1882.0,1052.4705882352941" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:5:3">
+<rect x="1025.5" y="1060.3235294117646" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1086.4934512867646" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">e</text>
+<text x="1240.5" y="1089.1112247242647" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">用外部编辑器编辑文件</text>
+</g>
+<path d="M1240.5,1099.1764705882354 L1882.0,1099.1764705882354" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:5:4">
+<rect x="1025.5" y="1107.0294117647059" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1133.1993336397059" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">o</text>
+<text x="1240.5" y="1135.817107077206" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">用默认应用打开文件</text>
+</g>
+<path d="M1240.5,1145.8823529411766 L1882.0,1145.8823529411766" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:5:5">
+<rect x="1025.5" y="1153.735294117647" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1179.905215992647" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">⌃ T</text>
+<text x="1240.5" y="1182.5229894301472" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">打开外部 difftool</text>
+</g>
+<path d="M1240.5,1192.5882352941178 L1882.0,1192.5882352941178" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:5:6">
+<rect x="1025.5" y="1200.4411764705883" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1226.6110983455883" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">i</text>
+<text x="1240.5" y="1229.2288717830884" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">打开忽略 / 排除选项</text>
+</g>
+<path d="M1240.5,1239.294117647059 L1882.0,1239.294117647059" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:5:7">
+<rect x="1025.5" y="1247.1470588235295" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1273.3169806985295" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">r</text>
+<text x="1240.5" y="1275.9347541360296" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">刷新文件列表</text>
+</g>
+<path d="M1240.5,1286.0000000000002 L1882.0,1286.0000000000002" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:5:8">
+<rect x="1025.5" y="1293.8529411764707" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1320.0228630514707" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">f</text>
+<text x="1240.5" y="1322.6406364889708" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">执行 fetch 获取远程更新</text>
+</g>
+<path d="M1240.5,1332.7058823529414 L1882.0,1332.7058823529414" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:5:9">
+<rect x="1025.5" y="1340.558823529412" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1366.728745404412" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">⌃ B</text>
+<text x="1240.5" y="1369.346518841912" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">按 Git 状态过滤文件</text>
+</g>
+<path d="M1240.5,1379.4117647058827 L1882.0,1379.4117647058827" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:5:10">
+<rect x="1025.5" y="1387.2647058823532" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1413.4346277573532" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">`</text>
+<text x="1240.5" y="1416.0524011948532" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">切换平铺列表 / 目录树</text>
+</g>
+<path d="M1240.5,1426.1176470588239 L1882.0,1426.1176470588239" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:5:11">
+<rect x="1025.5" y="1433.9705882352944" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1460.1405101102944" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">-</text>
+<text x="1240.5" y="1462.7582835477945" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">折叠文件树中的所有目录</text>
+</g>
+<path d="M1240.5,1472.823529411765 L1882.0,1472.823529411765" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:5:12">
+<rect x="1025.5" y="1480.6764705882356" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1506.8463924632356" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">=</text>
+<text x="1240.5" y="1509.4641659007357" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">展开文件树中的所有目录</text>
+</g>
+<path d="M1240.5,1519.5294117647063 L1882.0,1519.5294117647063" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:5:13">
+<rect x="1025.5" y="1527.3823529411768" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1553.5522748161768" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">⌃ O</text>
+<text x="1240.5" y="1556.170048253677" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">复制当前文件路径</text>
+</g>
+<path d="M1240.5,1566.2352941176475 L1882.0,1566.2352941176475" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:5:14">
+<rect x="1025.5" y="1574.088235294118" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1600.258157169118" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">y</text>
+<text x="1240.5" y="1602.875930606618" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">打开文件信息复制菜单</text>
+</g>
+<path d="M1240.5,1612.9411764705887 L1882.0,1612.9411764705887" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:5:15">
+<rect x="1025.5" y="1620.7941176470592" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1646.9640395220592" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">d</text>
+<text x="1240.5" y="1649.5818129595593" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">打开丢弃当前文件改动的选项</text>
+</g>
+<path d="M1240.5,1659.64705882353 L1882.0,1659.64705882353" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:5:16">
+<rect x="1025.5" y="1667.5000000000005" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1693.6699218750005" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">D</text>
+<text x="1240.5" y="1696.2876953125005" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">工作区 reset / 清理选项</text>
+</g>
+<path d="M1240.5,1706.3529411764712 L1882.0,1706.3529411764712" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:5:17">
+<rect x="1025.5" y="1714.2058823529417" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1740.3758042279417" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">g</text>
+<text x="1240.5" y="1742.9935776654418" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">打开重置到 upstream 的选项</text>
+</g>
+<path d="M1240.5,1753.0588235294124 L1882.0,1753.0588235294124" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:5:18">
+<rect x="1025.5" y="1760.911764705883" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1787.081686580883" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">M</text>
+<text x="1240.5" y="1789.699460018383" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">打开合并冲突处理选项</text>
+</g>
+<path d="M1240.5,1799.7647058823536 L1882.0,1799.7647058823536" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:5:19">
+<rect x="1025.5" y="1807.617647058824" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1833.787568933824" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">x</text>
+<text x="1240.5" y="1836.4053423713242" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">丢弃确认流程中：确认丢弃</text>
+</g>
+<rect x="1933.0" y="225.0" width="906.5" height="406.9411764705882" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="1956.0" y="248.0" width="4.0" height="30.0" rx="2.0" fill="#7be0bd"/>
+<text x="1975.0" y="272.302734375" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#7be0bd">07</text>
+<text x="2018.0" y="276.00390625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">文件面板：提交</text>
+<text x="2780.5" y="272.3359375" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">7</text>
+<path d="M1958.0,285.0 L2814.5,285.0" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="lazygit:6:0">
+<rect x="1958.0" y="299.8529411764706" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="326.0228630514706" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">c</text>
+<text x="2173.0" y="328.6406364889706" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">输入消息并提交暂存改动</text>
+</g>
+<path d="M2173.0,338.70588235294116 L2814.5,338.70588235294116" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:6:1">
+<rect x="1958.0" y="346.55882352941177" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="372.72874540441177" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">C</text>
+<text x="2173.0" y="375.34651884191175" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">用外部编辑器写消息并提交</text>
+</g>
+<path d="M2173.0,385.4117647058823 L2814.5,385.4117647058823" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:6:2">
+<rect x="1958.0" y="393.2647058823529" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="419.4346277573529" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">w</text>
+<text x="2173.0" y="422.0524011948529" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">提交改动但跳过 pre-commit hook</text>
+</g>
+<path d="M2173.0,432.1176470588235 L2814.5,432.1176470588235" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:6:3">
+<rect x="1958.0" y="439.9705882352941" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="466.1405101102941" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">A</text>
+<text x="2173.0" y="468.75828354779406" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">amend 最后一次提交</text>
+</g>
+<path d="M2173.0,478.82352941176464 L2814.5,478.82352941176464" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:6:4">
+<rect x="1958.0" y="486.67647058823525" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="512.8463924632352" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌃ F</text>
+<text x="2173.0" y="515.4641659007352" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">为当前改动寻找基础提交</text>
+</g>
+<path d="M2173.0,525.5294117647059 L2814.5,525.5294117647059" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:6:5">
+<rect x="1958.0" y="533.3823529411765" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="559.5522748161765" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">s</text>
+<text x="2173.0" y="562.1700482536764" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">stash 当前所有改动</text>
+</g>
+<path d="M2173.0,572.2352941176471 L2814.5,572.2352941176471" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:6:6">
+<rect x="1958.0" y="580.0882352941177" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="606.2581571691177" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">S</text>
+<text x="2173.0" y="608.8759306066177" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">打开 stash 选项</text>
+</g>
+<rect x="1933.0" y="651.9411764705882" width="906.5" height="406.9411764705882" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="1956.0" y="674.9411764705882" width="4.0" height="30.0" rx="2.0" fill="#7be0bd"/>
+<text x="1975.0" y="699.2439108455882" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#7be0bd">08</text>
+<text x="2018.0" y="702.9450827205882" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">输入框、提交消息与确认菜单</text>
+<text x="2780.5" y="699.2771139705882" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">7</text>
+<path d="M1958.0,711.9411764705882 L2814.5,711.9411764705882" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="lazygit:7:0">
+<rect x="1958.0" y="726.7941176470588" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="752.9640395220588" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌃ S</text>
+<text x="2173.0" y="755.5818129595588" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">内置多行编辑器</text>
+</g>
+<path d="M2173.0,765.6470588235294 L2814.5,765.6470588235294" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:7:1">
+<rect x="1958.0" y="773.5" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="799.669921875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌥ ←</text>
+<text x="2173.0" y="802.2876953125" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">输入框内向左移动一个词</text>
+</g>
+<path d="M2173.0,812.3529411764706 L2814.5,812.3529411764706" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:7:2">
+<rect x="1958.0" y="820.2058823529412" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="846.3758042279412" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌥ →</text>
+<text x="2173.0" y="848.9935776654412" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">输入框内向右移动一个词</text>
+</g>
+<path d="M2173.0,859.0588235294118 L2814.5,859.0588235294118" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:7:3">
+<rect x="1958.0" y="866.9117647058824" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="893.0816865808824" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌥ ⌫</text>
+<text x="2173.0" y="895.6994600183824" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">向前删除一个词</text>
+</g>
+<path d="M2173.0,905.764705882353 L2814.5,905.764705882353" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:7:4">
+<rect x="1958.0" y="913.6176470588236" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="939.7875689338236" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌥ ⌦</text>
+<text x="2173.0" y="942.4053423713236" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">向后删除一个词</text>
+</g>
+<path d="M2173.0,952.4705882352943 L2814.5,952.4705882352943" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:7:5">
+<rect x="1958.0" y="960.3235294117649" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="986.4934512867649" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌃ O</text>
+<text x="2173.0" y="989.1112247242648" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">提交消息中：打开提交菜单</text>
+</g>
+<path d="M2173.0,999.1764705882355 L2814.5,999.1764705882355" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:7:6">
+<rect x="1958.0" y="1007.0294117647061" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1033.199333639706" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">/</text>
+<text x="2173.0" y="1035.817107077206" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">菜单中：按文字过滤菜单项</text>
+</g>
+<rect x="1933.0" y="1078.8823529411764" width="906.5" height="827.2941176470589" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="1956.0" y="1101.8823529411764" width="4.0" height="30.0" rx="2.0" fill="#7be0bd"/>
+<text x="1975.0" y="1126.1850873161764" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#7be0bd">09</text>
+<text x="2018.0" y="1129.8862591911764" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">主 diff 面板</text>
+<text x="2780.5" y="1126.2182904411764" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">16</text>
+<path d="M1958.0,1138.8823529411764 L2814.5,1138.8823529411764" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="lazygit:8:0">
+<rect x="1958.0" y="1153.7352941176468" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1179.9052159926468" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">k</text>
+<text x="2173.0" y="1182.522989430147" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">上一行</text>
+</g>
+<path d="M2173.0,1192.5882352941176 L2814.5,1192.5882352941176" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:8:1">
+<rect x="1958.0" y="1200.441176470588" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1226.611098345588" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">j</text>
+<text x="2173.0" y="1229.2288717830882" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">下一行</text>
+</g>
+<path d="M2173.0,1239.2941176470588 L2814.5,1239.2941176470588" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:8:2">
+<rect x="1958.0" y="1247.1470588235293" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1273.3169806985293" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">h</text>
+<text x="2173.0" y="1275.9347541360294" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">上一个 diff 块</text>
+</g>
+<path d="M2173.0,1286.0 L2814.5,1286.0" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:8:3">
+<rect x="1958.0" y="1293.8529411764705" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1320.0228630514705" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">l</text>
+<text x="2173.0" y="1322.6406364889706" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">下一个 diff 块</text>
+</g>
+<path d="M2173.0,1332.7058823529412 L2814.5,1332.7058823529412" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:8:4">
+<rect x="1958.0" y="1340.5588235294117" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1366.7287454044117" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">N</text>
+<text x="2173.0" y="1369.3465188419118" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">上一个文件的 diff</text>
+</g>
+<path d="M2173.0,1379.4117647058824 L2814.5,1379.4117647058824" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:8:5">
+<rect x="1958.0" y="1387.264705882353" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1413.434627757353" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">n</text>
+<text x="2173.0" y="1416.052401194853" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">下一个文件的 diff</text>
+</g>
+<path d="M2173.0,1426.1176470588236 L2814.5,1426.1176470588236" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:8:6">
+<rect x="1958.0" y="1433.9705882352941" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1460.1405101102941" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">a</text>
+<text x="2173.0" y="1462.7582835477942" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">切换逐行 / 整块选择</text>
+</g>
+<path d="M2173.0,1472.8235294117649 L2814.5,1472.8235294117649" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:8:7">
+<rect x="1958.0" y="1480.6764705882354" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1506.8463924632354" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">v</text>
+<text x="2173.0" y="1509.4641659007355" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">切换连续范围选择</text>
+</g>
+<path d="M2173.0,1519.529411764706 L2814.5,1519.529411764706" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:8:8">
+<rect x="1958.0" y="1527.3823529411766" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1553.5522748161766" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">Space</text>
+<text x="2173.0" y="1556.1700482536767" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">暂存 / 取消暂存选中行或块</text>
+</g>
+<path d="M2173.0,1566.2352941176473 L2814.5,1566.2352941176473" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:8:9">
+<rect x="1958.0" y="1574.0882352941178" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1600.2581571691178" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">d</text>
+<text x="2173.0" y="1602.8759306066179" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">丢弃未暂存改动 / 取消暂存</text>
+</g>
+<path d="M2173.0,1612.9411764705885 L2814.5,1612.9411764705885" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:8:10">
+<rect x="1958.0" y="1620.794117647059" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1646.964039522059" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">E</text>
+<text x="2173.0" y="1649.581812959559" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">编辑选中的 diff 块</text>
+</g>
+<path d="M2173.0,1659.6470588235297 L2814.5,1659.6470588235297" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:8:11">
+<rect x="1958.0" y="1667.5000000000002" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1693.6699218750002" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">e</text>
+<text x="2173.0" y="1696.2876953125003" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">编辑当前文件</text>
+</g>
+<path d="M2173.0,1706.352941176471 L2814.5,1706.352941176471" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:8:12">
+<rect x="1958.0" y="1714.2058823529414" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1740.3758042279414" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌃ O</text>
+<text x="2173.0" y="1742.9935776654415" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">复制选中的 diff 行</text>
+</g>
+<path d="M2173.0,1753.0588235294122 L2814.5,1753.0588235294122" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:8:13">
+<rect x="1958.0" y="1760.9117647058827" width="39.05126953125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1787.0816865808827" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⇥</text>
+<text x="2173.0" y="1789.6994600183828" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">切换已暂存 / 未暂存 diff 栏</text>
+</g>
+<path d="M2173.0,1799.7647058823534 L2814.5,1799.7647058823534" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:8:14">
+<rect x="1958.0" y="1807.6176470588239" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1833.7875689338239" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌃ G</text>
+<text x="2173.0" y="1836.405342371324" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">选择并跳到文件 diff</text>
+</g>
+<path d="M2173.0,1846.4705882352946 L2814.5,1846.4705882352946" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:8:15">
+<rect x="1958.0" y="1854.323529411765" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1880.493451286765" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">G</text>
+<text x="2173.0" y="1883.1112247242652" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">在浏览器打开当前分支 PR</text>
+</g>
+<rect x="2865.5" y="225.0" width="906.5" height="500.3529411764705" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="2888.5" y="248.0" width="4.0" height="30.0" rx="2.0" fill="#ffc77a"/>
+<text x="2907.5" y="272.302734375" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#ffc77a">10</text>
+<text x="2950.5" y="276.00390625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">diff 显示与滚动</text>
+<text x="3713.0" y="272.3359375" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">9</text>
+<path d="M2890.5,285.0 L3747.0,285.0" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="lazygit:9:0">
+<rect x="2890.5" y="299.8529411764706" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="326.0228630514706" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">K</text>
+<text x="3105.5" y="328.6406364889706" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">向上滚动主视图</text>
+</g>
+<path d="M3105.5,338.70588235294116 L3747.0,338.70588235294116" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:9:1">
+<rect x="2890.5" y="346.55882352941177" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="372.72874540441177" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">J</text>
+<text x="3105.5" y="375.34651884191175" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">向下滚动主视图</text>
+</g>
+<path d="M3105.5,385.4117647058823 L3747.0,385.4117647058823" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:9:2">
+<rect x="2890.5" y="393.2647058823529" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="419.4346277573529" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">⌃ W</text>
+<text x="3105.5" y="422.0524011948529" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">切换 diff 是否显示空白差异</text>
+</g>
+<path d="M3105.5,432.1176470588235 L3747.0,432.1176470588235" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:9:3">
+<rect x="2890.5" y="439.9705882352941" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="466.1405101102941" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">}</text>
+<text x="3105.5" y="468.75828354779406" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">增加 diff 的上下文行数</text>
+</g>
+<path d="M3105.5,478.82352941176464 L3747.0,478.82352941176464" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:9:4">
+<rect x="2890.5" y="486.67647058823525" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="512.8463924632352" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">{</text>
+<text x="3105.5" y="515.4641659007352" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">减少 diff 的上下文行数</text>
+</g>
+<path d="M3105.5,525.5294117647059 L3747.0,525.5294117647059" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:9:5">
+<rect x="2890.5" y="533.3823529411765" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="559.5522748161765" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">)</text>
+<text x="3105.5" y="562.1700482536764" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">提高重命名相似度阈值</text>
+</g>
+<path d="M3105.5,572.2352941176471 L3747.0,572.2352941176471" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:9:6">
+<rect x="2890.5" y="580.0882352941177" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="606.2581571691177" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">(</text>
+<text x="3105.5" y="608.8759306066177" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">降低重命名相似度阈值</text>
+</g>
+<path d="M3105.5,618.9411764705883 L3747.0,618.9411764705883" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:9:7">
+<rect x="2890.5" y="626.7941176470589" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="652.9640395220589" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">|</text>
+<text x="3105.5" y="655.5818129595589" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">切换下一个 diff 渲染器</text>
+</g>
+<path d="M3105.5,665.6470588235295 L3747.0,665.6470588235295" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:9:8">
+<rect x="2890.5" y="673.5000000000001" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="699.6699218750001" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">\</text>
+<text x="3105.5" y="702.2876953125001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">反向循环 diff 渲染器</text>
+</g>
+<rect x="2865.5" y="745.3529411764705" width="906.5" height="1154.2352941176473" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="2888.5" y="768.3529411764705" width="4.0" height="30.0" rx="2.0" fill="#ffc77a"/>
+<text x="2907.5" y="792.6556755514705" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#ffc77a">11</text>
+<text x="2950.5" y="796.3568474264705" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">本地分支</text>
+<text x="3713.0" y="792.6888786764705" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">23</text>
+<path d="M2890.5,805.3529411764705 L3747.0,805.3529411764705" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="lazygit:10:0">
+<rect x="2890.5" y="820.2058823529411" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="846.3758042279411" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">Space</text>
+<text x="3105.5" y="848.9935776654411" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">checkout 选中的分支</text>
+</g>
+<path d="M3105.5,859.0588235294117 L3747.0,859.0588235294117" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:10:1">
+<rect x="2890.5" y="866.9117647058823" width="39.05126953125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="893.0816865808823" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">↵</text>
+<text x="3105.5" y="895.6994600183823" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">查看所选分支的提交</text>
+</g>
+<path d="M3105.5,905.7647058823529 L3747.0,905.7647058823529" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:10:2">
+<rect x="2890.5" y="913.6176470588235" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="939.7875689338235" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">n</text>
+<text x="3105.5" y="942.4053423713235" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">新建分支</text>
+</g>
+<path d="M3105.5,952.4705882352941 L3747.0,952.4705882352941" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:10:3">
+<rect x="2890.5" y="960.3235294117648" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="986.4934512867648" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">N</text>
+<text x="3105.5" y="989.1112247242647" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">将未推送提交移到新分支</text>
+</g>
+<path d="M3105.5,999.1764705882354 L3747.0,999.1764705882354" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:10:4">
+<rect x="2890.5" y="1007.029411764706" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1033.1993336397059" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">c</text>
+<text x="3105.5" y="1035.817107077206" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">按名称 checkout 分支</text>
+</g>
+<path d="M3105.5,1045.8823529411766 L3747.0,1045.8823529411766" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:10:5">
+<rect x="2890.5" y="1053.735294117647" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1079.905215992647" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">-</text>
+<text x="3105.5" y="1082.5229894301472" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">checkout 前一个分支</text>
+</g>
+<path d="M3105.5,1092.5882352941178 L3747.0,1092.5882352941178" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:10:6">
+<rect x="2890.5" y="1100.4411764705883" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1126.6110983455883" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">F</text>
+<text x="3105.5" y="1129.2288717830884" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">强制 checkout（丢弃本地改动）</text>
+</g>
+<path d="M3105.5,1139.294117647059 L3747.0,1139.294117647059" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:10:7">
+<rect x="2890.5" y="1147.1470588235295" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1173.3169806985295" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">R</text>
+<text x="3105.5" y="1175.9347541360296" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">重命名所选分支</text>
+</g>
+<path d="M3105.5,1186.0000000000002 L3747.0,1186.0000000000002" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:10:8">
+<rect x="2890.5" y="1193.8529411764707" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1220.0228630514707" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">d</text>
+<text x="3105.5" y="1222.6406364889708" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">打开删除所选本地/远程分支的选项</text>
+</g>
+<path d="M3105.5,1232.7058823529414 L3747.0,1232.7058823529414" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:10:9">
+<rect x="2890.5" y="1240.558823529412" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1266.728745404412" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">r</text>
+<text x="3105.5" y="1269.346518841912" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">当前分支 rebase 到选中分支</text>
+</g>
+<path d="M3105.5,1279.4117647058827 L3747.0,1279.4117647058827" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:10:10">
+<rect x="2890.5" y="1287.2647058823532" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1313.4346277573532" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">M</text>
+<text x="3105.5" y="1316.0524011948532" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">选中分支 merge 到当前分支</text>
+</g>
+<path d="M3105.5,1326.1176470588239 L3747.0,1326.1176470588239" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:10:11">
+<rect x="2890.5" y="1333.9705882352944" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1360.1405101102944" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">f</text>
+<text x="3105.5" y="1362.7582835477945" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">从 upstream 快进更新选中分支</text>
+</g>
+<path d="M3105.5,1372.823529411765 L3747.0,1372.823529411765" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:10:12">
+<rect x="2890.5" y="1380.6764705882356" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1406.8463924632356" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">g</text>
+<text x="3105.5" y="1409.4641659007357" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">打开以所选分支为目标的 reset 选项</text>
+</g>
+<path d="M3105.5,1419.5294117647063 L3747.0,1419.5294117647063" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:10:13">
+<rect x="2890.5" y="1427.3823529411768" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1453.5522748161768" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">u</text>
+<text x="3105.5" y="1456.170048253677" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">upstream 设置 / 取消 / 重置</text>
+</g>
+<path d="M3105.5,1466.2352941176475 L3747.0,1466.2352941176475" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:10:14">
+<rect x="2890.5" y="1474.088235294118" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1500.258157169118" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">s</text>
+<text x="3105.5" y="1502.875930606618" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">更改分支列表排序</text>
+</g>
+<path d="M3105.5,1512.9411764705887 L3747.0,1512.9411764705887" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:10:15">
+<rect x="2890.5" y="1520.7941176470592" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1546.9640395220592" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">T</text>
+<text x="3105.5" y="1549.5818129595593" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">创建标签</text>
+</g>
+<path d="M3105.5,1559.64705882353 L3747.0,1559.64705882353" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:10:16">
+<rect x="2890.5" y="1567.5000000000005" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1593.6699218750005" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">w</text>
+<text x="3105.5" y="1596.2876953125005" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">基于所选项目新建 worktree</text>
+</g>
+<path d="M3105.5,1606.3529411764712 L3747.0,1606.3529411764712" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:10:17">
+<rect x="2890.5" y="1614.2058823529417" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1640.3758042279417" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">i</text>
+<text x="3105.5" y="1642.9935776654418" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">打开 git-flow 选项；需相应配置/工具支持</text>
+</g>
+<path d="M3105.5,1653.0588235294124 L3747.0,1653.0588235294124" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:10:18">
+<rect x="2890.5" y="1660.911764705883" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1687.081686580883" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">⌃ O</text>
+<text x="3105.5" y="1689.699460018383" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">复制分支名到剪贴板</text>
+</g>
+<path d="M3105.5,1699.7647058823536 L3747.0,1699.7647058823536" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:10:19">
+<rect x="2890.5" y="1707.617647058824" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1733.787568933824" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">o</text>
+<text x="3105.5" y="1736.4053423713242" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">为当前分支创建 PR</text>
+</g>
+<path d="M3105.5,1746.4705882352948 L3747.0,1746.4705882352948" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:10:20">
+<rect x="2890.5" y="1754.3235294117653" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1780.4934512867653" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">O</text>
+<text x="3105.5" y="1783.1112247242654" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">打开创建 PR 的选项</text>
+</g>
+<path d="M3105.5,1793.176470588236 L3747.0,1793.176470588236" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:10:21">
+<rect x="2890.5" y="1801.0294117647065" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1827.1993336397065" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">G</text>
+<text x="3105.5" y="1829.8171070772066" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">在浏览器打开分支 PR</text>
+</g>
+<path d="M3105.5,1839.8823529411773 L3747.0,1839.8823529411773" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:10:22">
+<rect x="2890.5" y="1847.7352941176478" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1873.9052159926478" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">⌃ Y</text>
+<text x="3105.5" y="1876.5229894301478" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="33.5" font-weight="400" fill="#cad7e8">复制 PR 链接</text>
+</g>
+<rect x="68.0" y="2120.0" width="906.5" height="711.2727272727275" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="91.0" y="2143.0" width="4.0" height="30.0" rx="2.0" fill="#53d8f8"/>
+<text x="110.0" y="2167.302734375" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#53d8f8">12</text>
+<text x="153.0" y="2171.00390625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">远程仓库与远程分支</text>
+<text x="915.5" y="2167.3359375" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">14</text>
+<path d="M93.0,2180.0 L949.5,2180.0" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="lazygit:11:0">
+<rect x="93.0" y="2194.0454545454545" width="39.05126953125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="2220.2153764204545" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">↵</text>
+<text x="308.0" y="2222.4663529829545" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">查看远程分支 / 分支提交</text>
+</g>
+<path d="M308.0,2232.090909090909 L949.5,2232.090909090909" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:11:1">
+<rect x="93.0" y="2239.1363636363635" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="2265.3062855113635" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">n</text>
+<text x="308.0" y="2267.5572620738635" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">新增 remote / 新建本地分支</text>
+</g>
+<path d="M308.0,2277.181818181818 L949.5,2277.181818181818" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:11:2">
+<rect x="93.0" y="2284.2272727272725" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="2310.3971946022725" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">e</text>
+<text x="308.0" y="2312.6481711647725" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">编辑 remote 名称 / URL</text>
+</g>
+<path d="M308.0,2322.272727272727 L949.5,2322.272727272727" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:11:3">
+<rect x="93.0" y="2329.3181818181815" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="2355.4881036931815" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">f</text>
+<text x="308.0" y="2357.7390802556815" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">获取所选 remote 的更新</text>
+</g>
+<path d="M308.0,2367.363636363636 L949.5,2367.363636363636" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:11:4">
+<rect x="93.0" y="2374.4090909090905" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="2400.5790127840905" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">F</text>
+<text x="308.0" y="2402.8299893465905" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">快速添加 fork remote</text>
+</g>
+<path d="M308.0,2412.454545454545 L949.5,2412.454545454545" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:11:5">
+<rect x="93.0" y="2419.4999999999995" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="2445.6699218749995" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">d</text>
+<text x="308.0" y="2447.9208984374995" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">移除 remote / 删除远程分支</text>
+</g>
+<path d="M308.0,2457.545454545454 L949.5,2457.545454545454" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:11:6">
+<rect x="93.0" y="2464.5909090909086" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="2490.7608309659086" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">Space</text>
+<text x="308.0" y="2493.0118075284086" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">基于远程分支 checkout 本地分支</text>
+</g>
+<path d="M308.0,2502.636363636363 L949.5,2502.636363636363" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:11:7">
+<rect x="93.0" y="2509.6818181818176" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="2535.8517400568176" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">u</text>
+<text x="308.0" y="2538.1027166193176" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">设为当前分支的 upstream</text>
+</g>
+<path d="M308.0,2547.727272727272 L949.5,2547.727272727272" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:11:8">
+<rect x="93.0" y="2554.7727272727266" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="2580.9426491477266" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">r</text>
+<text x="308.0" y="2583.1936257102266" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">当前分支 rebase 到远程分支</text>
+</g>
+<path d="M308.0,2592.818181818181 L949.5,2592.818181818181" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:11:9">
+<rect x="93.0" y="2599.8636363636356" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="2626.0335582386356" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">M</text>
+<text x="308.0" y="2628.2845348011356" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">远程分支 merge 到当前分支</text>
+</g>
+<path d="M308.0,2637.90909090909 L949.5,2637.90909090909" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:11:10">
+<rect x="93.0" y="2644.9545454545446" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="2671.1244673295446" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">g</text>
+<text x="308.0" y="2673.3754438920446" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">reset 到选中远程分支的选项</text>
+</g>
+<path d="M308.0,2682.999999999999 L949.5,2682.999999999999" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:11:11">
+<rect x="93.0" y="2690.0454545454536" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="2716.2153764204536" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">s</text>
+<text x="308.0" y="2718.4663529829536" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">改变分支排序</text>
+</g>
+<path d="M308.0,2728.090909090908 L949.5,2728.090909090908" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:11:12">
+<rect x="93.0" y="2735.1363636363626" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="2761.3062855113626" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌃ O</text>
+<text x="308.0" y="2763.5572620738626" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">复制远程分支名</text>
+</g>
+<path d="M308.0,2773.181818181817 L949.5,2773.181818181817" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:11:13">
+<rect x="93.0" y="2780.2272727272716" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="2806.3971946022716" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">w</text>
+<text x="308.0" y="2808.6481711647716" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">新建 worktree</text>
+</g>
+<rect x="68.0" y="2851.2727272727275" width="906.5" height="756.3636363636366" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="91.0" y="2874.2727272727275" width="4.0" height="30.0" rx="2.0" fill="#53d8f8"/>
+<text x="110.0" y="2898.5754616477275" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#53d8f8">13</text>
+<text x="153.0" y="2902.2766335227275" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">提交历史</text>
+<text x="915.5" y="2898.6086647727275" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">15</text>
+<path d="M93.0,2911.2727272727275 L949.5,2911.2727272727275" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="lazygit:12:0">
+<rect x="93.0" y="2925.318181818182" width="39.05126953125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="2951.488103693182" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">↵</text>
+<text x="308.0" y="2953.739080255682" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">查看当前提交修改的文件列表</text>
+</g>
+<path d="M308.0,2963.3636363636365 L949.5,2963.3636363636365" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:12:1">
+<rect x="93.0" y="2970.409090909091" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="2996.579012784091" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌃ L</text>
+<text x="308.0" y="2998.829989346591" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">打开日志显示选项</text>
+</g>
+<path d="M308.0,3008.4545454545455 L949.5,3008.4545454545455" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:12:2">
+<rect x="93.0" y="3015.5" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="3041.669921875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">Space</text>
+<text x="308.0" y="3043.9208984375" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">checkout 提交（游离 HEAD）</text>
+</g>
+<path d="M308.0,3053.5454545454545 L949.5,3053.5454545454545" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:12:3">
+<rect x="93.0" y="3060.590909090909" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="3086.760830965909" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">n</text>
+<text x="308.0" y="3089.011807528409" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">从所选提交创建新分支</text>
+</g>
+<path d="M308.0,3098.6363636363635 L949.5,3098.6363636363635" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:12:4">
+<rect x="93.0" y="3105.681818181818" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="3131.851740056818" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">N</text>
+<text x="308.0" y="3134.102716619318" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">将未推送提交移到新分支</text>
+</g>
+<path d="M308.0,3143.7272727272725 L949.5,3143.7272727272725" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:12:5">
+<rect x="93.0" y="3150.772727272727" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="3176.942649147727" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">w</text>
+<text x="308.0" y="3179.193625710227" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">基于所选项目新建 worktree</text>
+</g>
+<path d="M308.0,3188.8181818181815 L949.5,3188.8181818181815" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:12:6">
+<rect x="93.0" y="3195.863636363636" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="3222.033558238636" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">g</text>
+<text x="308.0" y="3224.284534801136" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">打开重置到所选提交的选项</text>
+</g>
+<path d="M308.0,3233.9090909090905 L949.5,3233.9090909090905" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:12:7">
+<rect x="93.0" y="3240.954545454545" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="3267.124467329545" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">t</text>
+<text x="308.0" y="3269.375443892045" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">revert 提交（保留原历史）</text>
+</g>
+<path d="M308.0,3278.9999999999995 L949.5,3278.9999999999995" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:12:8">
+<rect x="93.0" y="3286.045454545454" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="3312.215376420454" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">T</text>
+<text x="308.0" y="3314.466352982954" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">为所选提交创建标签</text>
+</g>
+<path d="M308.0,3324.0909090909086 L949.5,3324.0909090909086" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:12:9">
+<rect x="93.0" y="3331.136363636363" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="3357.306285511363" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌃ O</text>
+<text x="308.0" y="3359.557262073863" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">复制所选提交的缩略 hash</text>
+</g>
+<path d="M308.0,3369.1818181818176 L949.5,3369.1818181818176" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:12:10">
+<rect x="93.0" y="3376.227272727272" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="3402.397194602272" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">y</text>
+<text x="308.0" y="3404.648171164772" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">打开复制提交属性菜单等</text>
+</g>
+<path d="M308.0,3414.2727272727266 L949.5,3414.2727272727266" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:12:11">
+<rect x="93.0" y="3421.318181818181" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="3447.488103693181" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">o</text>
+<text x="308.0" y="3449.739080255681" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">在浏览器中打开所选提交</text>
+</g>
+<path d="M308.0,3459.3636363636356 L949.5,3459.3636363636356" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:12:12">
+<rect x="93.0" y="3466.40909090909" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="3492.57901278409" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">G</text>
+<text x="308.0" y="3494.82998934659" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">在浏览器打开提交 PR</text>
+</g>
+<path d="M308.0,3504.4545454545446 L949.5,3504.4545454545446" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:12:13">
+<rect x="93.0" y="3511.499999999999" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="3537.669921874999" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">b</text>
+<text x="308.0" y="3539.920898437499" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">打开 git bisect 二分定位选项</text>
+</g>
+<path d="M308.0,3549.5454545454536 L949.5,3549.5454545454536" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:12:14">
+<rect x="93.0" y="3556.590909090908" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="3582.760830965908" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">*</text>
+<text x="308.0" y="3585.011807528408" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">选择当前分支的提交</text>
+</g>
+<rect x="1000.5" y="2120.0" width="906.5" height="1026.9090909090914" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="1023.5" y="2143.0" width="4.0" height="30.0" rx="2.0" fill="#b7a1ff"/>
+<text x="1042.5" y="2167.302734375" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#b7a1ff">14</text>
+<text x="1085.5" y="2171.00390625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">交互式 rebase 与 cherry-pick</text>
+<text x="1848.0" y="2167.3359375" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">21</text>
+<path d="M1025.5,2180.0 L1882.0,2180.0" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="lazygit:12:15">
+<rect x="1025.5" y="2194.0454545454545" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="2220.2153764204545" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">i</text>
+<text x="1240.5" y="2222.4663529829545" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">启动交互式 rebase</text>
+</g>
+<path d="M1240.5,2232.090909090909 L1882.0,2232.090909090909" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:12:16">
+<rect x="1025.5" y="2239.1363636363635" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="2265.3062855113635" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">e</text>
+<text x="1240.5" y="2267.5572620738635" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">从选中提交 rebase 并编辑</text>
+</g>
+<path d="M1240.5,2277.181818181818 L1882.0,2277.181818181818" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:12:17">
+<rect x="1025.5" y="2284.2272727272725" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="2310.3971946022725" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">p</text>
+<text x="1240.5" y="2312.6481711647725" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">pick：保留所选提交</text>
+</g>
+<path d="M1240.5,2322.272727272727 L1882.0,2322.272727272727" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:12:18">
+<rect x="1025.5" y="2329.3181818181815" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="2355.4881036931815" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">d</text>
+<text x="1240.5" y="2357.7390802556815" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">drop：移除所选提交</text>
+</g>
+<path d="M1240.5,2367.363636363636 L1882.0,2367.363636363636" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:12:19">
+<rect x="1025.5" y="2374.4090909090905" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="2400.5790127840905" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">r</text>
+<text x="1240.5" y="2402.8299893465905" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">修改所选提交消息（reword）</text>
+</g>
+<path d="M1240.5,2412.454545454545 L1882.0,2412.454545454545" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:12:20">
+<rect x="1025.5" y="2419.4999999999995" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="2445.6699218749995" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">R</text>
+<text x="1240.5" y="2447.9208984374995" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">用外部编辑器修改提交消息</text>
+</g>
+<path d="M1240.5,2457.545454545454 L1882.0,2457.545454545454" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:12:21">
+<rect x="1025.5" y="2464.5909090909086" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="2490.7608309659086" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">s</text>
+<text x="1240.5" y="2493.0118075284086" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">squash 到更早提交并合并消息</text>
+</g>
+<path d="M1240.5,2502.636363636363 L1882.0,2502.636363636363" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:12:22">
+<rect x="1025.5" y="2509.6818181818176" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="2535.8517400568176" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">f</text>
+<text x="1240.5" y="2538.1027166193176" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">fixup 到更早提交并丢弃消息</text>
+</g>
+<path d="M1240.5,2547.727272727272 L1882.0,2547.727272727272" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:12:23">
+<rect x="1025.5" y="2554.7727272727266" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="2580.9426491477266" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">c</text>
+<text x="1240.5" y="2583.1936257102266" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">设置 fixup 消息选项</text>
+</g>
+<path d="M1240.5,2592.818181818181 L1882.0,2592.818181818181" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:12:24">
+<rect x="1025.5" y="2599.8636363636356" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="2626.0335582386356" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">F</text>
+<text x="1240.5" y="2628.2845348011356" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">将暂存改动创建为 fixup! 提交</text>
+</g>
+<path d="M1240.5,2637.90909090909 L1882.0,2637.90909090909" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:12:25">
+<rect x="1025.5" y="2644.9545454545446" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="2671.1244673295446" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">S</text>
+<text x="1240.5" y="2673.3754438920446" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">执行 autosquash</text>
+</g>
+<path d="M1240.5,2682.999999999999 L1882.0,2682.999999999999" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:12:26">
+<rect x="1025.5" y="2690.0454545454536" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="2716.2153764204536" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">⌃ J</text>
+<text x="1240.5" y="2718.4663529829536" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">在 rebase 顺序中下移提交</text>
+</g>
+<path d="M1240.5,2728.090909090908 L1882.0,2728.090909090908" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:12:27">
+<rect x="1025.5" y="2735.1363636363626" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="2761.3062855113626" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">⌃ K</text>
+<text x="1240.5" y="2763.5572620738626" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">在 rebase 顺序中上移提交</text>
+</g>
+<path d="M1240.5,2773.181818181817 L1882.0,2773.181818181817" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:12:28">
+<rect x="1025.5" y="2780.2272727272716" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="2806.3971946022716" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">A</text>
+<text x="1240.5" y="2808.6481711647716" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">将暂存改动 amend 到选中提交</text>
+</g>
+<path d="M1240.5,2818.272727272726 L1882.0,2818.272727272726" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:12:29">
+<rect x="1025.5" y="2825.3181818181806" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="2851.4881036931806" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">a</text>
+<text x="1240.5" y="2853.7390802556806" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">修改提交作者 / 共同作者</text>
+</g>
+<path d="M1240.5,2863.363636363635 L1882.0,2863.363636363635" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:12:30">
+<rect x="1025.5" y="2870.4090909090896" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="2896.5790127840896" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">B</text>
+<text x="1240.5" y="2898.8299893465896" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">设为下次 rebase 的基点</text>
+</g>
+<path d="M1240.5,2908.454545454544 L1882.0,2908.454545454544" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:12:31">
+<rect x="1025.5" y="2915.4999999999986" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="2941.6699218749986" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">C</text>
+<text x="1240.5" y="2943.9208984374986" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">复制所选提交（V cherry-pick）</text>
+</g>
+<path d="M1240.5,2953.545454545453 L1882.0,2953.545454545453" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:12:32">
+<rect x="1025.5" y="2960.5909090909076" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="2986.7608309659076" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">V</text>
+<text x="1240.5" y="2989.0118075284076" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">cherry-pick 已复制的提交</text>
+</g>
+<path d="M1240.5,2998.636363636362 L1882.0,2998.636363636362" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:12:33">
+<rect x="1025.5" y="3005.6818181818167" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="3031.8517400568167" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">⌃ R</text>
+<text x="1240.5" y="3034.1027166193167" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">清除已复制的提交选择</text>
+</g>
+<path d="M1240.5,3043.727272727271 L1882.0,3043.727272727271" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:12:34">
+<rect x="1025.5" y="3050.7727272727257" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="3076.9426491477257" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">Esc</text>
+<text x="1240.5" y="3079.1936257102257" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">取消选择 / 退出当前交互层</text>
+</g>
+<path d="M1240.5,3088.81818181818 L1882.0,3088.81818181818" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:12:35">
+<rect x="1025.5" y="3095.8636363636347" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="3122.0335582386347" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">m</text>
+<text x="1240.5" y="3124.2845348011347" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">merge / rebase：继续 / 跳过 / 中止</text>
+</g>
+<rect x="1000.5" y="3166.9090909090914" width="906.5" height="215.27272727272728" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="1023.5" y="3189.9090909090914" width="4.0" height="30.0" rx="2.0" fill="#b7a1ff"/>
+<text x="1042.5" y="3214.2118252840914" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#b7a1ff">15</text>
+<text x="1085.5" y="3217.9129971590914" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">提交属性修改菜单</text>
+<text x="1848.0" y="3214.2450284090914" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">3</text>
+<path d="M1025.5,3226.9090909090914 L1882.0,3226.9090909090914" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="lazygit:13:0">
+<rect x="1025.5" y="3240.954545454546" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="3267.124467329546" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">a</text>
+<text x="1240.5" y="3269.375443892046" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">重置提交作者</text>
+</g>
+<path d="M1240.5,3279.0000000000005 L1882.0,3279.0000000000005" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:13:1">
+<rect x="1025.5" y="3286.045454545455" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="3312.215376420455" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">A</text>
+<text x="1240.5" y="3314.466352982955" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">设置提交作者</text>
+</g>
+<path d="M1240.5,3324.0909090909095 L1882.0,3324.0909090909095" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:13:2">
+<rect x="1025.5" y="3331.136363636364" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="3357.306285511364" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">c</text>
+<text x="1240.5" y="3359.557262073864" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">添加共同作者</text>
+</g>
+<rect x="1933.0" y="2120.0" width="906.5" height="530.909090909091" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="1956.0" y="2143.0" width="4.0" height="30.0" rx="2.0" fill="#7be0bd"/>
+<text x="1975.0" y="2167.302734375" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#7be0bd">16</text>
+<text x="2018.0" y="2171.00390625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">提交的变更文件</text>
+<text x="2780.5" y="2167.3359375" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">10</text>
+<path d="M1958.0,2180.0 L2814.5,2180.0" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="lazygit:14:0">
+<rect x="1958.0" y="2194.0454545454545" width="39.05126953125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="2220.2153764204545" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">↵</text>
+<text x="2173.0" y="2222.4663529829545" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">聚焦 diff / 折叠展开目录</text>
+</g>
+<path d="M2173.0,2232.090909090909 L2814.5,2232.090909090909" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:14:1">
+<rect x="1958.0" y="2239.1363636363635" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="2265.3062855113635" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">Space</text>
+<text x="2173.0" y="2267.5572620738635" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">切换当前文件是否加入自定义补丁</text>
+</g>
+<path d="M2173.0,2277.181818181818 L2814.5,2277.181818181818" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:14:2">
+<rect x="1958.0" y="2284.2272727272725" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="2310.3971946022725" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">a</text>
+<text x="2173.0" y="2312.6481711647725" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">全部文件加入 / 移出补丁</text>
+</g>
+<path d="M2173.0,2322.272727272727 L2814.5,2322.272727272727" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:14:3">
+<rect x="1958.0" y="2329.3181818181815" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="2355.4881036931815" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">c</text>
+<text x="2173.0" y="2357.7390802556815" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">用所选提交版本替换当前文件</text>
+</g>
+<path d="M2173.0,2367.363636363636 L2814.5,2367.363636363636" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:14:4">
+<rect x="1958.0" y="2374.4090909090905" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="2400.5790127840905" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">d</text>
+<text x="2173.0" y="2402.8299893465905" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">丢弃文件修改并 rebase 改写历史</text>
+</g>
+<path d="M2173.0,2412.454545454545 L2814.5,2412.454545454545" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:14:5">
+<rect x="1958.0" y="2419.4999999999995" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="2445.6699218749995" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">e / o</text>
+<text x="2173.0" y="2447.9208984374995" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">外部编辑 / 默认应用打开</text>
+</g>
+<path d="M2173.0,2457.545454545454 L2814.5,2457.545454545454" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:14:6">
+<rect x="1958.0" y="2464.5909090909086" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="2490.7608309659086" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌃ T</text>
+<text x="2173.0" y="2493.0118075284086" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">使用外部 difftool 比较</text>
+</g>
+<path d="M2173.0,2502.636363636363 L2814.5,2502.636363636363" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:14:7">
+<rect x="1958.0" y="2509.6818181818176" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="2535.8517400568176" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌃ O</text>
+<text x="2173.0" y="2538.1027166193176" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">复制文件路径到剪贴板</text>
+</g>
+<path d="M2173.0,2547.727272727272 L2814.5,2547.727272727272" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:14:8">
+<rect x="1958.0" y="2554.7727272727266" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="2580.9426491477266" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">y</text>
+<text x="2173.0" y="2583.1936257102266" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">打开复制文件信息菜单</text>
+</g>
+<path d="M2173.0,2592.818181818181 L2814.5,2592.818181818181" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:14:9">
+<rect x="1958.0" y="2599.8636363636356" width="163.0869140625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="2626.0335582386356" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">` / - / =</text>
+<text x="2173.0" y="2628.2845348011356" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">切换目录树 / 折叠 / 展开全部</text>
+</g>
+<rect x="1933.0" y="2670.909090909091" width="906.5" height="485.81818181818187" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="1956.0" y="2693.909090909091" width="4.0" height="30.0" rx="2.0" fill="#7be0bd"/>
+<text x="1975.0" y="2718.211825284091" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#7be0bd">17</text>
+<text x="2018.0" y="2721.912997159091" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">Reflog 与子提交列表</text>
+<text x="2780.5" y="2718.245028409091" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">9</text>
+<path d="M1958.0,2730.909090909091 L2814.5,2730.909090909091" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="lazygit:15:0">
+<rect x="1958.0" y="2744.9545454545455" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="2771.1244673295455" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">Space</text>
+<text x="2173.0" y="2773.3754438920455" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">checkout 历史提交（游离 HEAD）</text>
+</g>
+<path d="M2173.0,2783.0 L2814.5,2783.0" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:15:1">
+<rect x="1958.0" y="2790.0454545454545" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="2816.2153764204545" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">g</text>
+<text x="2173.0" y="2818.4663529829545" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">打开 reset 到所选历史提交的选项</text>
+</g>
+<path d="M2173.0,2828.090909090909 L2814.5,2828.090909090909" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:15:2">
+<rect x="1958.0" y="2835.1363636363635" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="2861.3062855113635" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">n</text>
+<text x="2173.0" y="2863.5572620738635" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">从所选历史提交创建分支，便于保留该提交</text>
+</g>
+<path d="M2173.0,2873.181818181818 L2814.5,2873.181818181818" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:15:3">
+<rect x="1958.0" y="2880.2272727272725" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="2906.3971946022725" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">C</text>
+<text x="2173.0" y="2908.6481711647725" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">复制提交（V cherry-pick）</text>
+</g>
+<path d="M2173.0,2918.272727272727 L2814.5,2918.272727272727" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:15:4">
+<rect x="1958.0" y="2925.3181818181815" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="2951.4881036931815" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌃ R</text>
+<text x="2173.0" y="2953.7390802556815" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">清除复制提交的选择</text>
+</g>
+<path d="M2173.0,2963.363636363636 L2814.5,2963.363636363636" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:15:5">
+<rect x="1958.0" y="2970.4090909090905" width="132.1787109375" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="2996.5790127840905" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌃ O / y</text>
+<text x="2173.0" y="2998.8299893465905" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">复制 hash / 打开属性复制菜单</text>
+</g>
+<path d="M2173.0,3008.454545454545 L2814.5,3008.454545454545" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:15:6">
+<rect x="1958.0" y="3015.4999999999995" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="3041.6699218749995" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">o</text>
+<text x="2173.0" y="3043.9208984374995" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">在浏览器打开提交</text>
+</g>
+<path d="M2173.0,3053.545454545454 L2814.5,3053.545454545454" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:15:7">
+<rect x="1958.0" y="3060.5909090909086" width="39.05126953125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="3086.7608309659086" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">↵</text>
+<text x="2173.0" y="3089.0118075284086" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">查看提交详情 / 变更文件</text>
+</g>
+<path d="M2173.0,3098.636363636363 L2814.5,3098.636363636363" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:15:8">
+<rect x="1958.0" y="3105.6818181818176" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="3131.8517400568176" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">w</text>
+<text x="2173.0" y="3134.1027166193176" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">基于所选项目新建 worktree</text>
+</g>
+<rect x="1933.0" y="3176.727272727273" width="906.5" height="395.6363636363636" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="1956.0" y="3199.727272727273" width="4.0" height="30.0" rx="2.0" fill="#7be0bd"/>
+<text x="1975.0" y="3224.030007102273" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#7be0bd">18</text>
+<text x="2018.0" y="3227.731178977273" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">stash</text>
+<text x="2780.5" y="3224.063210227273" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">7</text>
+<path d="M1958.0,3236.727272727273 L2814.5,3236.727272727273" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="lazygit:16:0">
+<rect x="1958.0" y="3250.7727272727275" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="3276.9426491477275" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">Space</text>
+<text x="2173.0" y="3279.1936257102275" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">apply stash（保留条目）</text>
+</g>
+<path d="M2173.0,3288.818181818182 L2814.5,3288.818181818182" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:16:1">
+<rect x="1958.0" y="3295.8636363636365" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="3322.0335582386365" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">g</text>
+<text x="2173.0" y="3324.2845348011365" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">pop stash（应用后移除条目）</text>
+</g>
+<path d="M2173.0,3333.909090909091 L2814.5,3333.909090909091" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:16:2">
+<rect x="1958.0" y="3340.9545454545455" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="3367.1244673295455" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">d</text>
+<text x="2173.0" y="3369.3754438920455" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">drop stash（删除条目）</text>
+</g>
+<path d="M2173.0,3379.0 L2814.5,3379.0" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:16:3">
+<rect x="1958.0" y="3386.0454545454545" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="3412.2153764204545" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">r</text>
+<text x="2173.0" y="3414.4663529829545" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">重命名 stash</text>
+</g>
+<path d="M2173.0,3424.090909090909 L2814.5,3424.090909090909" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:16:4">
+<rect x="1958.0" y="3431.1363636363635" width="39.05126953125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="3457.3062855113635" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">↵</text>
+<text x="2173.0" y="3459.5572620738635" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">查看 stash 修改的文件</text>
+</g>
+<path d="M2173.0,3469.181818181818 L2814.5,3469.181818181818" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:16:5">
+<rect x="1958.0" y="3476.2272727272725" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="3502.3971946022725" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">n</text>
+<text x="2173.0" y="3504.6481711647725" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">从 stash 创建分支并恢复改动</text>
+</g>
+<path d="M2173.0,3514.272727272727 L2814.5,3514.272727272727" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:16:6">
+<rect x="1958.0" y="3521.3181818181815" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="3547.4881036931815" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">w</text>
+<text x="2173.0" y="3549.7390802556815" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">基于所选 stash 新建 worktree</text>
+</g>
+<rect x="2865.5" y="2120.0" width="906.5" height="621.0909090909092" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="2888.5" y="2143.0" width="4.0" height="30.0" rx="2.0" fill="#ffc77a"/>
+<text x="2907.5" y="2167.302734375" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#ffc77a">19</text>
+<text x="2950.5" y="2171.00390625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">合并冲突主面板</text>
+<text x="3713.0" y="2167.3359375" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">12</text>
+<path d="M2890.5,2180.0 L3747.0,2180.0" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="lazygit:17:0">
+<rect x="2890.5" y="2194.0454545454545" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="2220.2153764204545" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">k / ↑</text>
+<text x="3105.5" y="2222.4663529829545" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">选择冲突中的上一块内容</text>
+</g>
+<path d="M3105.5,2232.090909090909 L3747.0,2232.090909090909" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:17:1">
+<rect x="2890.5" y="2239.1363636363635" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="2265.3062855113635" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">j / ↓</text>
+<text x="3105.5" y="2267.5572620738635" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">选择冲突中的下一块内容</text>
+</g>
+<path d="M3105.5,2277.181818181818 L3747.0,2277.181818181818" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:17:2">
+<rect x="2890.5" y="2284.2272727272725" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="2310.3971946022725" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">h / ←</text>
+<text x="3105.5" y="2312.6481711647725" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">跳到上一个冲突</text>
+</g>
+<path d="M3105.5,2322.272727272727 L3747.0,2322.272727272727" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:17:3">
+<rect x="2890.5" y="2329.3181818181815" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="2355.4881036931815" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">l / →</text>
+<text x="3105.5" y="2357.7390802556815" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">跳到下一个冲突</text>
+</g>
+<path d="M3105.5,2367.363636363636 L3747.0,2367.363636363636" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:17:4">
+<rect x="2890.5" y="2374.4090909090905" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="2400.5790127840905" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">Space</text>
+<text x="3105.5" y="2402.8299893465905" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">保留当前选中的一侧冲突块</text>
+</g>
+<path d="M3105.5,2412.454545454545 L3747.0,2412.454545454545" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:17:5">
+<rect x="2890.5" y="2419.4999999999995" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="2445.6699218749995" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">b</text>
+<text x="3105.5" y="2447.9208984374995" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">同时保留两侧冲突块</text>
+</g>
+<path d="M3105.5,2457.545454545454 L3747.0,2457.545454545454" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:17:6">
+<rect x="2890.5" y="2464.5909090909086" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="2490.7608309659086" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">z</text>
+<text x="3105.5" y="2493.0118075284086" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">撤销上一次冲突解决</text>
+</g>
+<path d="M3105.5,2502.636363636363 L3747.0,2502.636363636363" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:17:7">
+<rect x="2890.5" y="2509.6818181818176" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="2535.8517400568176" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">e</text>
+<text x="3105.5" y="2538.1027166193176" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">用外部编辑器编辑当前冲突文件</text>
+</g>
+<path d="M3105.5,2547.727272727272 L3747.0,2547.727272727272" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:17:8">
+<rect x="2890.5" y="2554.7727272727266" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="2580.9426491477266" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">o</text>
+<text x="3105.5" y="2583.1936257102266" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">用默认应用打开冲突文件</text>
+</g>
+<path d="M3105.5,2592.818181818181 L3747.0,2592.818181818181" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:17:9">
+<rect x="2890.5" y="2599.8636363636356" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="2626.0335582386356" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">M</text>
+<text x="3105.5" y="2628.2845348011356" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">打开解决冲突的其他选项</text>
+</g>
+<path d="M3105.5,2637.90909090909 L3747.0,2637.90909090909" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:17:10">
+<rect x="2890.5" y="2644.9545454545446" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="2671.1244673295446" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">Esc</text>
+<text x="3105.5" y="2673.3754438920446" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">返回文件面板</text>
+</g>
+<path d="M3105.5,2682.999999999999 L3747.0,2682.999999999999" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:17:11">
+<rect x="2890.5" y="2690.0454545454536" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="2716.2153764204536" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">m</text>
+<text x="3105.5" y="2718.4663529829536" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">merge / rebase：继续 / 中止 / 跳过</text>
+</g>
+<rect x="2865.5" y="2761.090909090909" width="906.5" height="440.72727272727275" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="2888.5" y="2784.090909090909" width="4.0" height="30.0" rx="2.0" fill="#ffc77a"/>
+<text x="2907.5" y="2808.393643465909" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#ffc77a">20</text>
+<text x="2950.5" y="2812.094815340909" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">标签</text>
+<text x="3713.0" y="2808.426846590909" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">8</text>
+<path d="M2890.5,2821.090909090909 L3747.0,2821.090909090909" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="lazygit:18:0">
+<rect x="2890.5" y="2835.1363636363635" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="2861.3062855113635" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">n</text>
+<text x="3105.5" y="2863.5572620738635" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">从当前提交创建标签，可输入名称和说明</text>
+</g>
+<path d="M3105.5,2873.181818181818 L3747.0,2873.181818181818" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:18:1">
+<rect x="2890.5" y="2880.2272727272725" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="2906.3971946022725" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">Space</text>
+<text x="3105.5" y="2908.6481711647725" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">checkout 标签（游离 HEAD）</text>
+</g>
+<path d="M3105.5,2918.272727272727 L3747.0,2918.272727272727" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:18:2">
+<rect x="2890.5" y="2925.3181818181815" width="39.05126953125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="2951.4881036931815" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">↵</text>
+<text x="3105.5" y="2953.7390802556815" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">查看标签对应提交</text>
+</g>
+<path d="M3105.5,2963.363636363636 L3747.0,2963.363636363636" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:18:3">
+<rect x="2890.5" y="2970.4090909090905" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="2996.5790127840905" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">P</text>
+<text x="3105.5" y="2998.8299893465905" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">将所选标签 push 到指定 remote</text>
+</g>
+<path d="M3105.5,3008.454545454545 L3747.0,3008.454545454545" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:18:4">
+<rect x="2890.5" y="3015.4999999999995" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="3041.6699218749995" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">d</text>
+<text x="3105.5" y="3043.9208984374995" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">打开删除本地/远程标签的选项</text>
+</g>
+<path d="M3105.5,3053.545454545454 L3747.0,3053.545454545454" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:18:5">
+<rect x="2890.5" y="3060.5909090909086" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="3086.7608309659086" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">g</text>
+<text x="3105.5" y="3089.0118075284086" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">打开 reset 到所选标签的选项</text>
+</g>
+<path d="M3105.5,3098.636363636363 L3747.0,3098.636363636363" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:18:6">
+<rect x="2890.5" y="3105.6818181818176" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="3131.8517400568176" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">⌃ O</text>
+<text x="3105.5" y="3134.1027166193176" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">复制标签名到剪贴板</text>
+</g>
+<path d="M3105.5,3143.727272727272 L3747.0,3143.727272727272" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:18:7">
+<rect x="2890.5" y="3150.7727272727266" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="3176.9426491477266" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">w</text>
+<text x="3105.5" y="3179.1936257102266" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">基于所选标签新建 worktree</text>
+</g>
+<rect x="2865.5" y="3221.818181818182" width="906.5" height="305.4545454545455" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="2888.5" y="3244.818181818182" width="4.0" height="30.0" rx="2.0" fill="#ffc77a"/>
+<text x="2907.5" y="3269.120916193182" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#ffc77a">21</text>
+<text x="2950.5" y="3272.822088068182" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">worktree</text>
+<text x="3713.0" y="3269.154119318182" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">5</text>
+<path d="M2890.5,3281.818181818182 L3747.0,3281.818181818182" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="lazygit:19:0">
+<rect x="2890.5" y="3295.8636363636365" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="3322.0335582386365" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">n</text>
+<text x="3105.5" y="3324.2845348011365" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">新建 worktree</text>
+</g>
+<path d="M3105.5,3333.909090909091 L3747.0,3333.909090909091" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:19:1">
+<rect x="2890.5" y="3340.9545454545455" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="3367.1244673295455" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">Space</text>
+<text x="3105.5" y="3369.3754438920455" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">切换到所选 worktree</text>
+</g>
+<path d="M3105.5,3379.0 L3747.0,3379.0" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:19:2">
+<rect x="2890.5" y="3386.0454545454545" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="3412.2153764204545" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">o</text>
+<text x="3105.5" y="3414.4663529829545" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">在编辑器中打开所选 worktree</text>
+</g>
+<path d="M3105.5,3424.090909090909 L3747.0,3424.090909090909" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:19:3">
+<rect x="2890.5" y="3431.1363636363635" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="3457.3062855113635" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">d</text>
+<text x="3105.5" y="3459.5572620738635" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">移除 worktree 及其目录</text>
+</g>
+<path d="M3105.5,3469.181818181818 L3747.0,3469.181818181818" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:19:4">
+<rect x="2890.5" y="3476.2272727272725" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="3502.3971946022725" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">/</text>
+<text x="3105.5" y="3504.6481711647725" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">按文字过滤 worktree 列表</text>
+</g>
+<rect x="2865.5" y="3547.2727272727275" width="906.5" height="440.72727272727275" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="2888.5" y="3570.2727272727275" width="4.0" height="30.0" rx="2.0" fill="#ffc77a"/>
+<text x="2907.5" y="3594.5754616477275" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#ffc77a">22</text>
+<text x="2950.5" y="3598.2766335227275" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">submodule</text>
+<text x="3713.0" y="3594.6086647727275" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">8</text>
+<path d="M2890.5,3607.2727272727275 L3747.0,3607.2727272727275" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="lazygit:20:0">
+<rect x="2890.5" y="3621.318181818182" width="39.05126953125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="3647.488103693182" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">↵</text>
+<text x="3105.5" y="3649.739080255682" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">进入子模块（Esc 返回）</text>
+</g>
+<path d="M3105.5,3659.3636363636365 L3747.0,3659.3636363636365" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:20:1">
+<rect x="2890.5" y="3666.409090909091" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="3692.579012784091" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">n</text>
+<text x="3105.5" y="3694.829989346591" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">新增子模块</text>
+</g>
+<path d="M3105.5,3704.4545454545455 L3747.0,3704.4545454545455" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:20:2">
+<rect x="2890.5" y="3711.5" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="3737.669921875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">i</text>
+<text x="3105.5" y="3739.9208984375" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">初始化所选子模块</text>
+</g>
+<path d="M3105.5,3749.5454545454545 L3747.0,3749.5454545454545" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:20:3">
+<rect x="2890.5" y="3756.590909090909" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="3782.760830965909" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">u</text>
+<text x="3105.5" y="3785.011807528409" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">更新所选子模块</text>
+</g>
+<path d="M3105.5,3794.6363636363635 L3747.0,3794.6363636363635" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:20:4">
+<rect x="2890.5" y="3801.681818181818" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="3827.851740056818" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">e</text>
+<text x="3105.5" y="3830.102716619318" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">修改所选子模块 URL</text>
+</g>
+<path d="M3105.5,3839.7272727272725 L3747.0,3839.7272727272725" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:20:5">
+<rect x="2890.5" y="3846.772727272727" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="3872.942649147727" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">d</text>
+<text x="3105.5" y="3875.193625710227" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">移除所选子模块及其对应目录</text>
+</g>
+<path d="M3105.5,3884.8181818181815 L3747.0,3884.8181818181815" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:20:6">
+<rect x="2890.5" y="3891.863636363636" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="3918.033558238636" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">b</text>
+<text x="3105.5" y="3920.284534801136" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">打开批量子模块操作选项</text>
+</g>
+<path d="M3105.5,3929.9090909090905 L3747.0,3929.9090909090905" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="lazygit:20:7">
+<rect x="2890.5" y="3936.954545454545" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="3963.124467329545" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">⌃ O</text>
+<text x="3105.5" y="3965.375443892045" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="32.5" font-weight="400" fill="#cad7e8">复制子模块名到剪贴板</text>
+</g>
+</svg>
