@@ -20,6 +20,10 @@ macos-icon = xray
 background-opacity = 1
 background-blur = 0
 maximize = true
+# theme = Catppuccin Macchiato
+theme = Catppuccin Mocha
+# theme = TokyoNight
+
 
 # --- Performance ---
 scrollback-limit = 25000000
