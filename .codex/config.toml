@@ -8,6 +8,8 @@ model = "gpt-6.1-sol"
 model_reasoning_effort = "high"
 model_verbosity = "medium"
 check_for_update_on_startup = false
+notify = ["/Users/jack/.codex/computer-use/Codex Computer Use.app/Contents/SharedSupport/SkyComputerUseClient.app/Contents/MacOS/SkyComputerUseClient", "turn-ended"]
+web_search = "cached"
 
 [features]
 hooks = true
@@ -16,6 +18,7 @@ js_repl = false
 memories = false
 chronicle = false
 daemon_auto_start = false
+workspace_dependencies = false
 
 [tui]
 status_line_use_colors = true
@@ -39,4 +42,80 @@ requires_openai_auth = false
 base_url = "https://example.com/v1"
 
 [analytics]
+enabled = false
+
+[marketplaces.openai-bundled]
+source_type = "local"
+source = "/Users/jack/.codex/.tmp/bundled-marketplaces/openai-bundled"
+
+[marketplaces.openai-primary-runtime]
+source_type = "local"
+source = "/Users/jack/.cache/codex-runtimes/codex-primary-runtime/plugins/openai-primary-runtime"
+
+[plugins."codex-app-tools@openai-bundled"]
+enabled = false
+
+[plugins."browser@openai-bundled"]
+enabled = false
+
+[plugins."unified-computer-use@openai-bundled"]
+enabled = false
+
+[plugins."visualize@openai-bundled"]
+enabled = true
+
+[plugins."computer-use@openai-bundled"]
+enabled = false
+
+[plugins."documents@openai-primary-runtime"]
+enabled = false
+
+[plugins."pdf@openai-primary-runtime"]
+enabled = false
+
+[plugins."spreadsheets@openai-primary-runtime"]
+enabled = false
+
+[plugins."presentations@openai-primary-runtime"]
+enabled = false
+
+[plugins."template-creator@openai-primary-runtime"]
+enabled = false
+
+[desktop]
+conversationDetailMode = "STEPS_COMMANDS"
+ambient-suggestions-enabled = true
+preventSleepWhileRunning = true
+autoArchiveAfterDays = 7
+enabled-reasoning-efforts = ["low", "medium", "high", "xhigh", "ultra", "persistent", "max"]
+show-context-window-usage = true
+appearanceTheme = "dark"
+appearanceDarkCodeThemeId = "dracula"
+reduced-motion-preference = "on"
+dock-icon-preference = "app-default"
+appshotSoundEnabled = false
+worktree-upstream-refresh-mode = "best-effort"
+appearanceDiffMarkerStyle = "color"
+
+[desktop.appearanceDarkChromeTheme]
+accent = "#ff79c6"
+accentSource = "custom"
+contrast = 50
+ink = "#f8f8f2"
+opaqueWindows = true
+surface = "#282a36"
+
+[desktop.appearanceDarkChromeTheme.fonts]
+code = '"CaskaydiaCove Nerd Font Mono"'
+ui = '"MesloLGS Nerd Font Mono"'
+
+[desktop.appearanceDarkChromeTheme.semanticColors]
+diffAdded = "#50fa7b"
+diffRemoved = "#ff5555"
+skill = "#ff79c6"
+
+[apps.connector_openai_codex_document_control]
+enabled = false
+
+[mcp_servers.node_repl]
 enabled = false
