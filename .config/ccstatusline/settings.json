@@ -5,8 +5,8 @@
       {
         "id": "029f167d-4466-470e-a9f7-57ae389dad9c",
         "type": "git-branch",
-        "rawValue": false,
-        "color": "brightGreen"
+        "color": "brightGreen",
+        "rawValue": false
       },
       {
         "id": "51e4ced0-8956-42b6-b819-ae241d6be61c",
@@ -15,8 +15,8 @@
       {
         "id": "c3620f5a-2b00-46ae-ad42-4f20ae4aab97",
         "type": "git-ahead-behind",
-        "rawValue": false,
-        "color": "cyan"
+        "color": "cyan",
+        "rawValue": false
       },
       {
         "id": "511b6fb0-dda7-4382-b94b-333f1a04f936",
@@ -33,15 +33,6 @@
       {
         "id": "24e57811-9889-46ab-9c85-4b31659fda03",
         "type": "git-deletions"
-      },
-      {
-        "id": "4e0e215c-8d12-4494-ba80-90c361552696",
-        "type": "separator"
-      },
-      {
-        "id": "834e0908-36fb-4ecb-93a1-ccde5d3da507",
-        "type": "session-cost",
-        "color": "yellow"
       },
       {
         "id": "24ddff34-e96b-480b-b8fe-359960bab2ef",
@@ -157,8 +148,8 @@
       {
         "id": "e516b8b2-6322-4fcf-a528-2c945b438d28",
         "type": "cache-hit-rate",
-        "rawValue": false,
-        "color": "brightGreen"
+        "color": "brightGreen",
+        "rawValue": false
       },
       {
         "id": "713d5260-8b5d-4bc2-a67d-f26e7de78417",
