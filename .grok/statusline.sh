@@ -165,7 +165,7 @@ git_cache_metadata() {
 }
 
 git_cache_read() {
-  local version directory gitdir head_stamp index_stamp timestamp ref divergence inserted deleted end
+  local version directory gitdir head_stamp index_stamp timestamp ref divergence inserted deleted cloud_inserted cloud_deleted end
   [ -f "$GIT_CACHE_FILE" ] && [ ! -L "$GIT_CACHE_FILE" ] && [ -O "$GIT_CACHE_FILE" ] || return 1
   {
     IFS= read -r -d '' version &&
@@ -178,16 +178,18 @@ git_cache_read() {
     IFS= read -r -d '' divergence &&
     IFS= read -r -d '' inserted &&
     IFS= read -r -d '' deleted &&
+    IFS= read -r -d '' cloud_inserted &&
+    IFS= read -r -d '' cloud_deleted &&
     IFS= read -r -d '' end
   } < "$GIT_CACHE_FILE" || return 1
-  [ "$version" = 2 ] && [ "$end" = end ] &&
+  [ "$version" = 3 ] && [ "$end" = end ] &&
     [ "$directory" = "$GIT_CACHE_CWD" ] && [ "$gitdir" = "$GIT_DIR_PATH" ] &&
     [ "$head_stamp" = "$GIT_HEAD_STAMP" ] && [ "$index_stamp" = "$GIT_INDEX_STAMP" ] || return 1
   [[ "$timestamp" =~ ^[0-9]{1,12}$ ]] &&
     [[ "$inserted" =~ ^[0-9]+$ ]] && [[ "$deleted" =~ ^[0-9]+$ ]] || return 1
   timestamp=$((10#$timestamp))
   [ "$GIT_CACHE_NOW" -ge "$timestamp" ] && [ "$((GIT_CACHE_NOW - timestamp))" -lt 5 ] || return 1
-  BRANCH="$ref" DIVERGENCE="$divergence" INSERTED="$inserted" DELETED="$deleted"
+  BRANCH="$ref" DIVERGENCE="$divergence" INSERTED="$inserted" DELETED="$deleted" CLOUD_INSERTED="$cloud_inserted" CLOUD_DELETED="$cloud_deleted"
 }
 
 git_cache_write() {
@@ -199,8 +201,8 @@ git_cache_write() {
   [ "$old_directory" = "$GIT_DIR_PATH" ] &&
     [ "$old_head" = "$GIT_HEAD_STAMP" ] && [ "$old_index" = "$GIT_INDEX_STAMP" ] || return 0
   temporary=$(mktemp "$GIT_CACHE_DIR/.git.XXXXXX" 2>/dev/null) || return 0
-  if printf '%s\0' 2 "$GIT_CACHE_CWD" "$GIT_DIR_PATH" "$GIT_HEAD_STAMP" "$GIT_INDEX_STAMP" \
-      "$GIT_CACHE_NOW" "$BRANCH" "$DIVERGENCE" "$INSERTED" "$DELETED" end > "$temporary" &&
+  if printf '%s\0' 3 "$GIT_CACHE_CWD" "$GIT_DIR_PATH" "$GIT_HEAD_STAMP" "$GIT_INDEX_STAMP" \
+      "$GIT_CACHE_NOW" "$BRANCH" "$DIVERGENCE" "$INSERTED" "$DELETED" "$CLOUD_INSERTED" "$CLOUD_DELETED" end > "$temporary" &&
       mv -f "$temporary" "$GIT_CACHE_FILE" 2>/dev/null; then
     return 0
   fi
@@ -236,6 +238,36 @@ collect_git() {
     read -r ahead behind <<< "$result"
     printf 'divergence\0↑%s ↓%s\0' "$ahead" "$behind"
   fi
+  # Compare the final worktree to the fork point, excluding independent remote commits.
+  local remote base cloud_added=0 cloud_removed=0 untracked=0 root path stats
+  root=$(git -C "$CWD" rev-parse --show-toplevel 2>/dev/null) || return 0
+  remote=$(git -C "$CWD" symbolic-ref --quiet refs/remotes/origin/HEAD 2>/dev/null) || remote=""
+  if [ -z "$remote" ]; then
+    for reference in refs/remotes/origin/main refs/remotes/origin/master; do
+      if git -C "$CWD" rev-parse --verify "$reference^{commit}" >/dev/null 2>&1; then
+        remote="$reference"; break
+      fi
+    done
+  fi
+  # --no-index identifies binary files and counts a final line without a newline.
+  while IFS= read -r -d '' path; do
+    [ -f "$root/$path" ] && [ ! -L "$root/$path" ] || continue
+    probe_status=0
+    stats=$(git diff --no-index --no-ext-diff --no-textconv --numstat -- /dev/null "$root/$path" 2>/dev/null) || probe_status=$?
+    [ "$probe_status" -le 1 ] || return 0
+    IFS=$'\t' read -r added removed filename <<< "$stats"
+    if [[ "$added" =~ ^[0-9]+$ ]]; then untracked=$((untracked + added)); fi
+  done < <(git -C "$root" ls-files --others --exclude-standard -z)
+  if [ -n "$remote" ] && base=$(git -C "$CWD" merge-base "$remote" HEAD 2>/dev/null) &&
+     stats=$(git -C "$root" diff --no-ext-diff --no-textconv --numstat "$base" -- 2>/dev/null); then
+    while IFS=$'\t' read -r added removed filename; do
+      if [[ "$added" =~ ^[0-9]+$ ]] && [[ "$removed" =~ ^[0-9]+$ ]]; then
+        cloud_added=$((cloud_added + added)); cloud_removed=$((cloud_removed + removed))
+      fi
+    done <<< "$stats"
+    printf 'cloud\0%s\0%s\0' "$((cloud_added + untracked))" "$cloud_removed"
+  fi
+
   # Sum staged and unstaged changes independently, including an unborn HEAD.
   # Binary and untracked files contribute no lines; external diffs are disabled.
   changes=$(git -C "$CWD" diff --no-ext-diff --no-textconv --cached --numstat -- 2>/dev/null) || return 0
@@ -249,7 +281,7 @@ collect_git() {
   printf 'changes\0%s\0%s\0' "$inserted" "$deleted"
 }
 
-DIVERGENCE="" INSERTED="" DELETED=""
+DIVERGENCE="" INSERTED="" DELETED="" CLOUD_INSERTED="" CLOUD_DELETED=""
 GIT_STATUS=absent
 if [ "$VCS_TYPE" = git ]; then GIT_STATUS=unknown; fi
 GIT_CACHE_FILE="" GIT_CACHE_HIT=false
@@ -260,7 +292,7 @@ if [ "$VCS_TYPE" = git ] && git_cache_metadata; then
     # Verify full paths on read as well, so checksum collisions cannot mix repos.
     GIT_CACHE_KEY=$(printf '%s\n' "$GIT_CACHE_CWD" "$GIT_DIR_PATH" | cksum)
     GIT_CACHE_KEY="${GIT_CACHE_KEY%% *}"
-    GIT_CACHE_FILE="$GIT_CACHE_DIR/git-$GIT_CACHE_KEY.cache"
+    GIT_CACHE_FILE="$GIT_CACHE_DIR/codex-v3-$GIT_CACHE_KEY.cache"
     GIT_CACHE_NOW="$STATUSLINE_NOW"
     if [ -z "$GIT_CACHE_NOW" ]; then GIT_CACHE_NOW=$(date +%s); fi
     if git_cache_read; then GIT_CACHE_HIT=true; GIT_STATUS=available; fi
@@ -273,6 +305,10 @@ if [ "$VCS_TYPE" = git ] && [ "$GIT_CACHE_HIT" = false ]; then
       available) GIT_STATUS=available; BRANCH="" ;;
       branch) IFS= read -r -d '' BRANCH || break ;;
       divergence) IFS= read -r -d '' DIVERGENCE || break ;;
+      cloud)
+        if IFS= read -r -d '' added && IFS= read -r -d '' removed; then
+          CLOUD_INSERTED="$added" CLOUD_DELETED="$removed"
+        fi ;;
       changes)
         # Publish/cache counts only after both diff queries finished.
         if IFS= read -r -d '' added && IFS= read -r -d '' removed; then
@@ -287,6 +323,7 @@ fi
 # ANSI is added after measuring text; separators never inherit field colors.
 jq -sr --arg cwd "$CWD" --arg git_status "$GIT_STATUS" --arg branch "$BRANCH" --arg divergence "$DIVERGENCE" \
   --arg inserted "$INSERTED" --arg deleted "$DELETED" \
+  --arg cloud_inserted "$CLOUD_INSERTED" --arg cloud_deleted "$CLOUD_DELETED" \
   --arg override "$COLS_OVERRIDE" --arg columns "${COLUMNS:-}" --arg elapsed "$ELAPSED_MS" '
   def obj: if type == "object" then . else {} end;
   def clean:
@@ -367,9 +404,14 @@ jq -sr --arg cwd "$CWD" --arg git_status "$GIT_STATUS" --arg branch "$BRANCH" --
     ({red: 160, green: 70, blue: 26, magenta: 96, cyan: 30,
       brightBlack: 59, brightGreen: 155, brightBlue: 111,
       brightMagenta: 140, brightCyan: 80,
-      yellow: 221, orange: 208, white: 231}[$color]) as $code |
+      yellow: 178, orange: 208, white: 231}[$color]) as $code |
     "\u001b[38;5;" + ($code | tostring) + "m" + . + "\u001b[39m";
   def measure($color): . as $text | {text: $text, width: width, painted: paint($color)};
+  def git_counts($symbol; $added; $removed):
+    ($symbol + " +" + $added + " -" + $removed) as $text |
+    {text: $text, width: ($text | width), color: "brightBlack",
+     painted: (($symbol | paint("brightBlack")) + " " +
+       ("+" + $added | paint("green")) + " " + ("-" + $removed | paint("red")))};
   def left_width: (map(.width) | add) + ((length - 1) * 3);
   def left_text: map(.painted) | join(" | " | paint("brightBlack"));
   # Candidates/fields are measured once. Enforce both columns and the complete
@@ -413,16 +455,11 @@ jq -sr --arg cwd "$CWD" --arg git_status "$GIT_STATUS" --arg branch "$BRANCH" --
   ([([$detected, 800] | min), 2] | max | floor | . - 1) as $cols |
   ($cwd | if length > 1024 then "…" + .[-1023:] else . end | clean) as $path |
   (if ($branch | clean) != "" then ($branch | clean) elif $git_status == "absent" then "no git" else "git ?" end) as $ref |
-  ([["⎇ " + $ref, "magenta"]] +
-   (if $divergence != "" then
-      ($divergence | split(" ")) as $parts |
-      if ($parts | length) == 2 then
-        [{text: $divergence, width: ($divergence | width),
-          painted: (($parts[0] | paint("yellow")) + " " + ($parts[1] | paint("orange"))),
-          color: "yellow"}]
-      else [[$divergence, "yellow"]] end
-    else [] end) +
-   (if $inserted != "" then [["+" + $inserted, "green"], ["-" + $deleted, "red"]] else [] end)) as $git |
+  ([["⎇ " + $ref, "brightGreen"]] +
+   (if $divergence != "" then [[$divergence, "cyan"]] else [] end) +
+   (if $inserted != "" then [git_counts("✎"; $inserted; $deleted)] else [] end) +
+   (if $cloud_inserted != "" then [git_counts("Δ"; $cloud_inserted; $cloud_deleted)]
+    else [["Δ —", "brightBlack"]] end)) as $git |
   ($elapsed | tonumber? // -1) as $session_ms |
   (if $session_ms < 0 then ["Session: —"] else
     ["Session: " + ($session_ms | duration), ($session_ms | duration)] end) as $session |
@@ -445,13 +482,13 @@ jq -sr --arg cwd "$CWD" --arg git_status "$GIT_STATUS" --arg branch "$BRANCH" --
      ($percentage | round | tostring) + "%"] end) as $context |
   line($git; [$path, ($path | shorten(([$cols / 3 | floor, 12] | max); true)),
        ($path | split("/") | last | shorten(12; true))]; "cyan"; $cols),
-  line([[$model, "brightCyan"],
-        [(if (($d.effort | obj).level | clean) != "" then (($d.effort | obj).level | clean) else "—" end), "cyan"],
+  line([[$model, "cyan"],
+        [(if (($d.effort | obj).level | clean) != "" then (($d.effort | obj).level | clean) else "—" end), "brightGreen"],
         [(if ($d.version | clean) != "" then "v" + ($d.version | clean | ltrimstr("v")) else "—" end), "brightBlack"]];
        $session; "brightMagenta"; $cols),
   line([["In: " + ($ctx.session_input_tokens | count), "brightBlue"],
         ["Out: " + ($ctx.session_output_tokens | count), "blue"],
-        ["Cached: " + (if $cached < 0 then "—" else ($cached | human) end), "brightGreen"],
-        ["Cache Hit: " + $hit, "green"]];
-       $context; "brightMagenta"; $cols)
+        ["Cached: " + (if $cached < 0 then "—" else ($cached | human) end), "green"],
+        ["Cache Hit: " + $hit, "brightGreen"]];
+       $context; "blue"; $cols)
 ' <<< "$INPUT_JSON"

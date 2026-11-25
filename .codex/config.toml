@@ -8,8 +8,8 @@ model = "gpt-6.1-sol"
 model_reasoning_effort = "high"
 model_verbosity = "medium"
 check_for_update_on_startup = false
-notify = ["/Users/jack/.codex/computer-use/Codex Computer Use.app/Contents/SharedSupport/SkyComputerUseClient.app/Contents/MacOS/SkyComputerUseClient", "turn-ended"]
 web_search = "cached"
+
 
 [features]
 hooks = true
@@ -19,21 +19,25 @@ memories = false
 chronicle = false
 daemon_auto_start = false
 workspace_dependencies = false
+tui_extensions_statusline = true
+
 
 [tui]
-status_line_use_colors = true
-status_line = ["current-dir", "git-branch", "branch-changes", "model-with-reasoning", "context-used", "total-input-tokens", "total-output-tokens", "used-tokens", "approval-mode", "codex-version"]
 session_picker_view = "comfortable"
 screen_reader_detection_done = true
 auto_recap = false
+status_line_provider = { server = "statusline", tool = "statusline" }
+
 
 [memories]
 generate_memories = false
 use_memories = false
 disable_on_external_context = true
 
+
 [sandbox_workspace_write]
 network_access = true
+
 
 [model_providers.custom]
 name = "Custom"
@@ -41,46 +45,10 @@ wire_api = "responses"
 requires_openai_auth = false
 base_url = "https://example.com/v1"
 
+
 [analytics]
 enabled = false
 
-[marketplaces.openai-bundled]
-source_type = "local"
-source = "/Users/jack/.codex/.tmp/bundled-marketplaces/openai-bundled"
-
-[marketplaces.openai-primary-runtime]
-source_type = "local"
-source = "/Users/jack/.cache/codex-runtimes/codex-primary-runtime/plugins/openai-primary-runtime"
-
-[plugins."codex-app-tools@openai-bundled"]
-enabled = false
-
-[plugins."browser@openai-bundled"]
-enabled = false
-
-[plugins."unified-computer-use@openai-bundled"]
-enabled = false
-
-[plugins."visualize@openai-bundled"]
-enabled = true
-
-[plugins."computer-use@openai-bundled"]
-enabled = false
-
-[plugins."documents@openai-primary-runtime"]
-enabled = false
-
-[plugins."pdf@openai-primary-runtime"]
-enabled = false
-
-[plugins."spreadsheets@openai-primary-runtime"]
-enabled = false
-
-[plugins."presentations@openai-primary-runtime"]
-enabled = false
-
-[plugins."template-creator@openai-primary-runtime"]
-enabled = false
 
 [desktop]
 conversationDetailMode = "STEPS_COMMANDS"
@@ -96,6 +64,8 @@ dock-icon-preference = "app-default"
 appshotSoundEnabled = false
 worktree-upstream-refresh-mode = "best-effort"
 appearanceDiffMarkerStyle = "color"
+avatar-overlay-pet-visible = false
+followUpQueueMode = "queue"
 
 [desktop.appearanceDarkChromeTheme]
 accent = "#ff79c6"
@@ -114,8 +84,15 @@ diffAdded = "#50fa7b"
 diffRemoved = "#ff5555"
 skill = "#ff79c6"
 
-[apps.connector_openai_codex_document_control]
-enabled = false
+
+[mcp_servers]
 
 [mcp_servers.node_repl]
 enabled = false
+
+[mcp_servers.cua_repl]
+enabled = false
+
+[mcp_servers.statusline]
+command = "/bin/bash"
+args = ["/Users/jack/.codex/statusline-mcp.sh"]

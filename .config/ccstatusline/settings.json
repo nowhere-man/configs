@@ -5,7 +5,8 @@
       {
         "id": "029f167d-4466-470e-a9f7-57ae389dad9c",
         "type": "git-branch",
-        "rawValue": false
+        "rawValue": false,
+        "color": "brightGreen"
       },
       {
         "id": "51e4ced0-8956-42b6-b819-ae241d6be61c",
@@ -14,7 +15,8 @@
       {
         "id": "c3620f5a-2b00-46ae-ad42-4f20ae4aab97",
         "type": "git-ahead-behind",
-        "rawValue": false
+        "rawValue": false,
+        "color": "cyan"
       },
       {
         "id": "511b6fb0-dda7-4382-b94b-333f1a04f936",
@@ -33,6 +35,15 @@
         "type": "git-deletions"
       },
       {
+        "id": "4e0e215c-8d12-4494-ba80-90c361552696",
+        "type": "separator"
+      },
+      {
+        "id": "834e0908-36fb-4ecb-93a1-ccde5d3da507",
+        "type": "session-cost",
+        "color": "yellow"
+      },
+      {
         "id": "24ddff34-e96b-480b-b8fe-359960bab2ef",
         "type": "flex-separator"
       },
@@ -47,19 +58,22 @@
       {
         "id": "1",
         "type": "model",
-        "color": "green",
+        "color": "cyan",
         "rawValue": true
       },
       {
         "id": "507b39dc-4b39-40cb-8628-6c68c1dfaf19",
         "type": "separator",
-        "character": " "
+        "character": "|"
       },
       {
         "id": "5",
         "type": "thinking-effort",
-        "color": "brightCyan",
-        "rawValue": false
+        "color": "brightGreen",
+        "rawValue": false,
+        "metadata": {
+          "label": ""
+        }
       },
       {
         "id": "2",
@@ -67,7 +81,8 @@
       },
       {
         "id": "6fd053ff-078d-42a2-bfd1-0bab68bb4632",
-        "type": "input-speed"
+        "type": "input-speed",
+        "color": "brightBlue"
       },
       {
         "id": "db23b8b8-ccd2-47e5-9694-2cd36c543967",
@@ -76,7 +91,8 @@
       },
       {
         "id": "0e663e96-8ad4-42e1-a4ec-c641fb8b76f8",
-        "type": "output-speed"
+        "type": "output-speed",
+        "color": "blue"
       },
       {
         "id": "ebdfc1b2-a328-4054-864a-ca5a76f64fa5",
@@ -85,7 +101,8 @@
       },
       {
         "id": "828ad903-c845-453c-a66f-e1b16d34f8b4",
-        "type": "total-speed"
+        "type": "total-speed",
+        "color": "brightCyan"
       },
       {
         "id": "389cda98-d8a9-4ae3-9245-ef12b04e65f3",
@@ -130,7 +147,7 @@
       {
         "id": "8eaf3760-3e95-45ea-b583-15e5fea51329",
         "type": "tokens-cached",
-        "color": "brightGreen",
+        "color": "green",
         "rawValue": false
       },
       {
@@ -141,9 +158,7 @@
         "id": "e516b8b2-6322-4fcf-a528-2c945b438d28",
         "type": "cache-hit-rate",
         "rawValue": false,
-        "metadata": {
-          "label": "Hit: "
-        }
+        "color": "brightGreen"
       },
       {
         "id": "713d5260-8b5d-4bc2-a67d-f26e7de78417",
@@ -153,13 +168,11 @@
       {
         "id": "d3ddd1b8-39cf-46af-84a9-8e5ba8f9a352",
         "type": "context-bar",
-        "color": "brightMagenta",
+        "color": "blue",
         "rawValue": true
       }
     ]
   ],
-  "flexMode": "full-minus-40",
-  "compactThreshold": 60,
   "colorLevel": 2,
   "defaultPaddingSide": "both",
   "inheritSeparatorColors": false,
@@ -184,6 +197,5 @@
   "installation": {
     "method": "pinned",
     "installedVersion": "2.2.32"
-  },
-  "exportedBy": "2.2.32"
+  }
 }
