@@ -8,7 +8,7 @@ zshrc="${ZDOTDIR:-$HOME}/.zshrc"
 config_dir="${XDG_CONFIG_HOME:-$HOME/.config}"
 omz_dir="$HOME/.oh-my-zsh"
 custom_dir="${ZSH_CUSTOM:-$omz_dir/custom}"
-log_file="$repo_dir/bootstrap.log"
+log_file="${BOOTSTRAP_LOG_FILE:-$repo_dir/bootstrap.log}"
 installer_tmpdir=""
 current_step=""
 step_running=false
@@ -290,8 +290,8 @@ configure_ghostty() {
 }
 
 configure_zed() {
-  copy_file "$repo_dir/zed/settings.json" "$config_dir/zed/settings.json"
-  copy_file "$repo_dir/zed/keymap.json" "$config_dir/zed/keymap.json"
+  copy_file "$repo_dir/.config/zed/settings.json" "$config_dir/zed/settings.json"
+  copy_file "$repo_dir/.config/zed/keymap.json" "$config_dir/zed/keymap.json"
 }
 
 load_zshrc() {

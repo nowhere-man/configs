@@ -1,5 +1,16 @@
 #!/bin/zsh
 
+# ── 00. 电脑名称 ──
+
+# 将系统主机名设为 Jack。
+sudo scutil --set HostName "Jack" || exit 1
+
+# 将电脑的显示名称设为 Jack Sparrow。
+sudo scutil --set ComputerName "Jack Sparrow" || exit 1
+
+# 将 Bonjour 本地主机名设为 Jack。
+sudo scutil --set LocalHostName "Jack" || exit 1
+
 # ── 01. 外观 ──
 
 # 使用深色外观。
