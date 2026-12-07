@@ -12,7 +12,7 @@ sudo scutil --set HostName "Jack"
 sudo scutil --set ComputerName "Jack Sparrow"
 
 # 将 Bonjour 本地主机名设为 Jack。
-sudo scutil --set LocalHostName "Jack"
+sudo scutil --set LocalHostName "Jack Sparrow"
 
 # ── 01. 外观 ──
 
