@@ -13,7 +13,7 @@ installer_tmpdir=""
 current_step=""
 step_running=false
 bootstrap_completed=false
-total_steps=18
+total_steps=19
 
 # Append every command's stdout/stderr to the log while displaying it.
 mkdir -p -- "${log_file:h}"
@@ -292,6 +292,23 @@ configure_ghostty() {
   copy_file "$script_dir/ghostty/.config.ghostty" "$config_dir/ghostty/config"
 }
 
+install_finder_menu() {
+  local installed_app="$HOME/Applications/FinderMenu.app"
+  if [[ -d "$installed_app" || -d /Applications/FinderMenu.app ]]; then
+    log_info "FinderMenu already installed. Skipping."
+    return
+  fi
+
+  if [[ -z "$installer_tmpdir" ]]; then
+    installer_tmpdir="$(mktemp -d)"
+  fi
+  local finder_menu_dir="$installer_tmpdir/FinderMenu"
+  run_cmd gh repo clone nowhere-man/FinderMenu "$finder_menu_dir" -- --depth=1
+  run_cmd python3 "$finder_menu_dir/scripts/install.py" --settings
+  run_cmd test -d "$installed_app"
+  run_cmd rm -rf -- "$finder_menu_dir"
+}
+
 load_zshrc() {
   log_info "ACTION: Load $zshrc in an interactive child Zsh and verify tools."
   # Do not source Oh My Zsh into a noninteractive shell with nounset enabled.
@@ -377,10 +394,13 @@ run_step 15 "Configure Ghostty" configure_ghostty
 ## 16. install missing Rust toolchain and language server
 run_step 16 "Ensure Rust toolchain and rust-analyzer are installed" install_rust_toolchain
 
-## 17. apply saved macOS preferences
-run_step 17 "Apply macOS preferences" run_cmd zsh -x "$script_dir/preference.sh"
+## 17. build and install FinderMenu from a temporary GitHub checkout
+run_step 17 "Install FinderMenu" install_finder_menu
 
-## 18. source zshrc in a child shell
-run_step 18 "Load and verify .zshrc" load_zshrc
+## 18. apply saved macOS preferences
+run_step 18 "Apply macOS preferences" run_cmd zsh -x "$script_dir/preference.sh"
+
+## 19. source zshrc in a child shell
+run_step 19 "Load and verify .zshrc" load_zshrc
 
 bootstrap_completed=true
