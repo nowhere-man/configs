@@ -13,9 +13,11 @@ installer_tmpdir=""
 current_step=""
 step_running=false
 bootstrap_completed=false
-total_steps=19
+total_steps=18
 
 # Append every command's stdout/stderr to the log while displaying it.
+mkdir -p -- "${log_file:h}"
+: >> "$log_file"
 exec > >(/usr/bin/tee -a "$log_file") 2>&1
 
 log_info() {
@@ -28,8 +30,8 @@ run_cmd() {
 }
 
 on_exit() {
-  local exit_code=$?
-  trap - EXIT
+  local exit_code="${1:-$?}"
+  trap - EXIT ZERR
   set +e
 
   if [[ "$step_running" == true ]]; then
@@ -51,6 +53,7 @@ on_exit() {
 }
 
 trap on_exit EXIT
+trap 'exit_code=$?; print -u2 -r -- "[ERROR] $0:$LINENO: command failed (exit code: $exit_code)"; on_exit "$exit_code"; exit "$exit_code"' ZERR
 trap 'log_info "Interrupted by user."; exit 130' INT
 trap 'log_info "Received termination signal."; exit 143' TERM
 
@@ -156,9 +159,9 @@ install_homebrew() {
     brew_prefix="/usr/local"
   fi
 
-  if ! xcode-select -p >/dev/null 2>&1; then
+  if ! xcode-select -p; then
     log_info "Xcode Command Line Tools not found. Requesting installation..."
-    run_cmd xcode-select --install || true
+    run_cmd xcode-select --install || log_info "WARNING: Could not request Xcode Command Line Tools installation."
   fi
 
   if [[ ! -x "$brew_prefix/bin/brew" ]]; then
@@ -175,7 +178,7 @@ install_homebrew() {
 }
 
 install_brew_packages() {
-  if brew bundle check --no-upgrade --file="$script_dir/brew/.Brewfile" >/dev/null 2>&1; then
+  if brew bundle check --no-upgrade --file="$script_dir/brew/.Brewfile"; then
     log_info "All Brewfile dependencies are already satisfied. Skipping installation."
   else
     log_info "Unsatisfied Brewfile dependencies found; installing missing packages..."
@@ -226,7 +229,7 @@ replace_zshrc() {
 install_node_tools() {
   local tool
   for tool in jscpd ccstatusline; do
-    if command -v "$tool" >/dev/null 2>&1; then
+    if command -v "$tool"; then
       log_info "$tool already installed. Skipping."
     else
       run_cmd npm install -g "${tool}@latest"
@@ -237,7 +240,7 @@ install_node_tools() {
 
 install_rust_toolchain() {
   local toolchain toolchains components
-  if toolchain="$(rustup show active-toolchain 2>/dev/null)"; then
+  if toolchain="$(rustup show active-toolchain)"; then
     toolchain="${toolchain%% *}"
     log_info "Rust toolchain already configured: $toolchain. Skipping installation."
   else
@@ -289,18 +292,20 @@ configure_ghostty() {
   copy_file "$script_dir/ghostty/.config.ghostty" "$config_dir/ghostty/config"
 }
 
-configure_zed() {
-  copy_file "$repo_dir/.config/zed/settings.json" "$config_dir/zed/settings.json"
-  copy_file "$repo_dir/.config/zed/keymap.json" "$config_dir/zed/keymap.json"
-}
-
 load_zshrc() {
   log_info "ACTION: Load $zshrc in an interactive child Zsh and verify tools."
   # Do not source Oh My Zsh into a noninteractive shell with nounset enabled.
   # This checks the deployed file; the invoking terminal keeps its environment.
   run_cmd env POWERLEVEL9K_DISABLE_CONFIGURATION_WIZARD=true \
     ZDOTDIR="${zshrc:h}" zsh -f -i -c \
-    'set -e; source "$1"; command -v brew; command -v claude || true; command -v codex || true; command -v grok || true; command -v agy || true; command -v ghostty || true; command -v zed || true; command -v nvim || true; node --version || true; npm --version || true; rustc --version; cargo --version; rust-analyzer --version' \
+    'set -e; source "$1"; command -v brew
+     for tool in claude codex grok agy ghostty zed nvim; do
+       command -v "$tool" || print -u2 -r -- "[WARNING] $tool not found in PATH."
+     done
+     for tool in node npm; do
+       "$tool" --version || print -u2 -r -- "[WARNING] $tool --version failed."
+     done
+     rustc --version; cargo --version; rust-analyzer --version' \
     bootstrap-zshrc "$zshrc"
   log_info "Open a new terminal to load the new configuration in your session."
 }
@@ -363,22 +368,19 @@ run_step 12 "Configure Grok Build" configure_grok
 ## 13. antigravity configuration (installed in step 2)
 run_step 13 "Configure Antigravity CLI" configure_antigravity
 
-## 14. config: btop, yazi, lazygit, ccstatusline, nvim
+## 14. config: btop, yazi, lazygit, ccstatusline, nvim, zed, vscode
 run_step 14 "Deploy CLI configuration" configure_cli_tools
 
 ## 15. ghostty
 run_step 15 "Configure Ghostty" configure_ghostty
 
-## 16. zed
-run_step 16 "Configure Zed" configure_zed
+## 16. install missing Rust toolchain and language server
+run_step 16 "Ensure Rust toolchain and rust-analyzer are installed" install_rust_toolchain
 
-## 17. install missing Rust toolchain and language server
-run_step 17 "Ensure Rust toolchain and rust-analyzer are installed" install_rust_toolchain
+## 17. apply saved macOS preferences
+run_step 17 "Apply macOS preferences" run_cmd zsh -x "$script_dir/preference.sh"
 
-## 18. apply saved macOS preferences
-run_step 18 "Apply macOS preferences" run_cmd zsh "$script_dir/preference.sh"
-
-## 19. source zshrc in a child shell
-run_step 19 "Load and verify .zshrc" load_zshrc
+## 18. source zshrc in a child shell
+run_step 18 "Load and verify .zshrc" load_zshrc
 
 bootstrap_completed=true

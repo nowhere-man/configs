@@ -1,15 +1,18 @@
 #!/bin/zsh
 
+set -euo pipefail
+trap 'print -u2 -r -- "[ERROR] $0:$LINENO: command failed (exit code: $?)"' ZERR
+
 # ── 00. 电脑名称 ──
 
 # 将系统主机名设为 Jack。
-sudo scutil --set HostName "Jack" || exit 1
+sudo scutil --set HostName "Jack"
 
 # 将电脑的显示名称设为 Jack Sparrow。
-sudo scutil --set ComputerName "Jack Sparrow" || exit 1
+sudo scutil --set ComputerName "Jack Sparrow"
 
 # 将 Bonjour 本地主机名设为 Jack。
-sudo scutil --set LocalHostName "Jack" || exit 1
+sudo scutil --set LocalHostName "Jack"
 
 # ── 01. 外观 ──
 
@@ -321,6 +324,9 @@ defaults write com.apple.Spotlight PasteboardHistoryTimeout -int 604800
 
 # ── 20. 截图与录屏 ──
 
+# 截图和录屏目录不存在时先创建，已有目录保持不变。
+mkdir -p -- "$HOME/Pictures/Screenshots"
+
 # 将通用截图保存目录设为 ~/Pictures/Screenshots。
 defaults write com.apple.screencapture location -string "$HOME/Pictures/Screenshots"
 
@@ -353,19 +359,18 @@ defaults write com.apple.universalaccess reduceMotion -bool true
 # ── 27. TextEdit ──
 
 # 让 TextEdit 默认新建纯文本文件。
-if ! defaults write com.apple.TextEdit RichText -bool false 2> /dev/null; then
-    echo "WARNING: could not set TextEdit to plain text, the terminal needs" >&2
-    echo "Full Disk Access (System Settings > Privacy & Security)" >&2
-fi
+defaults write com.apple.TextEdit RichText -bool false || {
+    exit_code=$?
+    print -u2 -r -- "[ERROR] 无法写入 TextEdit 偏好（退出码 $exit_code），请检查终端的完全磁盘访问权限。"
+    exit "$exit_code"
+}
 
 # ── 28. Safari ──
 
 # 常规与标签页
 
 # 将 Safari 主页设为 https://www.google.com/ncr。
-if ! defaults write com.apple.Safari HomePage -string https://www.google.com/ncr 2> /dev/null; then
-    echo "WARNING: 无法写入 Safari 偏好，请在系统设置中为执行脚本的终端启用完全磁盘访问权限。" >&2
-else
+if defaults write com.apple.Safari HomePage -string https://www.google.com/ncr; then
     # 将 Safari 保存的搜索引擎偏好设为 Google。
     defaults write com.apple.Safari SearchProviderShortName -string Google
 
@@ -388,6 +393,10 @@ else
 
     # 起始页默认隐藏侧栏。
     defaults write com.apple.Safari ShowSidebarInTopSites -bool false
+else
+    exit_code=$?
+    print -u2 -r -- "[ERROR] 无法写入 Safari 偏好（退出码 $exit_code），请在系统设置中为执行脚本的终端启用完全磁盘访问权限。"
+    exit "$exit_code"
 fi
 
 # ── 应用设置 ──
@@ -397,8 +406,8 @@ fi
 
 # 重启 Finder、菜单栏服务和窗口管理器，使相关设置生效。
 for app in Finder SystemUIServer WindowManager; do
-    killall "$app" 2> /dev/null || true
+    killall "$app" || print -u2 -r -- "[WARNING] 未能重启 $app，进程可能未运行；请注销或重启后确认设置。"
 done
 
 # 重启 Dock，使应用列表和外观设置生效。
-killall Dock 2> /dev/null || true
+killall Dock || print -u2 -r -- "[WARNING] 未能重启 Dock，进程可能未运行；请注销或重启后确认设置。"

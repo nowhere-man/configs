@@ -18,7 +18,7 @@ if [[ ! -f "$ssh_key_file.pub" ]]; then
   ssh-keygen -y -f "$ssh_key_file" > "$ssh_key_file.pub"
 fi
 
-if ! gh auth status --active --hostname github.com >/dev/null 2>&1; then
+if ! gh auth status --active --hostname github.com; then
   gh auth login --hostname github.com --git-protocol ssh --web --skip-ssh-key
 fi
 
