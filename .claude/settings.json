@@ -28,10 +28,10 @@
     "cc-plugin-diff@builtin": false,
     "cc-plugin-plugin-authoring@builtin": false
   },
-  "language": "simplified chinese",
+  "language": "Simplified Chinese",
   "effortLevel": "high",
   "awaySummaryEnabled": false,
-  "plansDirectory": "/home/jack/Documents/Claude/Plans",
+  "plansDirectory": "/home/jack/Documents/Claude",
   "tui": "default",
   "autoMemoryEnabled": false,
   "showThinkingSummaries": true,
@@ -39,5 +39,5 @@
   "autoScrollEnabled": false,
   "disableDeepLinkRegistration": "disable",
   "theme": "auto",
-  "parentSettingsBehavior": "merge"
+  "outputStyle": "Concise"
 }

@@ -39,10 +39,10 @@
         "type": "flex-separator"
       },
       {
-        "id": "acf0b78b-3f87-4067-9c86-e6d776ae7c65",
+        "id": "622e2f86-d40e-4841-af2d-6a2dcf1a99f8",
         "type": "current-working-dir",
-        "color": "cyan",
-        "rawValue": true
+        "rawValue": true,
+        "color": "cyan"
       }
     ],
     [

@@ -49,7 +49,7 @@ brew "eza"
 brew "yazi"
 brew "btop"
 brew "mole"
-brew  "dua-cli"
+brew "dua-cli"
 
 # ------------------------------------------------------------
 # Media Utilities

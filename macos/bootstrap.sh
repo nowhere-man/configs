@@ -13,7 +13,7 @@ installer_tmpdir=""
 current_step=""
 step_running=false
 bootstrap_completed=false
-total_steps=18
+total_steps=19
 
 # Append every command's stdout/stderr to the log while displaying it.
 exec > >(/usr/bin/tee -a "$log_file") 2>&1
@@ -175,7 +175,7 @@ install_homebrew() {
 }
 
 install_brew_packages() {
-  if brew bundle check --file="$script_dir/brew/.Brewfile" >/dev/null 2>&1; then
+  if brew bundle check --no-upgrade --file="$script_dir/brew/.Brewfile" >/dev/null 2>&1; then
     log_info "All Brewfile dependencies are already satisfied. Skipping installation."
   else
     log_info "Unsatisfied Brewfile dependencies found; installing missing packages..."
@@ -224,18 +224,39 @@ replace_zshrc() {
 }
 
 install_node_tools() {
-  if command -v jscpd >/dev/null 2>&1 && command -v ccstatusline >/dev/null 2>&1; then
-    log_info "Global npm tools (jscpd, ccstatusline) already installed. Skipping."
-    return
-  fi
-  run_cmd npm install -g jscpd@latest ccstatusline@latest
-  run_cmd npm list -g --depth=0 jscpd ccstatusline
+  local tool
+  for tool in jscpd ccstatusline; do
+    if command -v "$tool" >/dev/null 2>&1; then
+      log_info "$tool already installed. Skipping."
+    else
+      run_cmd npm install -g "${tool}@latest"
+      run_cmd npm list -g --depth=0 "$tool"
+    fi
+  done
 }
 
 install_rust_toolchain() {
-  run_cmd rustup toolchain install stable
-  run_cmd rustup default stable
-  run_cmd rustup component add rust-analyzer --toolchain stable
+  local toolchain toolchains components
+  if toolchain="$(rustup show active-toolchain 2>/dev/null)"; then
+    toolchain="${toolchain%% *}"
+    log_info "Rust toolchain already configured: $toolchain. Skipping installation."
+  else
+    toolchains="$(rustup toolchain list)"
+    if print -r -- "$toolchains" | /usr/bin/grep -q '^stable-'; then
+      log_info "Rust stable already installed. Skipping installation."
+    else
+      run_cmd rustup toolchain install stable
+    fi
+    run_cmd rustup default stable
+    toolchain=stable
+  fi
+
+  components="$(rustup component list --installed --toolchain "$toolchain")"
+  if print -r -- "$components" | /usr/bin/grep -q '^rust-analyzer-'; then
+    log_info "rust-analyzer already installed for $toolchain. Skipping."
+  else
+    run_cmd rustup component add rust-analyzer --toolchain "$toolchain"
+  fi
 }
 
 configure_claude() {
@@ -322,7 +343,7 @@ run_step 5 "Install Zsh plugins" install_plugins
 run_step 6 "Install Nerd Fonts" run_cmd zsh -x "$repo_dir/scripts/fonts.sh"
 
 ## 7. git
-run_step 7 "Configure Git" run_cmd zsh -x "$repo_dir/scripts/git.sh"
+run_step 7 "Configure Git and upload GitHub SSH key" run_cmd zsh "$repo_dir/scripts/git.sh"
 
 ## 8. replace ~/.zshrc after backing up the original
 run_step 8 "Back up and replace .zshrc" replace_zshrc
@@ -351,10 +372,13 @@ run_step 15 "Configure Ghostty" configure_ghostty
 ## 16. zed
 run_step 16 "Configure Zed" configure_zed
 
-## 17. rust toolchain and language server
-run_step 17 "Install Rust stable and rust-analyzer" install_rust_toolchain
+## 17. install missing Rust toolchain and language server
+run_step 17 "Ensure Rust toolchain and rust-analyzer are installed" install_rust_toolchain
 
-## 18. source zshrc in a child shell
-run_step 18 "Load and verify .zshrc" load_zshrc
+## 18. apply saved macOS preferences
+run_step 18 "Apply macOS preferences" run_cmd zsh "$script_dir/preference.sh"
+
+## 19. source zshrc in a child shell
+run_step 19 "Load and verify .zshrc" load_zshrc
 
 bootstrap_completed=true

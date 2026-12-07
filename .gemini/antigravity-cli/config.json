@@ -1,0 +1,22 @@
+{
+    "gateway": {
+        "enabled": true,
+        "url": "https://example.com",
+        "apiKey": "sk-xxx",
+        "wireProtocol": "genai"
+    },
+    "models": {
+        "defaultModelId": "gemini-4-neon",
+        "list": [
+            {
+                "modelId": "gemini-4-hydrogen"
+            },
+            {
+                "modelId": "gemini-4-neon"
+            },
+            {
+                "modelId": "gemini-4-carbon"
+            }
+        ]
+    }
+}

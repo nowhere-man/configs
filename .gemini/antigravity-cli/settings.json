@@ -1,9 +1,9 @@
 {
   "agentMode": "auto",
   "artifactReviewPolicy": "always-proceed",
-  "colorScheme": "dark",
+  "colorScheme": "tokyo night",
   "enableTelemetry": false,
-  "model": "Gemini 3.8 Flash (High)",
+  "model": "gemini-4-neon",
   "notifications": true,
   "showFeedbackSurvey": false,
   "showTips": false,

@@ -11,7 +11,8 @@ prepend_keymap = [
 
 [opener]
 edit = [
+    { run = "nvim %s", desc = "Neovim", for = "unix", block = true },
   { run = "zed %s", desc = "Zed", for = "unix", orphan = true },
-  { run = "zed --wait %s", desc = "Zed (wait)", for = "unix", block = true },
-  { run = "vi %s", desc = "vi", for = "unix", block = true },
+  { run = "code %s", desc = "VS Code", for = "unix", orphan = true },
+
 ]

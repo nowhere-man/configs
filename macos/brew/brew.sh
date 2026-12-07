@@ -5,6 +5,7 @@ set -euo pipefail
 script_dir="${0:A:h}"
 source_brewfile="$script_dir/.Brewfile"
 export HOMEBREW_NO_AUTO_UPDATE=true
+export HOMEBREW_NO_INSTALL_UPGRADE=1
 
 if ! command -v brew >/dev/null 2>&1; then
   if [[ -x /opt/homebrew/bin/brew ]]; then
@@ -22,4 +23,8 @@ if [[ ! -f "$source_brewfile" ]]; then
   exit 1
 fi
 
-brew bundle --file="$source_brewfile" --verbose
+if brew bundle check --no-upgrade --file="$source_brewfile" >/dev/null 2>&1; then
+  print -r -- "All Brewfile dependencies are already installed. Skipping."
+else
+  brew bundle --no-upgrade --file="$source_brewfile" --verbose
+fi
