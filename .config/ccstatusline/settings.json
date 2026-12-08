@@ -35,41 +35,35 @@
         "type": "git-deletions"
       },
       {
+        "id": "0e094600-277b-41d1-8086-8d144e25ac2e",
+        "type": "separator"
+      },
+      {
+        "id": "51f9bde5-100f-44e2-8790-123ab650221e",
+        "type": "model",
+        "rawValue": true
+      },
+      {
+        "id": "9cd112b4-3f1a-4640-b76a-9d7ce814d0e5",
+        "type": "separator"
+      },
+      {
+        "id": "65e43be0-0d64-4cbf-a420-68966894b9bc",
+        "type": "thinking-effort",
+        "rawValue": true
+      },
+      {
         "id": "24ddff34-e96b-480b-b8fe-359960bab2ef",
         "type": "flex-separator"
       },
       {
         "id": "622e2f86-d40e-4841-af2d-6a2dcf1a99f8",
         "type": "current-working-dir",
-        "rawValue": true,
-        "color": "cyan"
+        "color": "cyan",
+        "rawValue": true
       }
     ],
     [
-      {
-        "id": "1",
-        "type": "model",
-        "color": "cyan",
-        "rawValue": true
-      },
-      {
-        "id": "507b39dc-4b39-40cb-8628-6c68c1dfaf19",
-        "type": "separator",
-        "character": "|"
-      },
-      {
-        "id": "5",
-        "type": "thinking-effort",
-        "color": "brightGreen",
-        "rawValue": false,
-        "metadata": {
-          "label": ""
-        }
-      },
-      {
-        "id": "2",
-        "type": "separator"
-      },
       {
         "id": "6fd053ff-078d-42a2-bfd1-0bab68bb4632",
         "type": "input-speed",
@@ -94,14 +88,6 @@
         "id": "828ad903-c845-453c-a66f-e1b16d34f8b4",
         "type": "total-speed",
         "color": "brightCyan"
-      },
-      {
-        "id": "389cda98-d8a9-4ae3-9245-ef12b04e65f3",
-        "type": "separator"
-      },
-      {
-        "id": "34686743-c98a-486d-9e2b-0a5df391b7f2",
-        "type": "version"
       },
       {
         "id": "76bd5a0f-ab3a-4fed-8c05-10ff989dcb6f",
@@ -168,7 +154,7 @@
   "defaultPaddingSide": "both",
   "inheritSeparatorColors": false,
   "globalBold": false,
-  "gitCacheTtlSeconds": 5,
+  "gitCacheTtlSeconds": 10,
   "terminalWidthCacheTtlSeconds": 5,
   "customCommandCacheTtlSeconds": 0,
   "minimalistMode": false,
@@ -187,6 +173,6 @@
   },
   "installation": {
     "method": "pinned",
-    "installedVersion": "2.2.32"
+    "installedVersion": "2.2.34"
   }
 }
