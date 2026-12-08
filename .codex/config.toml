@@ -10,7 +10,6 @@ model_verbosity = "medium"
 check_for_update_on_startup = false
 web_search = "cached"
 
-
 [features]
 hooks = true
 goals = true
@@ -27,35 +26,32 @@ status_line_provider = { server = "statusline", tool = "statusline" }
 session_picker_view = "comfortable"
 screen_reader_detection_done = true
 auto_recap = false
-
+theme = "catppuccin-mocha"
 
 [memories]
 generate_memories = false
 use_memories = false
 disable_on_external_context = true
 
-
 [sandbox_workspace_write]
 network_access = true
-
 
 [model_providers.custom]
 name = "Custom"
 wire_api = "responses"
-requires_openai_auth = true
+requires_openai_auth = false
 base_url = "https://example.com/v1"
-
+experimental_bearer_token = "sk-xxx"
 
 [analytics]
 enabled = false
-
 
 [desktop]
 conversationDetailMode = "STEPS_COMMANDS"
 ambient-suggestions-enabled = true
 preventSleepWhileRunning = true
 autoArchiveAfterDays = 7
-enabled-reasoning-efforts = ["low", "medium", "high", "xhigh", "max"]
+enabled-reasoning-efforts = ["low", "medium", "high", "xhigh", "ultra", "persistent", "max"]
 show-context-window-usage = true
 appearanceTheme = "dark"
 appearanceDarkCodeThemeId = "dracula"
@@ -83,7 +79,6 @@ ui = '"MesloLGS Nerd Font Mono"'
 diffAdded = "#50fa7b"
 diffRemoved = "#ff5555"
 skill = "#ff79c6"
-
 
 [mcp_servers]
 
