@@ -25,6 +25,7 @@ brew "ty"
 # ------------------------------------------------------------
 
 brew "gh"
+brew "glab"
 brew "lazygit"
 brew "git-delta"
 

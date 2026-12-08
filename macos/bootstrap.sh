@@ -13,7 +13,7 @@ installer_tmpdir=""
 current_step=""
 step_running=false
 bootstrap_completed=false
-total_steps=19
+total_steps=18
 
 # Append every command's stdout/stderr to the log while displaying it.
 mkdir -p -- "${log_file:h}"
@@ -262,24 +262,9 @@ install_rust_toolchain() {
   fi
 }
 
-configure_claude() {
-  log_info "Claude Code was installed by Brewfile in step 2."
-  copy_config_dir "$repo_dir/.claude" "${CLAUDE_CONFIG_DIR:-$HOME/.claude}"
-}
-
-configure_codex() {
-  log_info "Codex was installed by Brewfile in step 2."
-  copy_config_dir "$repo_dir/.codex" "${CODEX_HOME:-$HOME/.codex}"
-}
-
-configure_grok() {
-  log_info "Grok Build was installed by Brewfile in step 2."
-  copy_config_dir "$repo_dir/.grok" "$HOME/.grok"
-}
-
-configure_antigravity() {
-  log_info "Antigravity CLI was installed by Brewfile in step 2."
-  copy_config_dir "$repo_dir/.gemini/antigravity-cli" "$HOME/.gemini/antigravity-cli"
+install_statusline() {
+  copy_file "$1" "$2"
+  run_cmd chmod +x "$2"
 }
 
 configure_cli_tools() {
@@ -373,34 +358,34 @@ run_step 8 "Back up and replace .zshrc" replace_zshrc
 ## 9. node install
 run_step 9 "Install global npm tools" install_node_tools
 
-## 10. claude code configuration (installed in step 2)
-run_step 10 "Configure Claude Code" configure_claude
+## 10. codex status line
+run_step 10 "Install Codex status line" install_statusline \
+  "$repo_dir/.codex/statusline-mcp.sh" "${CODEX_HOME:-$HOME/.codex}/statusline-mcp.sh"
 
-## 11. codex configuration (installed in step 2)
-run_step 11 "Configure Codex" configure_codex
+## 11. grok status line
+run_step 11 "Install Grok Build status line" install_statusline \
+  "$repo_dir/.grok/statusline.sh" "$HOME/.grok/statusline.sh"
 
-## 12. grok configuration (installed in step 2)
-run_step 12 "Configure Grok Build" configure_grok
+## 12. antigravity status line
+run_step 12 "Install Antigravity CLI status line" install_statusline \
+  "$repo_dir/.gemini/antigravity-cli/statusline.sh" "$HOME/.gemini/antigravity-cli/statusline.sh"
 
-## 13. antigravity configuration (installed in step 2)
-run_step 13 "Configure Antigravity CLI" configure_antigravity
+## 13. config: btop, yazi, lazygit, ccstatusline, nvim, zed, vscode
+run_step 13 "Deploy CLI configuration" configure_cli_tools
 
-## 14. config: btop, yazi, lazygit, ccstatusline, nvim, zed, vscode
-run_step 14 "Deploy CLI configuration" configure_cli_tools
+## 14. ghostty
+run_step 14 "Configure Ghostty" configure_ghostty
 
-## 15. ghostty
-run_step 15 "Configure Ghostty" configure_ghostty
+## 15. install missing Rust toolchain and language server
+run_step 15 "Ensure Rust toolchain and rust-analyzer are installed" install_rust_toolchain
 
-## 16. install missing Rust toolchain and language server
-run_step 16 "Ensure Rust toolchain and rust-analyzer are installed" install_rust_toolchain
+## 16. build and install FinderMenu from a temporary GitHub checkout
+run_step 16 "Install FinderMenu" install_finder_menu
 
-## 17. build and install FinderMenu from a temporary GitHub checkout
-run_step 17 "Install FinderMenu" install_finder_menu
+## 17. apply saved macOS preferences
+run_step 17 "Apply macOS preferences" run_cmd zsh -x "$script_dir/preference.sh"
 
-## 18. apply saved macOS preferences
-run_step 18 "Apply macOS preferences" run_cmd zsh -x "$script_dir/preference.sh"
-
-## 19. source zshrc in a child shell
-run_step 19 "Load and verify .zshrc" load_zshrc
+## 18. source zshrc in a child shell
+run_step 18 "Load and verify .zshrc" load_zshrc
 
 bootstrap_completed=true

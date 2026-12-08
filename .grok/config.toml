@@ -1,5 +1,6 @@
 [models]
 default = "grok-4.7"
+default_reasoning_effort = "medium"
 session_summary = "grok-4.7"
 
 [model."grok-4.7"]
@@ -8,16 +9,18 @@ name = "OneAPI"
 base_url = "https://example.com/v1"
 api_key = "sk-xxx"
 api_backend = "responses"
-context_window = 500000
 
 [marketplace]
 
 [ui]
 max_thoughts_width = 120
-theme = "terminal"
-permission_mode = "always-approve"
+theme = "tokyonight"
+permission_mode = "auto"
 remember_tool_approvals = true
 show_thinking_blocks = true
+timestamps = "minimal"
+timestamp_format = "24h"
+prompt_suggestions = false
 
 [ui.status_line]
 type = "command"
@@ -27,22 +30,17 @@ refresh_interval = 10
 
 [cli]
 auto_update = false
+session_picker_grouped = true
+
 
 [features]
 codebase_indexing = false
 feedback = false
 telemetry = false
-terminal_theme = true
 session_recap = false
-trace_upload = false
-mixpanel_enabled = false
-campaigns = false
 
-[session]
-auto_compact_threshold_percent = 80
+[telemetry]
+trace_upload = false
 
 [sandbox]
 profile = "workspace"
-
-[doom_loop_recovery]
-enabled = true
