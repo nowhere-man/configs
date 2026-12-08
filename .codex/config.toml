@@ -22,7 +22,6 @@ tui_extensions_statusline = true
 
 [tui]
 status_line_provider = { server = "statusline", tool = "statusline" }
-
 session_picker_view = "comfortable"
 screen_reader_detection_done = true
 auto_recap = false
@@ -90,4 +89,4 @@ enabled = false
 
 [mcp_servers.statusline]
 command = "/bin/bash"
-args = ["/Users/jack/.codex/statusline-mcp.sh"]
+args = ["~/.codex/statusline-mcp.sh"]

@@ -182,7 +182,7 @@ install_brew_packages() {
     log_info "All Brewfile dependencies are already satisfied. Skipping installation."
   else
     log_info "Unsatisfied Brewfile dependencies found; installing missing packages..."
-    run_cmd zsh -x "$script_dir/brew/brew.sh"
+    run_cmd zsh "$script_dir/brew/brew.sh"
   fi
   log_info "ACTION: Add Homebrew Node and rustup to PATH for remaining steps"
   export PATH="$HOMEBREW_PREFIX/opt/rustup/bin:$HOMEBREW_PREFIX/opt/node@24/bin:$PATH"

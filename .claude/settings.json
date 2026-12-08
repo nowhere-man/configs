@@ -23,11 +23,6 @@
     "padding": 0,
     "refreshInterval": 10
   },
-  "enabledPlugins": {
-    "cc-plugin-agents-md@builtin": false,
-    "cc-plugin-diff@builtin": false,
-    "cc-plugin-plugin-authoring@builtin": false
-  },
   "language": "Simplified Chinese",
   "effortLevel": "high",
   "awaySummaryEnabled": false,
