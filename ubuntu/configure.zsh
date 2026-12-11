@@ -88,4 +88,10 @@ if [[ -f "$agy_dir/settings.json" ]]; then
 fi
 copy_file "$agy_settings" "$agy_dir/settings.json"
 
-print -r -- 'Ubuntu bootstrap complete. Open a new terminal and run zsh to load mise.'
+account="$(id -un)"
+account_entry="$(getent passwd "$account")"
+if [[ "${account_entry##*:}" != /usr/bin/zsh ]]; then
+  run_cmd chsh -s /usr/bin/zsh "$account"
+fi
+
+print -r -- 'Ubuntu bootstrap complete. Sign out of Ubuntu and sign back in to use Zsh by default.'
