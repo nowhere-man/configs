@@ -46,7 +46,7 @@ sudo apt-get update
 # Ubuntu Desktop provides the portal backend.
 # Clang uses the host linker and libstdc++, which pulls in libc6-dev.
 sudo apt-get install -y --no-install-recommends \
-  curl git zsh flatpak binutils libstdc++-15-dev
+  curl git zsh flatpak binutils libstdc++-15-dev ghostty
 
 flatpak remote-add --user --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
 for app in org.mozilla.firefox com.visualstudio.code dev.zed.Zed; do

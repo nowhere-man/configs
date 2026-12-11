@@ -48,11 +48,6 @@ run_cmd zsh -n "$script_dir/.zshrc"
 copy_file "$script_dir/.zshrc" "${ZDOTDIR:-$HOME}/.zshrc"
 run_cmd mkdir -p -- "$HOME/Repos"
 
-if ! command -v ghostty >/dev/null; then
-  run_cmd curl -fsSL https://raw.githubusercontent.com/mkasberg/ghostty-ubuntu/HEAD/install.sh \
-    -o "$installer_tmpdir/ghostty-install.sh"
-  (cd -- "$installer_tmpdir" && run_cmd /bin/bash "$installer_tmpdir/ghostty-install.sh")
-fi
 run_cmd ghostty --version
 copy_file "$script_dir/ghostty/config" "$config_dir/ghostty/config"
 
