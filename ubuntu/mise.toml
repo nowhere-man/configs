@@ -1,0 +1,43 @@
+[tools]
+node = "24"
+python = "latest"
+go = "latest"
+rust = { version = "stable", components = "rust-analyzer" }
+cmake = "latest"
+ninja = "latest"
+uv = "latest"
+ty = "latest"
+github-cli = "latest"
+glab = "latest"
+lazygit = "latest"
+delta = "latest"
+ripgrep = "latest"
+fd = "latest"
+fzf = "latest"
+zoxide = "latest"
+"github:boyter/scc" = "latest"
+jq = "latest"
+yq = "latest"
+bat = "latest"
+eza = "latest"
+yazi = "latest"
+btop = "latest"
+dua = "latest"
+ffmpeg = "latest"
+neovim = "latest"
+claude = "latest"
+codex = "latest"
+grok = "latest"
+antigravity-cli = "latest"
+"npm:jscpd" = "latest"
+"npm:ccstatusline" = "latest"
+
+[tools."github:llvm/llvm-project"]
+version = "23.1.7"
+version_prefix = "llvmorg-"
+asset_pattern = 'LLVM-{{ version }}-Linux-{{ arch(x64="X64", arm64="ARM64") }}.tar.xz'
+strip_components = 1
+bin_path = "bin"
+
+[settings.python]
+compile = false

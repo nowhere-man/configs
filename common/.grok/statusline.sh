@@ -3,7 +3,7 @@
 # 1. Git branch, ahead/behind, staged and unstaged line changes, model, reasoning effort, working directory.
 # 2. Current turn elapsed time, cumulative API wait, session elapsed time.
 # 3. Input tokens, output tokens, cached tokens, cache hit rate, context usage.
-# The last item of each row is right-aligned. Requires jq and macOS timeout.
+# The last item of each row is right-aligned. Requires jq and timeout.
 set -eo pipefail
 
 git_snapshot() {

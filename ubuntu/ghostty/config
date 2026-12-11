@@ -1,0 +1,38 @@
+# --- Fonts ---
+font-family = "MesloLGS Nerd Font Mono"
+font-size = 14
+
+# --- General ---
+working-directory = ~/Repos
+
+# --- Mouse ---
+mouse-hide-while-typing = true
+copy-on-select = clipboard
+right-click-action = paste
+
+# --- Cursor ---
+cursor-style = bar
+cursor-style-blink = true
+cursor-click-to-move = false
+
+# --- Appearance ---
+background-opacity = 1
+background-blur = 0
+maximize = true
+theme = TokyoNight
+
+# --- Performance ---
+scrollback-limit = 10000000
+
+# --- Behavior ---
+confirm-close-surface = true
+
+# --- Shell Integration ---
+shell-integration = zsh
+
+# --- Quick Terminal ---
+quick-terminal-position = top
+quick-terminal-size = 50%
+
+# --- Key Bindings ---
+keybind = ctrl+backquote=toggle_quick_terminal

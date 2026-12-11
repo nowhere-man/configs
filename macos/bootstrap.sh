@@ -103,55 +103,7 @@ run_step() {
   confirm_step "$step_number"
 }
 
-copy_file() {
-  local source_file="$1"
-  local target_file="$2"
-
-  if [[ ! -f "$source_file" ]]; then
-    log_info "Missing source file: $source_file"
-    return 1
-  fi
-
-  run_cmd mkdir -p -- "${target_file:h}"
-  if [[ -e "$target_file" || -L "$target_file" ]]; then
-    run_cmd cp -p -- "$target_file" "$target_file.bak"
-  fi
-  run_cmd cp -p -- "$source_file" "$target_file"
-}
-
-copy_config_dir() {
-  local source_dir="$1"
-  local target_dir="$2"
-  local source_file relative_path
-
-  if [[ ! -d "$source_dir" ]]; then
-    log_info "Missing source directory: $source_dir"
-    return 1
-  fi
-
-  # Copy configuration files individually; preserve other files in the target.
-  for source_file in "$source_dir"/**/*(.DN); do
-    [[ "${source_file:t}" == .DS_Store ]] && continue
-    relative_path="${source_file#$source_dir/}"
-    copy_file "$source_file" "$target_dir/$relative_path"
-    if [[ "$source_file" == *.sh ]]; then
-      run_cmd chmod +x -- "$target_dir/$relative_path"
-    fi
-  done
-}
-
-clone_if_missing() {
-  local repository="$1"
-  local target_dir="$2"
-
-  if [[ -d "$target_dir/.git" ]]; then
-    log_info "Already installed; keep existing checkout: $target_dir"
-    return
-  fi
-
-  run_cmd mkdir -p -- "${target_dir:h}"
-  run_cmd git clone --depth=1 "$repository" "$target_dir"
-}
+source "$repo_dir/common/scripts/bootstrap.zsh"
 
 install_homebrew() {
   local brew_prefix="/opt/homebrew" shell_environment
@@ -186,39 +138,6 @@ install_brew_packages() {
   fi
   log_info "ACTION: Add Homebrew Node and rustup to PATH for remaining steps"
   export PATH="$HOMEBREW_PREFIX/opt/rustup/bin:$HOMEBREW_PREFIX/opt/node@24/bin:$PATH"
-}
-
-install_oh_my_zsh() {
-  if [[ -f "$omz_dir/oh-my-zsh.sh" ]]; then
-    log_info "Oh My Zsh already installed: $omz_dir"
-    return
-  fi
-
-  if [[ -z "$installer_tmpdir" ]]; then
-    log_info "ACTION: Create temporary installer directory"
-    installer_tmpdir="$(mktemp -d)"
-    print -r -- "$installer_tmpdir"
-  fi
-  run_cmd curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh \
-    -o "$installer_tmpdir/oh-my-zsh-install.sh"
-  # Preserve .zshrc until step 8 and keep control in this bootstrap process.
-  run_cmd env ZSH="$omz_dir" RUNZSH=no CHSH=no KEEP_ZSHRC=yes \
-    /bin/sh "$installer_tmpdir/oh-my-zsh-install.sh" --unattended
-  run_cmd test -f "$omz_dir/oh-my-zsh.sh"
-}
-
-install_themes() {
-  clone_if_missing https://github.com/romkatv/powerlevel10k.git \
-    "$custom_dir/themes/powerlevel10k"
-}
-
-install_plugins() {
-  clone_if_missing https://github.com/zsh-users/zsh-autosuggestions.git \
-    "$custom_dir/plugins/zsh-autosuggestions"
-  clone_if_missing https://github.com/zsh-users/zsh-syntax-highlighting.git \
-    "$custom_dir/plugins/zsh-syntax-highlighting"
-  clone_if_missing https://github.com/zsh-users/zsh-completions.git \
-    "$custom_dir/plugins/zsh-completions"
 }
 
 replace_zshrc() {
@@ -268,7 +187,8 @@ install_statusline() {
 }
 
 configure_cli_tools() {
-  copy_config_dir "$repo_dir/.config" "$config_dir"
+  copy_config_dir "$repo_dir/common/.config" "$config_dir"
+  copy_config_dir "$script_dir/.config" "$config_dir"
   run_cmd mkdir -p -- "$HOME/Repos" "$HOME/Documents/Packages/go" \
     "$HOME/Documents/ClaudeCode/Plans"
 }
@@ -347,10 +267,10 @@ run_step 4 "Install Powerlevel10k" install_themes
 run_step 5 "Install Zsh plugins" install_plugins
 
 ## 6. install fonts
-run_step 6 "Install Nerd Fonts" run_cmd zsh -x "$repo_dir/scripts/fonts.sh"
+run_step 6 "Install Nerd Fonts" run_cmd zsh -x "$repo_dir/common/scripts/fonts.sh"
 
 ## 7. git
-run_step 7 "Configure Git and upload GitHub SSH key" run_cmd zsh "$repo_dir/scripts/git.sh"
+run_step 7 "Configure Git and upload GitHub SSH key" run_cmd zsh "$repo_dir/common/scripts/git.sh"
 
 ## 8. replace ~/.zshrc after backing up the original
 run_step 8 "Back up and replace .zshrc" replace_zshrc
@@ -360,15 +280,15 @@ run_step 9 "Install global npm tools" install_node_tools
 
 ## 10. codex status line
 run_step 10 "Install Codex status line" install_statusline \
-  "$repo_dir/.codex/statusline-mcp.sh" "${CODEX_HOME:-$HOME/.codex}/statusline-mcp.sh"
+  "$repo_dir/common/.codex/statusline-mcp.sh" "${CODEX_HOME:-$HOME/.codex}/statusline-mcp.sh"
 
 ## 11. grok status line
 run_step 11 "Install Grok Build status line" install_statusline \
-  "$repo_dir/.grok/statusline.sh" "$HOME/.grok/statusline.sh"
+  "$repo_dir/common/.grok/statusline.sh" "$HOME/.grok/statusline.sh"
 
 ## 12. antigravity status line
 run_step 12 "Install Antigravity CLI status line" install_statusline \
-  "$repo_dir/.gemini/antigravity-cli/statusline.sh" "$HOME/.gemini/antigravity-cli/statusline.sh"
+  "$repo_dir/common/.gemini/antigravity-cli/statusline.sh" "$HOME/.gemini/antigravity-cli/statusline.sh"
 
 ## 13. config: btop, yazi, lazygit, ccstatusline, nvim, zed, vscode
 run_step 13 "Deploy CLI configuration" configure_cli_tools
