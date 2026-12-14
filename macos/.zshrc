@@ -16,29 +16,10 @@ zstyle ':omz:update' mode reminder
 # command execution time
 HIST_STAMPS="yyyy-mm-dd"
 
-# Which plugins would you like to load?
-# Standard plugins can be found in $ZSH/plugins/
-# Custom plugins may be added to $ZSH_CUSTOM/plugins/
-plugins=(git brew zsh-autosuggestions zsh-syntax-highlighting zsh-completions fzf zoxide)
-
-source "$ZSH/oh-my-zsh.sh"
-
-export LANG=en_US.UTF-8
-
-# Preferred editor for local and remote sessions
-if [[ -n $SSH_CONNECTION ]]; then
-  export EDITOR='vim'
-else
-  export EDITOR='nvim'
-fi
-
-# To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
-[[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
-
 # local bin
 PATH="$HOME/.local/bin:$PATH"
 
-#--------------- package managemnt ---------------
+#-------------- package management ---------------
 
 # homebrew
 export HOMEBREW_NO_AUTO_UPDATE=true
@@ -65,11 +46,32 @@ fi
 export GOPATH="$HOME/.golang"
 PATH="$PATH:$GOPATH/bin"
 
-# Xcode Command Line Tools can provide clang-format outside the default PATH.
+# clang-format
 if ! command -v clang-format >/dev/null && clang_format_path="$(xcrun --find clang-format 2>/dev/null)"; then
   PATH="$PATH:${clang_format_path:h}"
 fi
 unset clang_format_path
+
+#------------------- oh my zsh -------------------
+
+# Which plugins would you like to load?
+# Standard plugins can be found in $ZSH/plugins/
+# Custom plugins may be added to $ZSH_CUSTOM/plugins/
+plugins=(git brew zsh-autosuggestions zsh-syntax-highlighting zsh-completions fzf zoxide)
+
+source "$ZSH/oh-my-zsh.sh"
+
+export LANG=en_US.UTF-8
+
+# Preferred editor for local and remote sessions
+if [[ -n $SSH_CONNECTION ]]; then
+  export EDITOR='vim'
+else
+  export EDITOR='nvim'
+fi
+
+# To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
+[[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
 
 #------------------ app configs ------------------
 
@@ -81,16 +83,16 @@ alias lt='eza --tree --level=2 --icons=auto'
 
 # yazi
 function y() {
-	local tmp cwd; tmp="$(mktemp -t "yazi-cwd.XXXXXX")"
-	command yazi "$@" --cwd-file="$tmp"
-	IFS= read -r -d '' cwd < "$tmp"
-	[ "$cwd" != "$PWD" ] && [ -d "$cwd" ] && builtin cd -- "$cwd" || builtin true
-	command rm -f -- "$tmp"
+  local tmp cwd
+  tmp="$(mktemp -t "yazi-cwd.XXXXXX")" || return
+  command yazi "$@" --cwd-file="$tmp"
+  IFS= read -r -d '' cwd < "$tmp"
+  [[ "$cwd" != "$PWD" && -d "$cwd" ]] && builtin cd -- "$cwd"
+  command rm -f -- "$tmp"
 }
 
 # lazy-git
 export LG_CONFIG_FILE="${XDG_CONFIG_HOME:-$HOME/.config}/lazygit/config.yml"
-
 
 # export PATH
 export PATH

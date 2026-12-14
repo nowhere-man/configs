@@ -1,6 +1,7 @@
 [tools]
 node = "24"
 go = "latest"
+"go:golang.org/x/tools/gopls" = "latest"
 rust = { version = "stable", components = "rust-analyzer" }
 uv = "latest"
 ty = "latest"
@@ -19,6 +20,7 @@ eza = "latest"
 yazi = "latest"
 dua = "latest"
 "aqua:neovim/neovim" = "latest"
+tree-sitter = "latest"
 claude = "latest"
 codex = "latest"
 grok = "latest"

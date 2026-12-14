@@ -280,7 +280,7 @@ run_step 4 "Install Powerlevel10k" install_themes
 run_step 5 "Install Zsh plugins" install_plugins
 
 ## 6. install fonts
-run_step 6 "Install Nerd Fonts" run_cmd zsh -x "$repo_dir/common/scripts/fonts.sh"
+run_step 6 "Install Nerd Fonts" run_cmd zsh -x "$repo_dir/common/scripts/fonts.sh" "$HOME/Library/Fonts"
 
 ## 7. git
 run_step 7 "Configure Git and upload GitHub SSH key" run_cmd zsh "$repo_dir/common/scripts/git.sh"

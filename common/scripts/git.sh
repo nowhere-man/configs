@@ -1,6 +1,5 @@
 #!/bin/zsh
-# Apply the global Git configuration, then set up GitHub SSH access.
-# Requires git, delta and gh on PATH.
+# Apply the global Git configuration. Ubuntu offers GitHub setup separately.
 
 set -e
 
@@ -29,4 +28,6 @@ set_git_config delta.side-by-side true
 set_git_config delta.line-numbers true
 set_git_config merge.conflictStyle zdiff3
 
-zsh "${0:A:h}/github.sh"
+if [[ "${1:-}" != --skip-github ]]; then
+  zsh "${0:A:h}/github.sh"
+fi

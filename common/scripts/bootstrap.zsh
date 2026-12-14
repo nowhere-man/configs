@@ -21,7 +21,7 @@ copy_file() {
   fi
 
   run_cmd mkdir -p -- "${target_file:h}"
-  if [[ -e "$target_file" || -L "$target_file" ]]; then
+  if [[ ( -e "$target_file" || -L "$target_file" ) && ! -e "$target_file.bak" && ! -L "$target_file.bak" ]]; then
     run_cmd cp -p -- "$target_file" "$target_file.bak"
   fi
   run_cmd cp -p -- "$source_file" "$target_file"

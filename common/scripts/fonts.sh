@@ -1,8 +1,16 @@
 #!/bin/zsh
+# Install the Nerd Fonts used by the terminal and editor configs.
+# usage: fonts.sh <fonts-dir>
+# The caller passes the platform's font directory (macOS: ~/Library/Fonts,
+# Ubuntu: ~/.local/share/fonts) so this script has no platform assumption.
 
 set -euo pipefail
 
-fonts_dir="${BOOTSTRAP_FONTS_DIR:-$HOME/Library/Fonts}"
+if [[ $# -ne 1 || -z "$1" ]]; then
+  print -u2 -- "usage: fonts.sh <fonts-dir>"
+  exit 1
+fi
+fonts_dir="$1"
 tmpdir=""
 
 cleanup() {

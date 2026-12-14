@@ -1,0 +1,4 @@
+[mgr]
+prepend_keymap = [
+  { on = ["g", "r"], run = "cd ~/Repos", desc = "Go to repositories" },
+]

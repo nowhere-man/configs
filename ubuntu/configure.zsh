@@ -31,21 +31,16 @@ prepare_temp_dir() {
 }
 
 install_mise_tools() {
-  local mise_config="$config_dir/mise/conf.d/configs-ubuntu.toml" missing
+  local mise_config="$config_dir/mise/conf.d/configs-ubuntu.toml"
   if ! command -v mise >/dev/null; then
     prepare_temp_dir
     run_cmd curl -fsSL https://mise.run -o "$installer_tmpdir/mise.sh"
     run_cmd env MISE_INSTALL_PATH="$HOME/.local/bin/mise" /bin/sh "$installer_tmpdir/mise.sh"
   fi
-  # This is a global Mise config fragment. Scope detection to the home directory.
+  # Run from home so project-specific tools are not installed.
   copy_file "$script_dir/mise/mise.toml" "$mise_config"
   cd -- "$HOME"
-  missing="$(mise ls --missing --json)"
-  if jq -e 'length > 0' <<< "$missing" >/dev/null; then
-    run_cmd mise install
-  else
-    log_info 'Mise tools already installed.'
-  fi
+  run_cmd mise install || log_info 'WARNING: Some Mise tools failed to install. Run mise install to retry.'
 }
 
 configure_shell() {
@@ -66,7 +61,7 @@ ensure_executable() {
 }
 
 install_fonts() {
-  run_cmd env BOOTSTRAP_FONTS_DIR="$fonts_dir" zsh "$common_dir/scripts/fonts.sh"
+  run_cmd zsh "$common_dir/scripts/fonts.sh" "$fonts_dir"
   # Without -f, fc-cache rebuilds only the caches that are out of date.
   run_cmd fc-cache "$fonts_dir"
 }
@@ -152,7 +147,7 @@ export PATH="$HOME/.local/bin:$PATH"
 
 ## 1. Install tools before using GitHub CLI or the language servers.
 run_step 'Install Mise tools' install_mise_tools
-run_step 'Configure Git and GitHub SSH' mise exec -- zsh "$common_dir/scripts/git.sh"
+run_step 'Configure Git' zsh "$common_dir/scripts/git.sh" --skip-github
 
 ## 2. Prepare shell dependencies before deploying .zshrc.
 run_step 'Configure Zsh' configure_shell
@@ -168,3 +163,9 @@ case "${XDG_CURRENT_DESKTOP:-}" in
   *) log_info 'Skipping GNOME settings outside a GNOME session.' ;;
 esac
 run_step 'Set login shell' configure_login_shell
+
+## 5. GitHub login is optional and must not retry unrelated Mise installs.
+if read -r 'answer?Set up GitHub SSH access? [y/N] ' && [[ "$answer" == [yY] ]]; then
+  MISE_AUTO_INSTALL=false mise exec -- zsh "$common_dir/scripts/github.sh" ||
+    log_info 'WARNING: GitHub SSH setup failed. Continuing bootstrap.'
+fi

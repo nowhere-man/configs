@@ -16,14 +16,31 @@ zstyle ':omz:update' mode reminder
 # command execution time
 HIST_STAMPS="yyyy-mm-dd"
 
+# local bin
+PATH="$HOME/.local/bin:$PATH"
+
+#------------------ dev runtime ------------------
+
+# golang
+export GOPATH="$HOME/.golang"
+PATH="$PATH:$GOPATH/bin"
+
+#--------------- package management --------------
+
+# Mise must activate after the PATH entries above, because its hook rebuilds
+# PATH whenever the working directory changes.
+if command -v mise >/dev/null; then
+  eval "$(mise activate zsh)"
+fi
+
+#------------------- oh my zsh -------------------
+
 # Which plugins would you like to load?
 # Standard plugins can be found in $ZSH/plugins/
 # Custom plugins may be added to $ZSH_CUSTOM/plugins/
 plugins=(git zsh-autosuggestions zsh-syntax-highlighting zsh-completions fzf zoxide)
 
 source "$ZSH/oh-my-zsh.sh"
-
-export LANG=en_US.UTF-8
 
 # Preferred editor for local and remote sessions
 if [[ -n $SSH_CONNECTION ]]; then
@@ -34,22 +51,6 @@ fi
 
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
-
-# local bin
-PATH="$HOME/.local/bin:$PATH"
-
-#--------------- package managemnt ---------------
-
-# Mise
-if command -v mise >/dev/null; then
-  eval "$(mise activate zsh)"
-fi
-
-#------------------ dev runtime ------------------
-
-# golang
-export GOPATH="$HOME/.golang"
-PATH="$PATH:$GOPATH/bin"
 
 #------------------ app configs ------------------
 

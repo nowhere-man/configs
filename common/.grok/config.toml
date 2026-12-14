@@ -31,7 +31,6 @@ refresh_interval = 10
 auto_update = false
 session_picker_grouped = true
 
-
 [features]
 codebase_indexing = false
 feedback = false
@@ -40,6 +39,3 @@ session_recap = false
 
 [telemetry]
 trace_upload = false
-
-[sandbox]
-profile = "workspace"

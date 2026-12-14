@@ -41,6 +41,16 @@ write_if_changed() {
 }
 
 configure_hostname() {
+  if ! grep -Eq '^[[:space:]]*127\.0\.1\.1[[:space:]]+ubuntu([[:space:]]|$)' /etc/hosts; then
+    if [[ ! -e /etc/hosts.bak ]]; then
+      sudo cp -p /etc/hosts /etc/hosts.bak
+    fi
+    if grep -Eq '^[[:space:]]*127\.0\.1\.1[[:space:]]+' /etc/hosts; then
+      sudo sed -E -i 's/^([[:space:]]*127\.0\.1\.1[[:space:]]+)[^[:space:]#]+/\1ubuntu/' /etc/hosts
+    else
+      printf '127.0.1.1\tubuntu\n' | sudo tee -a /etc/hosts >/dev/null
+    fi
+  fi
   if [[ "$(hostnamectl --static)" != ubuntu ]]; then
     sudo hostnamectl set-hostname ubuntu
   fi
@@ -193,7 +203,7 @@ install_packages() {
   local package
   local -a missing=() packages=(
     # Base system and shell
-    ca-certificates curl git python3 openssh-client openssh-server zsh unzip fontconfig
+    ca-certificates curl git python3 openssh-client openssh-server zsh vim unzip fontconfig
     # Build toolchain
     build-essential cmake gdb pkg-config
     # C/C++ language servers

@@ -5,9 +5,6 @@ show_symlink = true
 linemode = "size"
 sort_by = "natural"
 ratio = [1, 4, 3]
-prepend_keymap = [
-  { on = ["g", "r"], run = "cd ~/Repos", desc = "Go to repositories" },
-]
 
 [opener]
 edit = [
