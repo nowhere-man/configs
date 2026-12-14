@@ -3,15 +3,15 @@
 set -euo pipefail
 
 fonts_dir="${BOOTSTRAP_FONTS_DIR:-$HOME/Library/Fonts}"
-tmpdir=$(mktemp -d)
+tmpdir=""
 
 cleanup() {
-  rm -rf "$tmpdir"
+  if [[ -n "$tmpdir" ]]; then
+    rm -rf "$tmpdir"
+  fi
 }
 
 trap cleanup EXIT
-
-mkdir -p "$fonts_dir"
 
 install_fonts() {
   local archive_name="$1"
@@ -30,6 +30,10 @@ install_fonts() {
     return 0
   fi
 
+  if [[ -z "$tmpdir" ]]; then
+    tmpdir="$(mktemp -d)"
+    mkdir -p "$fonts_dir"
+  fi
   local archive_path="$tmpdir/${archive_name}.zip"
 
   curl -fL \

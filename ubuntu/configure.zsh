@@ -1,85 +1,170 @@
 #!/bin/zsh
+# User-level half of the Ubuntu bootstrap: Mise tools, Git/GitHub, Zsh, fonts,
+# application settings, GNOME settings and the login shell. Needs no root and
+# is called by bootstrap.sh after the APT packages (zsh, curl, jq, ...) exist.
 
 set -euo pipefail
 
 script_dir="${0:A:h}"
 common_dir="${script_dir:h}/common"
 config_dir="${XDG_CONFIG_HOME:-$HOME/.config}"
+fonts_dir="${XDG_DATA_HOME:-$HOME/.local/share}/fonts"
 omz_dir="$HOME/.oh-my-zsh"
 custom_dir="${ZSH_CUSTOM:-$omz_dir/custom}"
-installer_tmpdir="$(mktemp -d)"
-trap 'rm -rf -- "$installer_tmpdir"' EXIT
+installer_tmpdir=""
+trap 'if [[ -n "$installer_tmpdir" ]]; then rm -rf -- "$installer_tmpdir"; fi' EXIT
 
+source "$common_dir/scripts/lib.sh"
+
+# run_cmd COMMAND [ARG...]: log a state-changing command, then run it.
 run_cmd() {
-  print -r -- "ACTION: ${(q)@}"
+  log_info "ACTION: ${(q)@}"
   "$@"
-}
-
-log_info() {
-  print -r -- "$*"
 }
 
 source "$common_dir/scripts/bootstrap.zsh"
 
+prepare_temp_dir() {
+  if [[ -z "$installer_tmpdir" ]]; then
+    installer_tmpdir="$(mktemp -d)"
+  fi
+}
+
+install_mise_tools() {
+  local mise_config="$config_dir/mise/conf.d/configs-ubuntu.toml" missing
+  if ! command -v mise >/dev/null; then
+    prepare_temp_dir
+    run_cmd curl -fsSL https://mise.run -o "$installer_tmpdir/mise.sh"
+    run_cmd env MISE_INSTALL_PATH="$HOME/.local/bin/mise" /bin/sh "$installer_tmpdir/mise.sh"
+  fi
+  # This is a global Mise config fragment. Scope detection to the home directory.
+  copy_file "$script_dir/mise/mise.toml" "$mise_config"
+  cd -- "$HOME"
+  missing="$(mise ls --missing --json)"
+  if jq -e 'length > 0' <<< "$missing" >/dev/null; then
+    run_cmd mise install
+  else
+    log_info 'Mise tools already installed.'
+  fi
+}
+
+configure_shell() {
+  install_oh_my_zsh
+  install_themes
+  install_plugins
+  run_cmd zsh -n "$script_dir/.zshrc"
+  copy_file "$script_dir/.zshrc" "${ZDOTDIR:-$HOME}/.zshrc"
+  if [[ ! -d "$HOME/Repos" ]]; then
+    run_cmd mkdir -p -- "$HOME/Repos"
+  fi
+}
+
+ensure_executable() {
+  if [[ ! -x "$1" ]]; then
+    run_cmd chmod +x -- "$1"
+  fi
+}
+
+install_fonts() {
+  run_cmd env BOOTSTRAP_FONTS_DIR="$fonts_dir" zsh "$common_dir/scripts/fonts.sh"
+  # Without -f, fc-cache rebuilds only the caches that are out of date.
+  run_cmd fc-cache "$fonts_dir"
+}
+
+configure_apps() {
+  local tool
+  create_agent_directories
+  copy_file "$script_dir/ghostty/config" "$config_dir/ghostty/config"
+  # Zed is not installed here; its settings are ready for when it is.
+  for tool in btop ccstatusline lazygit nvim yazi zed; do
+    copy_config_dir "$common_dir/.config/$tool" "$config_dir/$tool"
+  done
+}
+
+configure_statuslines() {
+  local codex_dir="${CODEX_HOME:-$HOME/.codex}"
+  local agy_dir="$HOME/.gemini/antigravity-cli"
+
+  copy_file "$common_dir/.codex/statusline-mcp.sh" "$codex_dir/statusline-mcp.sh"
+  copy_file "$common_dir/.grok/statusline.sh" "$HOME/.grok/statusline.sh"
+  copy_file "$common_dir/.gemini/antigravity-cli/statusline.sh" "$agy_dir/statusline.sh"
+  copy_file "$common_dir/.gemini/antigravity-cli/settings.json" "$agy_dir/settings.json"
+  ensure_executable "$codex_dir/statusline-mcp.sh"
+  ensure_executable "$HOME/.grok/statusline.sh"
+  ensure_executable "$agy_dir/statusline.sh"
+}
+
+set_if_changed() {
+  local schema="$1" key="$2" value="$3" current
+  current="$(gsettings get "$schema" "$key")"
+  if [[ "$current" != "$value" ]]; then
+    gsettings set "$schema" "$key" "$value"
+  fi
+}
+
+configure_gnome() {
+  local input_sources=org.gnome.desktop.input-sources
+  local pinyin=com.github.libpinyin.ibus-libpinyin.libpinyin
+  local alarm_entry="$config_dir/autostart/org.gnome.Evolution-alarm-notify.desktop"
+  local unit load_state
+
+  set_if_changed "$input_sources" sources "[('ibus', 'libpinyin')]"
+  set_if_changed "$pinyin" init-chinese false
+  set_if_changed "$pinyin" english-input-mode true
+  set_if_changed "$pinyin" main-switch "'<Shift>'"
+
+  if ! grep -qx 'Hidden=true' "$alarm_entry" 2>/dev/null; then
+    mkdir -p -- "${alarm_entry:h}"
+    printf '%s\n' '[Desktop Entry]' 'Hidden=true' > "$alarm_entry"
+  fi
+  for unit in evolution-source-registry.service evolution-calendar-factory.service \
+    evolution-addressbook-factory.service evolution-user-prompter.service; do
+    if ! load_state="$(systemctl --user show --property=LoadState --value "$unit")" &&
+       [[ "$load_state" != not-found ]]; then
+      return 1
+    fi
+    if [[ "$load_state" == not-found ]]; then
+      continue
+    elif [[ "$load_state" != masked ]]; then
+      run_cmd systemctl --user mask --now "$unit"
+    elif systemctl --user is-active --quiet "$unit"; then
+      run_cmd systemctl --user stop "$unit"
+    fi
+  done
+  if pgrep -f '^/usr/libexec/evolution-data-server/evolution-alarm-notify$' >/dev/null; then
+    pkill -f '^/usr/libexec/evolution-data-server/evolution-alarm-notify$' || true
+  fi
+}
+
+configure_login_shell() {
+  local account account_entry
+  account="$(id -un)"
+  account_entry="$(getent passwd "$account")"
+  if [[ "${account_entry##*:}" != /usr/bin/zsh ]]; then
+    run_cmd chsh -s /usr/bin/zsh "$account"
+  fi
+}
+
+# 'step' is global so the trap can name the failing step.
+step='initialize user configuration'
+trap 'log_info "FAILED $step (exit $?)" >&2' ZERR
 export PATH="$HOME/.local/bin:$PATH"
-if ! command -v mise >/dev/null; then
-  run_cmd curl -fsSL https://mise.run -o "$installer_tmpdir/mise.sh"
-  run_cmd env MISE_INSTALL_PATH="$HOME/.local/bin/mise" /bin/sh "$installer_tmpdir/mise.sh"
-fi
-mise_config="$config_dir/mise/conf.d/configs-ubuntu.toml"
-copy_file "$script_dir/mise.toml" "$mise_config"
-run_cmd mise trust "$mise_config"
-cd -- "$HOME"
-run_cmd mise install
-run_cmd mise exec -- node --version
-run_cmd mise exec -- rust-analyzer --version
-printf '#include <iostream>\nint main() { std::cout << "Clang C++ OK\\n"; }\n' > "$installer_tmpdir/clang-check.cpp"
-run_cmd clang++ "$installer_tmpdir/clang-check.cpp" -o "$installer_tmpdir/clang-check"
-run_cmd "$installer_tmpdir/clang-check"
-run_cmd mise exec -- agy --version
-run_cmd mise exec -- zsh "$common_dir/scripts/git.sh"
 
-install_oh_my_zsh
-install_themes
-install_plugins
-run_cmd env BOOTSTRAP_FONTS_DIR="${XDG_DATA_HOME:-$HOME/.local/share}/fonts" zsh "$common_dir/scripts/fonts.sh"
-run_cmd fc-cache -f
-run_cmd zsh -n "$script_dir/.zshrc"
-copy_file "$script_dir/.zshrc" "${ZDOTDIR:-$HOME}/.zshrc"
-run_cmd mkdir -p -- "$HOME/Repos"
+## 1. Install tools before using GitHub CLI or the language servers.
+run_step 'Install Mise tools' install_mise_tools
+run_step 'Configure Git and GitHub SSH' mise exec -- zsh "$common_dir/scripts/git.sh"
 
-run_cmd ghostty --version
-copy_file "$script_dir/ghostty/config" "$config_dir/ghostty/config"
+## 2. Prepare shell dependencies before deploying .zshrc.
+run_step 'Configure Zsh' configure_shell
+run_step 'Install fonts' install_fonts
 
-for tool in btop ccstatusline lazygit nvim yazi; do
-  copy_config_dir "$common_dir/.config/$tool" "$config_dir/$tool"
-done
+## 3. Deploy application configuration and statuslines.
+run_step 'Deploy application settings' configure_apps
+run_step 'Deploy statuslines' configure_statuslines
 
-jq -s '.[0] * .[1]' "$common_dir/.config/vscode/settings.json" \
-  "$script_dir/vscode-settings.json" > "$installer_tmpdir/vscode-settings.json"
-copy_file "$installer_tmpdir/vscode-settings.json" "$config_dir/Code/User/settings.json"
-copy_config_dir "$common_dir/.config/zed" "$config_dir/zed"
-
-codex_dir="${CODEX_HOME:-$HOME/.codex}"
-copy_file "$common_dir/.codex/statusline-mcp.sh" "$codex_dir/statusline-mcp.sh"
-copy_file "$common_dir/.grok/statusline.sh" "$HOME/.grok/statusline.sh"
-run_cmd chmod +x -- "$codex_dir/statusline-mcp.sh" "$HOME/.grok/statusline.sh"
-
-agy_dir="$HOME/.gemini/antigravity-cli"
-copy_file "$common_dir/.gemini/antigravity-cli/statusline.sh" "$agy_dir/statusline.sh"
-run_cmd chmod +x -- "$agy_dir/statusline.sh"
-agy_settings="$script_dir/antigravity-settings.json"
-if [[ -f "$agy_dir/settings.json" ]]; then
-  mise exec -- jq -s '.[0] * .[1]' "$agy_dir/settings.json" "$agy_settings" \
-    > "$installer_tmpdir/antigravity-settings.json"
-  agy_settings="$installer_tmpdir/antigravity-settings.json"
-fi
-copy_file "$agy_settings" "$agy_dir/settings.json"
-
-account="$(id -un)"
-account_entry="$(getent passwd "$account")"
-if [[ "${account_entry##*:}" != /usr/bin/zsh ]]; then
-  run_cmd chsh -s /usr/bin/zsh "$account"
-fi
-
-print -r -- 'Ubuntu bootstrap complete. Sign out of Ubuntu and sign back in to use Zsh by default.'
+## 4. Apply desktop settings to the active user session, then set the login shell.
+case "${XDG_CURRENT_DESKTOP:-}" in
+  *GNOME*) run_step 'Configure GNOME input and Evolution' configure_gnome ;;
+  *) log_info 'Skipping GNOME settings outside a GNOME session.' ;;
+esac
+run_step 'Set login shell' configure_login_shell

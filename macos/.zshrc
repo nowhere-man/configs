@@ -3,9 +3,6 @@ if [[ -r "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh" ]]
   source "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh"
 fi
 
-# If you come from bash you might have to change your $PATH.
-# export PATH=$HOME/bin:$HOME/.local/bin:/usr/local/bin:$PATH
-
 # Path to your Oh My Zsh installation.
 export ZSH="$HOME/.oh-my-zsh"
 
@@ -13,10 +10,10 @@ export ZSH="$HOME/.oh-my-zsh"
 # See https://github.com/ohmyzsh/ohmyzsh/wiki/Themes
 ZSH_THEME="powerlevel10k/powerlevel10k"
 
-# Uncomment one of the following lines to change the auto-update behavior
+# auto-update behavior
 zstyle ':omz:update' mode reminder
 
-# Uncomment the following line if you want to change the command execution time
+# command execution time
 HIST_STAMPS="yyyy-mm-dd"
 
 # Which plugins would you like to load?
@@ -35,13 +32,48 @@ else
   export EDITOR='nvim'
 fi
 
-# Compilation flags
-export ARCHFLAGS="-arch $(uname -m)"
-
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
 
-# personal aliases
+# local bin
+PATH="$HOME/.local/bin:$PATH"
+
+#--------------- package managemnt ---------------
+
+# homebrew
+export HOMEBREW_NO_AUTO_UPDATE=true
+export HOMEBREW_NO_ENV_HINTS=1
+if [[ -x /opt/homebrew/bin/brew ]]; then
+  eval "$(/opt/homebrew/bin/brew shellenv)"
+elif [[ -x /usr/local/bin/brew ]]; then
+  eval "$(/usr/local/bin/brew shellenv)"
+fi
+
+#------------------ dev runtime ------------------
+
+# node
+if [[ -n "${HOMEBREW_PREFIX:-}" ]]; then
+  PATH="$HOMEBREW_PREFIX/opt/node@24/bin:$PATH"
+fi
+
+# rust
+if [[ -n "${HOMEBREW_PREFIX:-}" ]]; then
+  PATH="$HOMEBREW_PREFIX/opt/rustup/bin:$PATH"
+fi
+
+# golang
+export GOPATH="$HOME/.golang"
+PATH="$PATH:$GOPATH/bin"
+
+# Xcode Command Line Tools can provide clang-format outside the default PATH.
+if ! command -v clang-format >/dev/null && clang_format_path="$(xcrun --find clang-format 2>/dev/null)"; then
+  PATH="$PATH:${clang_format_path:h}"
+fi
+unset clang_format_path
+
+#------------------ app configs ------------------
+
+# eza
 alias ls='eza --icons=auto'
 alias ll='eza -lah --icons=auto'
 alias la='eza -a --icons=auto'
@@ -56,33 +88,9 @@ function y() {
 	command rm -f -- "$tmp"
 }
 
-# homebrew
-export HOMEBREW_NO_AUTO_UPDATE=true
-export HOMEBREW_NO_ENV_HINTS=1
-if [[ -x /opt/homebrew/bin/brew ]]; then
-  eval "$(/opt/homebrew/bin/brew shellenv)"
-elif [[ -x /usr/local/bin/brew ]]; then
-  eval "$(/usr/local/bin/brew shellenv)"
-fi
-
-# node
-if [[ -n "${HOMEBREW_PREFIX:-}" ]]; then
-  PATH="$HOMEBREW_PREFIX/opt/node@24/bin:$PATH"
-fi
-
-# rust
-if [[ -n "${HOMEBREW_PREFIX:-}" ]]; then
-  PATH="$HOMEBREW_PREFIX/opt/rustup/bin:$PATH"
-fi
-
-# golang
-export GOPATH="$HOME/Documents/Packages/go"
-PATH="$PATH:$GOPATH/bin"
-
+# lazy-git
 export LG_CONFIG_FILE="${XDG_CONFIG_HOME:-$HOME/.config}/lazygit/config.yml"
 
-# local bin
-PATH="$HOME/.local/bin:$PATH"
 
 # export PATH
 export PATH

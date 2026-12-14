@@ -1,9 +1,0 @@
-{
-  "statusLine": {
-    "type": "command",
-    "command": "$HOME/.gemini/antigravity-cli/statusline.sh",
-    "enabled": true,
-    "padding": 0,
-    "stack_with_default": false
-  }
-}

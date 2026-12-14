@@ -71,13 +71,19 @@
     "remote.autoForwardPortsSource": "hybrid",
     "scm.defaultViewMode": "tree",
     "search.defaultViewMode": "tree",
-    "security.workspace.trust.enabled": true,
+    "security.workspace.trust.enabled": false,
     "security.workspace.trust.untrustedFiles": "open",
     "telemetry.feedback.enabled": false,
     "terminal.integrated.copyOnSelection": true,
-    "terminal.integrated.defaultProfile.linux": "bash",
+    "terminal.integrated.defaultProfile.linux": "zsh",
     "terminal.integrated.fontFamily": "MesloLGS Nerd Font Mono",
     "terminal.integrated.ignoreBracketedPasteMode": true,
+    "terminal.integrated.profiles.linux": {
+        "zsh": {
+            "path": "/usr/bin/zsh",
+            "overrideName": true
+        }
+    },
     "window.confirmBeforeClose": "always",
     "window.titleBarStyle": "custom",
     "workbench.editor.enablePreview": false,

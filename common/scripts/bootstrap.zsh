@@ -1,3 +1,12 @@
+create_agent_directories() {
+  local directory
+  for directory in "$HOME/Documents"/{Agents,Codex,Claude}; do
+    if [[ ! -d "$directory" ]]; then
+      run_cmd mkdir -p -- "$directory"
+    fi
+  done
+}
+
 copy_file() {
   local source_file="$1"
   local target_file="$2"
@@ -5,6 +14,10 @@ copy_file() {
   if [[ ! -f "$source_file" ]]; then
     log_info "Missing source file: $source_file"
     return 1
+  fi
+
+  if cmp -s -- "$source_file" "$target_file"; then
+    return 0
   fi
 
   run_cmd mkdir -p -- "${target_file:h}"
@@ -29,7 +42,7 @@ copy_config_dir() {
     [[ "${source_file:t}" == .DS_Store ]] && continue
     relative_path="${source_file#$source_dir/}"
     copy_file "$source_file" "$target_dir/$relative_path"
-    if [[ "$source_file" == *.sh ]]; then
+    if [[ "$source_file" == *.sh && ! -x "$target_dir/$relative_path" ]]; then
       run_cmd chmod +x -- "$target_dir/$relative_path"
     fi
   done

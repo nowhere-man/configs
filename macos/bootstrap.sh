@@ -8,7 +8,7 @@ zshrc="${ZDOTDIR:-$HOME}/.zshrc"
 config_dir="${XDG_CONFIG_HOME:-$HOME/.config}"
 omz_dir="$HOME/.oh-my-zsh"
 custom_dir="${ZSH_CUSTOM:-$omz_dir/custom}"
-log_file="${BOOTSTRAP_LOG_FILE:-$repo_dir/bootstrap.log}"
+log_file="${BOOTSTRAP_LOG_FILE:-/tmp/bootstrap.log}"
 installer_tmpdir=""
 current_step=""
 step_running=false
@@ -129,7 +129,7 @@ install_homebrew() {
   eval "$shell_environment"
 }
 
-install_brew_packages() {
+install_brew_packages_and_services() {
   if brew bundle check --no-upgrade --file="$script_dir/brew/.Brewfile"; then
     log_info "All Brewfile dependencies are already satisfied. Skipping installation."
   else
@@ -138,6 +138,18 @@ install_brew_packages() {
   fi
   log_info "ACTION: Add Homebrew Node and rustup to PATH for remaining steps"
   export PATH="$HOMEBREW_PREFIX/opt/rustup/bin:$HOMEBREW_PREFIX/opt/node@24/bin:$PATH"
+  configure_tailscale_service
+}
+
+configure_tailscale_service() {
+  local brew_bin="$HOMEBREW_PREFIX/bin/brew" service_info
+  # The formula requires root. A LaunchDaemon starts at boot before login.
+  service_info="$(sudo "$brew_bin" services info tailscale --json)"
+  if jq -e '.[0] | .registered and .running' <<< "$service_info" >/dev/null; then
+    log_info "Tailscale is already registered and running. Skipping."
+  else
+    run_cmd sudo "$brew_bin" services start tailscale
+  fi
 }
 
 replace_zshrc() {
@@ -189,8 +201,9 @@ install_statusline() {
 configure_cli_tools() {
   copy_config_dir "$repo_dir/common/.config" "$config_dir"
   copy_config_dir "$script_dir/.config" "$config_dir"
-  run_cmd mkdir -p -- "$HOME/Repos" "$HOME/Documents/Packages/go" \
+  run_cmd mkdir -p -- "$HOME/Repos" "$HOME/.golang" \
     "$HOME/Documents/ClaudeCode/Plans"
+  create_agent_directories
 }
 
 configure_ghostty() {
@@ -254,8 +267,8 @@ fi
 ## 1. install brew and initialize its environment
 run_step 1 "Install Homebrew" install_homebrew
 
-## 2. brew install, including desktop apps and AI CLIs
-run_step 2 "Install Brewfile packages and activate Node and rustup PATH" install_brew_packages
+## 2. Install Brewfile packages before starting the Tailscale LaunchDaemon.
+run_step 2 "Install Brewfile packages and enable Tailscale at boot" install_brew_packages_and_services
 
 ## 3. install oh-my-zsh without replacing .zshrc or launching a shell
 run_step 3 "Install Oh My Zsh" install_oh_my_zsh
@@ -290,7 +303,7 @@ run_step 11 "Install Grok Build status line" install_statusline \
 run_step 12 "Install Antigravity CLI status line" install_statusline \
   "$repo_dir/common/.gemini/antigravity-cli/statusline.sh" "$HOME/.gemini/antigravity-cli/statusline.sh"
 
-## 13. config: btop, yazi, lazygit, ccstatusline, nvim, zed, vscode
+## 13. config: btop, yazi, lazygit, ccstatusline, nvim, zed
 run_step 13 "Deploy CLI configuration" configure_cli_tools
 
 ## 14. ghostty

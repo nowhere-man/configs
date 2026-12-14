@@ -7,18 +7,18 @@
 # ------------------------------------------------------------
 
 brew "python3"
-brew "node@24"
-brew "go"
-brew "rustup"
-brew "llvm"
-brew "lld"
-brew "lldb"
-brew "clang-format"
-brew "cmake"
-brew "ninja"
-brew "gopls"
 brew "uv"
 brew "ty"
+
+brew "node@24"
+
+brew "go"
+brew "gopls"
+
+brew "rustup"
+
+brew "cmake"
+
 
 # ------------------------------------------------------------
 # Git
@@ -42,6 +42,7 @@ brew "jq"
 brew "yq"
 brew "bat"
 brew "eza"
+brew "tailscale"
 
 # ------------------------------------------------------------
 # System Utilities
@@ -76,14 +77,14 @@ cask "ghostty"
 
 cask "appcleaner"
 cask "the-unarchiver"
-cask "orbstack"
 
 # ------------------------------------------------------------
 # Editors / Notes
 # ------------------------------------------------------------
 
-brew "neovim"
 brew "tree-sitter-cli"
+brew "neovim"
+
 cask "zed"
 cask "visual-studio-code"
 cask "markedit"

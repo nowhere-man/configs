@@ -1,6 +1,6 @@
 # --- Fonts ---
 font-family = "MesloLGS Nerd Font Mono"
-font-size = 14
+font-size = 12
 
 # --- General ---
 working-directory = ~/Repos

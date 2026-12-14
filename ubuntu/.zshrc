@@ -1,35 +1,65 @@
+# Enable Powerlevel10k instant prompt.
 if [[ -r "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh" ]]; then
   source "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh"
 fi
 
-export PATH="$HOME/.local/bin:$PATH"
-if command -v mise >/dev/null; then
-  eval "$(mise activate zsh)"
-fi
-
+# Path to your Oh My Zsh installation.
 export ZSH="$HOME/.oh-my-zsh"
 
+# Set name of the theme to load
+# See https://github.com/ohmyzsh/ohmyzsh/wiki/Themes
 ZSH_THEME="powerlevel10k/powerlevel10k"
 
+# auto-update behavior
 zstyle ':omz:update' mode reminder
 
+# command execution time
 HIST_STAMPS="yyyy-mm-dd"
 
+# Which plugins would you like to load?
+# Standard plugins can be found in $ZSH/plugins/
+# Custom plugins may be added to $ZSH_CUSTOM/plugins/
 plugins=(git zsh-autosuggestions zsh-syntax-highlighting zsh-completions fzf zoxide)
 
 source "$ZSH/oh-my-zsh.sh"
 
+export LANG=en_US.UTF-8
+
+# Preferred editor for local and remote sessions
+if [[ -n $SSH_CONNECTION ]]; then
+  export EDITOR='vim'
+else
+  export EDITOR='nvim'
+fi
+
+# To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
 
-export EDITOR=nvim
+# local bin
+PATH="$HOME/.local/bin:$PATH"
 
-export LG_CONFIG_FILE="${XDG_CONFIG_HOME:-$HOME/.config}/lazygit/config.yml"
+#--------------- package managemnt ---------------
 
+# Mise
+if command -v mise >/dev/null; then
+  eval "$(mise activate zsh)"
+fi
+
+#------------------ dev runtime ------------------
+
+# golang
+export GOPATH="$HOME/.golang"
+PATH="$PATH:$GOPATH/bin"
+
+#------------------ app configs ------------------
+
+# eza
 alias ls='eza --icons=auto'
 alias ll='eza -lah --icons=auto'
 alias la='eza -a --icons=auto'
 alias lt='eza --tree --level=2 --icons=auto'
 
+# yazi
 function y() {
   local tmp cwd
   tmp="$(mktemp)" || return
@@ -38,3 +68,9 @@ function y() {
   [[ "$cwd" != "$PWD" && -d "$cwd" ]] && builtin cd -- "$cwd"
   command rm -f -- "$tmp"
 }
+
+# lazy-git
+export LG_CONFIG_FILE="${XDG_CONFIG_HOME:-$HOME/.config}/lazygit/config.yml"
+
+# export PATH
+export PATH
