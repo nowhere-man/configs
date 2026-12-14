@@ -24,6 +24,14 @@ mkdir -p -- "$(dirname -- "$log_file")"
 exec > >(tee -a "$log_file") 2>&1
 trap 'echo "Bootstrap failed at line $LINENO (exit $?)." >&2' ERR
 
+hostname=Ubuntu-2604
+echo "Setting hostname to $hostname."
+if [[ ! -e /etc/hosts.configs.bak ]]; then
+  sudo cp -p -- /etc/hosts /etc/hosts.configs.bak
+fi
+sudo sed -E -i "s/^([[:space:]]*127\.0\.1\.1[[:space:]]+).*/\1$hostname/" /etc/hosts
+sudo hostnamectl set-hostname "$hostname"
+
 echo 'Switching Ubuntu APT repositories to Aliyun.'
 archive_pattern='https?://([[:alnum:]-]+\.)?(archive|security)\.ubuntu\.com/ubuntu(/?[[:space:]]|/?$)'
 ports_pattern='https?://ports\.ubuntu\.com/ubuntu-ports(/?[[:space:]]|/?$)'
@@ -43,26 +51,13 @@ for source_file in /etc/apt/sources.list.d/ubuntu.sources /etc/apt/sources.list;
 done
 
 sudo apt-get update
-# Ubuntu Desktop provides the portal backend.
-# Clang uses the host linker and libstdc++, which pulls in libc6-dev.
 sudo apt-get install -y --no-install-recommends \
-  curl git zsh flatpak binutils libstdc++-15-dev ghostty
+  curl git zsh ghostty \
+  build-essential clang clangd clang-format clang-tidy \
+  lld lldb libclang-dev gdb pkg-config \
+  btop jq ffmpeg
 
-flatpak remote-add --user --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
-for app in org.mozilla.firefox com.visualstudio.code dev.zed.Zed; do
-  if flatpak info --user "$app" >/dev/null || flatpak info --system "$app" >/dev/null; then
-    continue
-  fi
-  if ! flatpak remote-info --user flathub "$app"; then
-    if [[ "$app" == org.mozilla.firefox ]]; then
-      echo 'Firefox Flatpak is required before removing Snap.' >&2
-      exit 1
-    fi
-    echo "Skipping $app (unavailable from Flathub for this system)."
-    continue
-  fi
-  flatpak install --user --noninteractive -y flathub "$app"
-done
+/bin/bash "$script_dir/remove-flatpak.sh"
 
 printf '\nSnap removal deletes all Snap apps, saved snapshots and ~/snap data for local users.\n'
 read -r -p 'Remove Snap and block snapd installation through APT? [y/N] ' answer

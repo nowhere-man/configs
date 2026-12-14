@@ -34,8 +34,8 @@ run_cmd mise install
 run_cmd mise exec -- node --version
 run_cmd mise exec -- rust-analyzer --version
 printf '#include <iostream>\nint main() { std::cout << "Clang C++ OK\\n"; }\n' > "$installer_tmpdir/clang-check.cpp"
-run_cmd mise exec -- clang++ "$installer_tmpdir/clang-check.cpp" -o "$installer_tmpdir/clang-check"
-run_cmd mise exec -- "$installer_tmpdir/clang-check"
+run_cmd clang++ "$installer_tmpdir/clang-check.cpp" -o "$installer_tmpdir/clang-check"
+run_cmd "$installer_tmpdir/clang-check"
 run_cmd mise exec -- agy --version
 run_cmd mise exec -- zsh "$common_dir/scripts/git.sh"
 
@@ -55,22 +55,10 @@ for tool in btop ccstatusline lazygit nvim yazi; do
   copy_config_dir "$common_dir/.config/$tool" "$config_dir/$tool"
 done
 
-flatpak_data="$HOME/.var/app"
-# Flatpak apps use ~/.var/app/<app-id>/config for sandbox configuration.
-if flatpak info com.visualstudio.code >/dev/null; then
-  code_dir="$flatpak_data/com.visualstudio.code/config/Code/User"
-  mise exec -- jq -s '.[0] * .[1]' "$common_dir/.config/vscode/settings.json" \
-    "$script_dir/vscode-settings.json" > "$installer_tmpdir/vscode-settings.json"
-  copy_file "$installer_tmpdir/vscode-settings.json" "$code_dir/settings.json"
-  copy_file "$script_dir/bin/code" "$HOME/.local/bin/code"
-  run_cmd chmod +x "$HOME/.local/bin/code"
-fi
-if flatpak info dev.zed.Zed >/dev/null; then
-  # The default Zed wrapper launches on the host, using the host XDG config.
-  copy_config_dir "$common_dir/.config/zed" "$config_dir/zed"
-  copy_file "$script_dir/bin/zed" "$HOME/.local/bin/zed"
-  run_cmd chmod +x "$HOME/.local/bin/zed"
-fi
+jq -s '.[0] * .[1]' "$common_dir/.config/vscode/settings.json" \
+  "$script_dir/vscode-settings.json" > "$installer_tmpdir/vscode-settings.json"
+copy_file "$installer_tmpdir/vscode-settings.json" "$config_dir/Code/User/settings.json"
+copy_config_dir "$common_dir/.config/zed" "$config_dir/zed"
 
 codex_dir="${CODEX_HOME:-$HOME/.codex}"
 copy_file "$common_dir/.codex/statusline-mcp.sh" "$codex_dir/statusline-mcp.sh"
