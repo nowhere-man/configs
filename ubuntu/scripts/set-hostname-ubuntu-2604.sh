@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-new_hostname=ubuntu-2604
+new_hostname=ubuntu
 backup="/etc/hosts.backup-$(date +%Y%m%d-%H%M%S)"
 
 grep -qE '^[[:space:]]*127\.0\.1\.1[[:space:]]+' /etc/hosts
