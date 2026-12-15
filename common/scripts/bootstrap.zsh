@@ -51,6 +51,7 @@ copy_config_dir() {
 clone_if_missing() {
   local repository="$1"
   local target_dir="$2"
+  shift 2
 
   if [[ -d "$target_dir/.git" ]]; then
     log_info "Already installed; keep existing checkout: $target_dir"
@@ -58,7 +59,12 @@ clone_if_missing() {
   fi
 
   run_cmd mkdir -p -- "${target_dir:h}"
-  run_cmd git clone --depth=1 "$repository" "$target_dir"
+  run_cmd git clone --depth=1 "$@" "$repository" "$target_dir"
+}
+
+install_neovim_lazy() {
+  clone_if_missing https://github.com/folke/lazy.nvim.git \
+    "${XDG_DATA_HOME:-$HOME/.local/share}/nvim/lazy/lazy.nvim" --branch=stable
 }
 
 install_oh_my_zsh() {

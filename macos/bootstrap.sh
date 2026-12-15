@@ -148,6 +148,7 @@ install_statusline() {
 configure_cli_tools() {
   copy_config_dir "$repo_dir/common/.config" "$config_dir"
   copy_config_dir "$script_dir/.config" "$config_dir"
+  install_neovim_lazy
   run_cmd mkdir -p -- "$HOME/Repos" "$HOME/.golang" \
     "$HOME/Documents/ClaudeCode/Plans"
   create_agent_directories
