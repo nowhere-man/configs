@@ -275,20 +275,6 @@ configure_ssh() {
   fi
 }
 
-configure_tailscale() {
-  local backend_state
-  if [[ "$(package_status tailscale)" != installed ]]; then
-    curl -fsSL https://tailscale.com/install.sh | /bin/sh
-  fi
-  enable_at_boot tailscaled.service
-
-  # First-time enrollment may prompt the user to authenticate in a browser.
-  backend_state="$(tailscale status --json | jq -er '.BackendState')"
-  if [[ "$backend_state" != Running ]]; then
-    sudo tailscale up
-  fi
-}
-
 configure_firewall() {
   local firewall_status
   if ! command -v ufw >/dev/null || ! ip link show tailscale0 >/dev/null 2>&1; then
@@ -351,12 +337,13 @@ case "${XDG_CURRENT_DESKTOP:-}" in
   *GNOME*) run_step 'Disable printing services' configure_printing ;;
 esac
 
-## 4. Install user tools and deploy desktop and shell settings.
+## 4. Install user tools, deploy desktop and shell settings, and offer the
+##    optional GitHub and Tailscale setup.
 run_step 'Configure user environment' /bin/zsh "$script_dir/configure.zsh"
 
-## 5. Start SSH and connect Tailscale before changing firewall rules.
+## 5. Start SSH before changing firewall rules; the firewall step is skipped
+##    when Tailscale was not set up.
 run_step 'Enable OpenSSH server' configure_ssh
-run_step 'Install and connect Tailscale' configure_tailscale
 run_step 'Configure remote firewall' configure_firewall
 log_info 'Ubuntu bootstrap complete. Sign out and sign back in to use Zsh and the new input settings.'
 bootstrap_completed=true

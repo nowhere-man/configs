@@ -93,22 +93,10 @@ install_homebrew() {
   export HOMEBREW_PREFIX="$brew_prefix"
 }
 
-install_brew_packages_and_services() {
+install_brew_packages() {
   run_cmd zsh "$script_dir/brew/brew.sh"
   log_info "ACTION: Add Homebrew Node and rustup to PATH for remaining steps"
   export PATH="$HOMEBREW_PREFIX/opt/rustup/bin:$HOMEBREW_PREFIX/opt/node@24/bin:$PATH"
-  configure_tailscale_service
-}
-
-configure_tailscale_service() {
-  local brew_bin="$HOMEBREW_PREFIX/bin/brew" service_info
-  # The formula requires root. A LaunchDaemon starts at boot before login.
-  service_info="$(sudo "$brew_bin" services info tailscale --json)"
-  if jq -e '.[0] | .registered and .running' <<< "$service_info" >/dev/null; then
-    log_info "Tailscale is already registered and running. Skipping."
-  else
-    run_cmd sudo "$brew_bin" services start tailscale
-  fi
 }
 
 replace_zshrc() {
@@ -189,6 +177,29 @@ install_finder_menu() {
   run_cmd rm -rf -- "$finder_menu_dir"
 }
 
+tailscale_ready() {
+  command -v tailscale >/dev/null || return 1
+  [[ "$(tailscale status --json 2>/dev/null | jq -r '.BackendState // empty' || true)" == Running ]]
+}
+
+configure_tailscale() {
+  local brew_bin="$HOMEBREW_PREFIX/bin/brew" service_info state
+  # The formula requires root. A LaunchDaemon starts at boot before login.
+  service_info="$(sudo "$brew_bin" services info tailscale --json)"
+  if jq -e '.[0] | .registered and .running' <<< "$service_info" >/dev/null; then
+    log_info "Tailscale is already registered and running."
+  else
+    run_cmd sudo "$brew_bin" services start tailscale
+  fi
+  state="$(sudo tailscale status --json 2>/dev/null | jq -r '.BackendState // empty' || true)"
+  # Stopped means signed in but brought down with 'tailscale down'; it only needs up.
+  case "$state" in
+    Running) log_info "Tailscale is already signed in and connected." ;;
+    Stopped) run_cmd sudo tailscale up ;;
+    *) run_cmd sudo tailscale login && run_cmd sudo tailscale up ;;
+  esac
+}
+
 log_info "BOOTSTRAP START"
 log_info "Repository: $repo_dir"
 log_info "Log file: $log_file"
@@ -207,8 +218,8 @@ fi
 ## 1. install brew and initialize its environment
 run_step 1 "Install Homebrew" install_homebrew
 
-## 2. Install Brewfile packages before starting the Tailscale LaunchDaemon.
-run_step 2 "Install Brewfile packages and enable Tailscale at boot" install_brew_packages_and_services
+## 2. Install Brewfile packages. Tailscale is started later, only if wanted.
+run_step 2 "Install Brewfile packages" install_brew_packages
 
 ## 3. install oh-my-zsh without replacing .zshrc or launching a shell
 run_step 3 "Install Oh My Zsh" install_oh_my_zsh
@@ -258,11 +269,20 @@ run_step 16 "Install FinderMenu" install_finder_menu
 ## 17. apply saved macOS preferences
 run_step 17 "Apply macOS preferences" run_cmd zsh "$script_dir/preference.sh"
 
-if read -r 'answer?Set up GitHub SSH access? [y/N] ' && [[ "$answer" == [yY] ]]; then
-  zsh "$repo_dir/common/scripts/github.sh" ||
-    log_info 'WARNING: GitHub SSH setup failed. Continuing bootstrap.'
+## 18. GitHub and Tailscale access are optional; configured hosts are not asked again.
+if ! gh auth status --active --hostname github.com >/dev/null 2>&1; then
+  if read -r 'answer?Set up GitHub SSH access? [y/N] ' && [[ "$answer" == [yY] ]]; then
+    zsh "$repo_dir/common/scripts/github.sh" ||
+      log_info 'WARNING: GitHub SSH setup failed. Continuing bootstrap.'
+  fi
 fi
 
-log_info "If you haven't signed in to Tailscale, run 'sudo tailscale up'."
+if ! tailscale_ready; then
+  if read -r 'answer?Set up Tailscale remote access? [y/N] ' && [[ "$answer" == [yY] ]]; then
+    configure_tailscale ||
+      log_info 'WARNING: Tailscale setup failed. Continuing bootstrap.'
+  fi
+fi
+
 log_info "Open a new terminal to load the new configuration."
 bootstrap_completed=true

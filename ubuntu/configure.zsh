@@ -1,7 +1,8 @@
 #!/bin/zsh
 # User-level half of the Ubuntu bootstrap: Mise tools, Git/GitHub, Zsh, fonts,
-# application settings, GNOME settings and the login shell. Needs no root and
-# is called by bootstrap.sh after the APT packages (zsh, curl, jq, ...) exist.
+# application settings, GNOME settings, the login shell and optional Tailscale
+# access. Called by bootstrap.sh after the APT packages (zsh, curl, jq, ...)
+# exist; only the optional Tailscale step asks for sudo.
 
 set -euo pipefail
 
@@ -140,6 +141,27 @@ configure_login_shell() {
   fi
 }
 
+tailscale_ready() {
+  command -v tailscale >/dev/null || return 1
+  [[ "$(tailscale status --json 2>/dev/null | jq -r '.BackendState // empty' || true)" == Running ]]
+}
+
+configure_tailscale() {
+  local state
+  if ! command -v tailscale >/dev/null; then
+    prepare_temp_dir
+    run_cmd curl -fsSL https://tailscale.com/install.sh -o "$installer_tmpdir/tailscale-install.sh"
+    run_cmd sudo /bin/sh "$installer_tmpdir/tailscale-install.sh"
+  fi
+  run_cmd sudo systemctl enable --now tailscaled
+  state="$(tailscale status --json 2>/dev/null | jq -r '.BackendState // empty' || true)"
+  # Stopped means signed in but brought down with 'tailscale down'; it only needs up.
+  case "$state" in
+    Stopped) run_cmd sudo tailscale up ;;
+    *) run_cmd sudo tailscale login && run_cmd sudo tailscale up ;;
+  esac
+}
+
 # 'step' is global so the trap can name the failing step.
 step='initialize user configuration'
 trap 'log_info "FAILED $step (exit $?)" >&2' ZERR
@@ -164,8 +186,17 @@ case "${XDG_CURRENT_DESKTOP:-}" in
 esac
 run_step 'Set login shell' configure_login_shell
 
-## 5. GitHub login is optional and must not retry unrelated Mise installs.
-if read -r 'answer?Set up GitHub SSH access? [y/N] ' && [[ "$answer" == [yY] ]]; then
-  MISE_AUTO_INSTALL=false mise exec -- zsh "$common_dir/scripts/github.sh" ||
-    log_info 'WARNING: GitHub SSH setup failed. Continuing bootstrap.'
+## 5. GitHub and Tailscale access are optional; configured hosts are not asked again.
+if ! MISE_AUTO_INSTALL=false mise exec -- gh auth status --active --hostname github.com >/dev/null 2>&1; then
+  if read -r 'answer?Set up GitHub SSH access? [y/N] ' && [[ "$answer" == [yY] ]]; then
+    MISE_AUTO_INSTALL=false mise exec -- zsh "$common_dir/scripts/github.sh" ||
+      log_info 'WARNING: GitHub SSH setup failed. Continuing bootstrap.'
+  fi
+fi
+
+if ! tailscale_ready; then
+  if read -r 'answer?Set up Tailscale remote access? [y/N] ' && [[ "$answer" == [yY] ]]; then
+    run_step 'Configure Tailscale' configure_tailscale ||
+      log_info 'WARNING: Tailscale setup failed. Continuing bootstrap.'
+  fi
 fi
