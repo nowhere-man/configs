@@ -3,7 +3,7 @@
 # Shared fields use the ccstatusline ANSI 256 palette as RGB.
 # Three rows with the last item of each row right-aligned.
 # 1. Git branch, upstream ahead/behind commits, staged and unstaged line changes, model, reasoning effort, working directory.
-# 2. permissions, approval policy, session elapsed time.
+# 2. Input, output and total token speed, permissions, session elapsed time.
 # 3. Input tokens, output tokens, cached tokens, cache hit rate, context window usage.
 
 set -e
@@ -14,17 +14,34 @@ STATE_KEY=com.openai/codex-statusline-state
 REFRESH_SECONDS=10
 
 git_snapshot() {
-  GIT_OPTIONAL_LOCKS=0 timeout -k 0.05s 0.45s /bin/bash -o pipefail -c '
+  GIT_OPTIONAL_LOCKS=0 timeout -k 0.05s 0.45s /bin/bash -c '
     cd -- "$1" || exit 1
-    branch=$(git symbolic-ref --quiet --short HEAD || git rev-parse --short HEAD) || exit 1
-    upstream=$(git rev-list --left-right --count "HEAD...@{upstream}" 2>/dev/null) || upstream=
-    printf "%s\n%s\n" "$branch" "$upstream"
-    {
-      git diff --no-ext-diff --no-textconv --ignore-submodules=dirty --no-relative --numstat -- &&
-      git diff --no-ext-diff --no-textconv --ignore-submodules=dirty --no-relative --numstat --cached --
-    } |
-      awk '\''$1 != "-" { added += $1; removed += $2 }
-        END { printf "%.0f\t%.0f\n", added, removed }'\''
+    status=$(git status --porcelain=v2 --branch --untracked-files=no) || exit 1
+    branch= oid= ab= n=0
+    while IFS= read -r line && [ "$n" -lt 4 ]; do
+      n=$((n + 1))
+      case $line in
+        "# branch.head "*) branch=${line#"# branch.head "} ;;
+        "# branch.ab "*) ab=${line#"# branch.ab "} ;;
+        "# branch.oid "*) oid=${line#"# branch.oid "} ;;
+      esac
+    done <<< "$status"
+    case $branch in
+      "(detached)") branch=${oid:0:7} ;;
+    esac
+    upstream=
+    if [ -n "$ab" ]; then
+      ahead=${ab%% *}; behind=${ab##* }
+      upstream=$(printf "%s\t%s" "${ahead#+}" "${behind#-}")
+    fi
+    # One diff against HEAD covers staged and unstaged changes; a repository
+    # without a commit has no HEAD, so fall back to the two separate diffs.
+    counts=$(git diff HEAD --no-ext-diff --no-textconv --ignore-submodules=dirty --no-relative --numstat -- 2>/dev/null) ||
+      counts=$({ git diff --no-ext-diff --no-textconv --ignore-submodules=dirty --no-relative --numstat --;
+                 git diff --no-ext-diff --no-textconv --ignore-submodules=dirty --no-relative --numstat --cached --; } 2>/dev/null)
+    stats=$(printf "%s\n" "$counts" | awk '\''$1 != "-" && NF >= 2 { a += $1; r += $2 }
+      END { printf "%.0f\t%.0f", a, r }'\'')
+    printf "%s\n%s\n%s\n" "$branch" "$upstream" "$stats"
   ' statusline-git "$1" 2>/dev/null
 }
 
@@ -57,6 +74,15 @@ def duration:
   if . == 0 then "<1m"
   elif . < 60 then "\(.)m"
   else "\(. / 60 | floor)hr" + (if . % 60 == 0 then "" else " \(. % 60)m" end) end;
+# Tokens per second over the time this provider saw the counters advance.
+# One decimal always, and a k suffix from 1000 up, as the ccstatusline widget.
+def speed($label; $tokens; $seconds):
+  if ($tokens | type) == "number" and $seconds > 0
+  then (($tokens * 10 / $seconds) | round) as $tenths
+    | if $tenths >= 10000 then (($tenths / 1000) | round) as $thousands
+        | "\($label): \($thousands / 10 | floor).\($thousands % 10)k t/s"
+      else "\($label): \($tenths / 10 | floor).\($tenths % 10) t/s" end
+  else "\($label): —" end;
 
 def git_fields($git):
   if $git != "" then
@@ -75,8 +101,8 @@ def usage_fields:
     text("#005fd7"; "Out: \($total.output_tokens | count)"),
     text("#5faf00"; "Cached: \(($total.cache_read_input_tokens + $total.cache_write_input_tokens) | count)"),
     text("#afff5f"; "Hit: \(if $total == null then "—"
-      elif $total.total_input_tokens == 0 then "0%"
-      else "\(($total.cache_read_input_tokens / $total.total_input_tokens * 1000 | round) / 10)%" end)"),
+      elif ($total.total_input_tokens // 0) == 0 then "0%"
+      else "\(((($total.cache_read_input_tokens // 0) / $total.total_input_tokens) * 1000 | round) / 10)%" end)"),
     text("#005fd7";
       ($ctx.used_tokens // 0) as $tokens | ($ctx.context_window_size // 0) as $limit |
       (if $limit > 0 then [$tokens / $limit, 1] | min else 0 end) as $used |
@@ -85,20 +111,26 @@ def usage_fields:
         (if $limit > 0 then "\($tokens | count)/\($limit | count) (\($used * 100 | round)%)"
          elif $tokens == 0 then "0%" else "\($tokens | count)/—" end)) ];
 
-def render($git; $minutes; $columns):
+def render($git; $minutes; $columns; $active):
   .thread as $thread |
   $thread.model as $model | $thread.permissions as $permissions | $thread.approval as $approval |
   (if $permissions.display_name == "Full Access" then "Full Access"
    elif $approval.policy == "on-request" and $approval.reviewer == "auto-review" then "Approve for me"
    else $permissions.display_name end) as $permission |
+  ($thread.usage.total.other_input_tokens) as $in_tokens |
+  ($thread.usage.total.output_tokens) as $out_tokens |
+  (if ($in_tokens | type) == "number" and ($out_tokens | type) == "number"
+   then $in_tokens + $out_tokens else null end) as $total_tokens |
   if $thread == null then null else
     {type: "text", children: [
       ([ git_fields($git),
          text("#008787"; $model.id // $model.display_name),
          (if $model.reasoning_level then text("#875f87"; $model.reasoning_level) else empty end),
          text("#008787"; $thread.workspace.cwd) ] | aligned($columns)), "\n",
-      ([ (if $permission then text("status-mode"; $permission) else empty end),
-         (if $approval.policy then text("status-metadata"; $approval.policy) else empty end),
+      ([ text("#87afff"; speed("In"; $in_tokens; $active)),
+         text("#005fd7"; speed("Out"; $out_tokens; $active)),
+         text("#5fd7d7"; speed("Total"; $total_tokens; $active)),
+         (if $permission then text("status-mode"; $permission) else empty end),
          text("#af87d7"; "Session: \($minutes | duration)") ] | aligned($columns)), "\n",
       ($thread.usage | usage_fields | aligned($columns))
     ]}
@@ -131,22 +163,76 @@ def dispatch:
   else failure(-32601; "method not found") end;
 JQ
 
-# Elapsed time since this provider first saw each thread.
-threads=() starts=()
+# Elapsed time and generation time, per thread this provider has seen. Codex
+# reads the row about once a second, so the interval between reads is the
+# sampling period; only intervals where the counters advanced count as
+# generation time, which keeps idle waiting out of the rate's denominator.
+threads=() starts=() active=() last_seen=() last_tokens=()
 last_thread='' last_cwd='' refresh_at=0
+# Extract one snapshot with pattern matches: the payload is machine-generated,
+# so its keys are predictable and jq would only add a process on every poll.
+parse_snapshot() {
+  [[ $request =~ \"id\":([0-9]+) ]] || return 1
+  id=${BASH_REMATCH[1]}
+  [[ $request =~ \"thread\":\{\"id\":\"([^\"]*)\" ]] || return 1
+  thread=${BASH_REMATCH[1]}
+  [[ $request =~ \"cwd\":\"([^\"]*)\" ]] || return 1
+  cwd=${BASH_REMATCH[1]}
+  if [[ $request =~ \"other_input_tokens\":([0-9]+) ]]; then
+    in_tokens=${BASH_REMATCH[1]}
+  else
+    in_tokens=''
+  fi
+  if [[ $request =~ \"output_tokens\":([0-9]+) ]]; then
+    out_tokens=${BASH_REMATCH[1]}
+  else
+    out_tokens=''
+  fi
+  return 0
+}
 while IFS= read -r request; do
-  if ! { IFS= read -r -d '' id && IFS= read -r -d '' cwd && IFS= read -r -d '' thread; } < <(
-    jq -j --arg uri "$URI" --arg state_key "$STATE_KEY" '
-      select(has("id") and .method == "resources/read" and .params.uri == $uri) |
-      (.params._meta[$state_key].thread // empty) as $thread |
-      (.id | tojson), "\u0000", $thread.workspace.cwd, "\u0000", $thread.id, "\u0000"
-    ' <<< "$request"
-  ); then
+  # Everything that is not a read for our URI is protocol traffic.
+  if ! [[ $request =~ \"method\"[[:space:]]*:[[:space:]]*\"resources/read\" &&
+          $request =~ \"uri\"[[:space:]]*:[[:space:]]*\"$URI\" ]]; then
     jq -c --arg uri "$URI" "$PROGRAM dispatch" <<< "$request"
     continue
   fi
+  if ! parse_snapshot; then
+    if ! { IFS= read -r -d '' id && IFS= read -r -d '' cwd && IFS= read -r -d '' thread &&
+           IFS= read -r -d '' in_tokens && IFS= read -r -d '' out_tokens; } < <(
+      jq -j --arg uri "$URI" --arg state_key "$STATE_KEY" '
+        select(has("id") and .method == "resources/read" and .params.uri == $uri) |
+        (.params._meta[$state_key].thread // empty) as $thread |
+        ($thread.usage.total) as $total |
+        (.id | tojson), "\u0000", $thread.workspace.cwd, "\u0000", $thread.id, "\u0000",
+        ($total.other_input_tokens // ""), "\u0000", ($total.output_tokens // ""), "\u0000"
+      ' <<< "$request"
+    ); then
+      jq -c --arg uri "$URI" "$PROGRAM dispatch" <<< "$request"
+      continue
+    fi
+  fi
 
   seen=$SECONDS
+  tokens=''
+  if [ -n "$in_tokens" ] && [ -n "$out_tokens" ]; then
+    tokens=$((in_tokens + out_tokens))
+  fi
+
+  i=0
+  while [ "$i" -lt "${#threads[@]}" ] && [ "${threads[$i]}" != "$thread" ]; do
+    i=$((i + 1))
+  done
+  if [ "$i" -eq "${#threads[@]}" ]; then
+    threads[$i]=$thread starts[$i]=$seen active[$i]=0
+  elif [ -n "$tokens" ] && [ -n "${last_tokens[$i]}" ] && [ "$tokens" -gt "${last_tokens[$i]}" ]; then
+    active[$i]=$(( ${active[$i]:-0} + seen - ${last_seen[$i]:-$seen} ))
+  fi
+  last_seen[$i]=$seen
+  if [ -n "$tokens" ]; then
+    last_tokens[$i]=$tokens
+  fi
+
   if [ "$seen" -ge "$refresh_at" ] || [ "$thread" != "$last_thread" ] ||
      [ "$cwd" != "$last_cwd" ]; then
     columns=0
@@ -154,18 +240,11 @@ while IFS= read -r request; do
       # Codex starts its footer two columns in from the left edge.
       columns=$((${size##* } - 2))
     fi
-    i=0
-    while [ "$i" -lt "${#threads[@]}" ] && [ "${threads[$i]}" != "$thread" ]; do
-      i=$((i + 1))
-    done
-    if [ "$i" -eq "${#threads[@]}" ]; then
-      threads[$i]=$thread starts[$i]=$seen
-    fi
     minutes=$(((seen - starts[i]) / 60))
     git=$(git_snapshot "$cwd") || git=''
     result=$(jq -c --arg uri "$URI" --arg state_key "$STATE_KEY" --arg git "$git" \
-      --argjson minutes "$minutes" --argjson columns "$columns" \
-      "$PROGRAM"' .params._meta[$state_key] | render($git; $minutes; $columns) | resource' <<< "$request")
+      --argjson minutes "$minutes" --argjson columns "$columns" --argjson active "${active[$i]:-0}" \
+      "$PROGRAM"' .params._meta[$state_key] | render($git; $minutes; $columns; $active) | resource' <<< "$request")
     last_thread=$thread last_cwd=$cwd
     refresh_at=$((seen + REFRESH_SECONDS))
   fi

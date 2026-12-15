@@ -7,42 +7,91 @@
 set -eo pipefail
 
 git_snapshot() {
-  GIT_OPTIONAL_LOCKS=0 timeout -k 0.05s 0.45s /bin/bash -o pipefail -c '
+  GIT_OPTIONAL_LOCKS=0 timeout -k 0.05s 0.45s /bin/bash -c '
     cd -- "$1" || exit 1
-    branch=$(git symbolic-ref --quiet --short HEAD || git rev-parse --short HEAD) || exit 1
-    upstream=$(git rev-list --left-right --count "HEAD...@{upstream}" 2>/dev/null) || upstream=
-    printf "%s\n%s\n" "$branch" "$upstream"
-    {
-      git diff --no-ext-diff --no-textconv --ignore-submodules=dirty --no-relative --numstat -- &&
-      git diff --no-ext-diff --no-textconv --ignore-submodules=dirty --no-relative --numstat --cached --
-    } |
-      awk '\''$1 != "-" { added += $1; removed += $2 }
-        END { printf "%.0f\t%.0f\n", added, removed }'\''
+    status=$(git status --porcelain=v2 --branch --untracked-files=no) || exit 1
+    branch= oid= ab= n=0
+    while IFS= read -r line && [ "$n" -lt 4 ]; do
+      n=$((n + 1))
+      case $line in
+        "# branch.head "*) branch=${line#"# branch.head "} ;;
+        "# branch.ab "*) ab=${line#"# branch.ab "} ;;
+        "# branch.oid "*) oid=${line#"# branch.oid "} ;;
+      esac
+    done <<< "$status"
+    case $branch in
+      "(detached)") branch=${oid:0:7} ;;
+    esac
+    upstream=
+    if [ -n "$ab" ]; then
+      ahead=${ab%% *}; behind=${ab##* }
+      upstream=$(printf "%s\t%s" "${ahead#+}" "${behind#-}")
+    fi
+    # One diff against HEAD covers staged and unstaged changes; a repository
+    # without a commit has no HEAD, so fall back to the two separate diffs.
+    counts=$(git diff HEAD --no-ext-diff --no-textconv --ignore-submodules=dirty --no-relative --numstat -- 2>/dev/null) ||
+      counts=$({ git diff --no-ext-diff --no-textconv --ignore-submodules=dirty --no-relative --numstat --;
+                 git diff --no-ext-diff --no-textconv --ignore-submodules=dirty --no-relative --numstat --cached --; } 2>/dev/null)
+    stats=$(printf "%s\n" "$counts" | awk '\''$1 != "-" && NF >= 2 { a += $1; r += $2 }
+      END { printf "%.0f\t%.0f", a, r }'\'')
+    printf "%s\n%s\n%s\n" "$branch" "$upstream" "$stats"
   ' statusline-git "$1" 2>/dev/null
 }
 
 IFS= read -r -d '' input || true
-{
-  IFS= read -r -d '' cwd
-  IFS= read -r -d '' session
-  IFS= read -r -d '' trigger
-  IFS= read -r -d '' elapsed
-} < <(jq -j '.workspace.current_dir, "\u0000", .session_id, "\u0000", .trigger, "\u0000", (.cost.total_duration_ms // ""), "\u0000"' <<< "$input")
+# Grok hides the row when stdout is empty; exit cleanly rather than fail when
+# a call arrives without a payload.
+[ -n "$input" ] || exit 0
+# Pull the four fields by pattern instead of starting jq on every call. The
+# payload is one machine-generated object, so each key appears once; jq stays
+# as the fallback when a field is not where this expects it.
+json_string() {
+  [[ $1 =~ \"$2\"[[:space:]]*:[[:space:]]*\"(([^\"\\]|\\.)*)\" ]] || return 1
+  printf '%s' "${BASH_REMATCH[1]}"
+}
+json_number() {
+  [[ $1 =~ \"$2\"[[:space:]]*:[[:space:]]*(-?[0-9]+) ]] || return 1
+  printf '%s' "${BASH_REMATCH[1]}"
+}
+read_fields() {
+  cwd=$(json_string "$input" current_dir) || return 1
+  session=$(json_string "$input" session_id) || return 1
+  trigger=$(json_string "$input" trigger) || return 1
+  elapsed=$(json_number "$input" total_duration_ms) || elapsed=''
+  return 0
+}
+if ! read_fields; then
+  {
+    IFS= read -r -d '' cwd
+    IFS= read -r -d '' session
+    IFS= read -r -d '' trigger
+    IFS= read -r -d '' elapsed
+  } < <(jq -j '.workspace.current_dir, "\u0000", .session_id, "\u0000", .trigger, "\u0000", (.cost.total_duration_ms // ""), "\u0000"' <<< "$input")
+fi
 columns=${COLUMNS:-80}
 now=$(date +%s)
-key=$(printf '%s\0' "$session" "$cwd" "$columns" | cksum)
 cache_dir="${TMPDIR:-/tmp}/grok-footer-$UID"
-cache="$cache_dir/${key%% *}"
+# One cache file per session; its header carries the layout, so a resize or a
+# directory change invalidates it without hashing anything.
+session=${session//[^A-Za-z0-9._-]/_}
+[ -n "$session" ] || session=default
+cache="$cache_dir/$session"
 # Grok also calls on state changes. Reuse the footer between 10-second refreshes.
 attached=''
 if [ -r "$cache" ]; then
-  {
-    IFS=$'\t' read -r updated saved_elapsed saved_attached
-    if [ "$trigger" != refresh_interval ] && [ "$((now - updated))" -lt 10 ]; then
-      cat
-      exit 0
-    fi
-  } < "$cache"
+  IFS= read -r -d '' cached < "$cache" || true
+  header=${cached%%$'\n'*}
+  footer=${cached#*$'\n'}
+  updated=${header%%$'\t'*}; rest=${header#*$'\t'}
+  saved_elapsed=${rest%%$'\t'*}; rest=${rest#*$'\t'}
+  saved_attached=${rest%%$'\t'*}; rest=${rest#*$'\t'}
+  saved_cwd=${rest%%$'\t'*}; saved_columns=${rest#*$'\t'}
+  if [ "$trigger" != refresh_interval ] && [ "$saved_cwd" = "$cwd" ] &&
+     [ "$saved_columns" = "$columns" ] && [[ $updated =~ ^[0-9]+$ ]] &&
+     [ "$((now - updated))" -lt 10 ]; then
+    printf '%s' "$footer"
+    exit 0
+  fi
   # Timer calls reuse the last state payload. Keep its original time anchor.
   if [ "$trigger" = refresh_interval ] && [ "$elapsed" = "$saved_elapsed" ]; then
     attached=$saved_attached
@@ -96,14 +145,28 @@ def duration:
     elif $minutes < 60 then "\($minutes)m"
     else "\($minutes / 60 | floor)hr" + (if $minutes % 60 == 0 then "" else " \($minutes % 60)m" end) end
   end;
+# Tokens per second over API time, so idle waiting does not drag the rate down.
+# One decimal always, matching the ccstatusline widget.
+def speed($label; $tokens; $ms):
+  if ($tokens | type) == "number" and $ms > 0
+  then (($tokens * 10000 / $ms) | round) as $tenths
+    | if $tenths >= 10000 then (($tenths / 1000) | round) as $thousands
+        | "\($label): \($thousands / 10 | floor).\($thousands % 10)k t/s"
+      else "\($label): \($tenths / 10 | floor).\($tenths % 10) t/s" end
+  else "\($label): —" end;
 .context_window as $ctx | $ctx.session_usage as $usage |
 ($ctx.context_tokens // 0) as $tokens | ($ctx.context_window_size // 0) as $limit |
 (if $limit > 0 then [($tokens / $limit * 100 | round), 100] | min else 0 end) as $percentage |
 ($usage.cache_read_input_tokens + $usage.cache_creation_input_tokens) as $cached |
-(.turn.started_at_ms | if . == null then null else [($now - . / 1000), 0] | max end) as $turn_seconds |
+(.cost.total_api_duration_ms // 0) as $api_ms |
+($usage.input_tokens) as $input_tokens |
+($ctx.session_output_tokens) as $output_tokens |
+(if ($input_tokens | type) == "number" and ($output_tokens | type) == "number"
+ then $input_tokens + $output_tokens else null end) as $total_tokens |
 row(git_fields + [model, ((.effort.level // "—") | clean | paint(155))]; ($cwd | clean); 30; $columns),
-row([("Turn: \($turn_seconds | duration)" | paint(111)),
-     ("API: \(.cost.total_api_duration_ms | if . == null then null else . / 1000 end | duration)" | paint(26))];
+row([(speed("In"; $input_tokens; $api_ms) | paint(111)),
+     (speed("Out"; $output_tokens; $api_ms) | paint(26)),
+     (speed("Total"; $total_tokens; $api_ms) | paint(80))];
     "Session: \($elapsed | duration)"; 140; $columns),
 row([("In: \($ctx.session_input_tokens | count)" | paint(111)),
      ("Out: \($ctx.session_output_tokens | count)" | paint(26)),
@@ -114,8 +177,7 @@ row([("In: \($ctx.session_input_tokens | count)" | paint(111)),
  ' <<< "$input")
 printf '%s\n' "$output"
 
-# Publish the complete output in one rename so concurrent callbacks can read it.
-mkdir -m 700 -p "$cache_dir"
-temporary=$(mktemp "$cache_dir/.footer.XXXXXX")
-printf '%s\t%s\t%s\n%s\n' "$now" "$elapsed" "$attached" "$output" > "$temporary"
-mv -f "$temporary" "$cache"
+# Cache the footer with its timestamp and layout for the next call.
+[ -d "$cache_dir" ] || mkdir -m 700 -p "$cache_dir"
+printf '%s\t%s\t%s\t%s\t%s\n%s\n' \
+  "$now" "$elapsed" "$attached" "$cwd" "$columns" "$output" > "$cache" 2>/dev/null || true
