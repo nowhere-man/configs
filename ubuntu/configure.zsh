@@ -150,10 +150,10 @@ configure_tailscale() {
   local state
   if ! command -v tailscale >/dev/null; then
     prepare_temp_dir
-    run_cmd curl -fsSL https://tailscale.com/install.sh -o "$installer_tmpdir/tailscale-install.sh"
-    run_cmd sudo /bin/sh "$installer_tmpdir/tailscale-install.sh"
+    run_cmd curl -fsSL https://tailscale.com/install.sh -o "$installer_tmpdir/tailscale-install.sh" || return 1
+    run_cmd sudo /bin/sh "$installer_tmpdir/tailscale-install.sh" || return 1
   fi
-  run_cmd sudo systemctl enable --now tailscaled
+  run_cmd sudo systemctl enable --now tailscaled || return 1
   state="$(tailscale status --json 2>/dev/null | jq -r '.BackendState // empty' || true)"
   # Stopped means signed in but brought down with 'tailscale down'; it only needs up.
   case "$state" in
@@ -196,7 +196,7 @@ fi
 
 if ! tailscale_ready; then
   if read -r 'answer?Set up Tailscale remote access? [y/N] ' && [[ "$answer" == [yY] ]]; then
-    run_step 'Configure Tailscale' configure_tailscale ||
+    configure_tailscale ||
       log_info 'WARNING: Tailscale setup failed. Continuing bootstrap.'
   fi
 fi

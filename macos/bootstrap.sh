@@ -185,11 +185,11 @@ tailscale_ready() {
 configure_tailscale() {
   local brew_bin="$HOMEBREW_PREFIX/bin/brew" service_info state
   # The formula requires root. A LaunchDaemon starts at boot before login.
-  service_info="$(sudo "$brew_bin" services info tailscale --json)"
+  service_info="$(sudo "$brew_bin" services info tailscale --json)" || return 1
   if jq -e '.[0] | .registered and .running' <<< "$service_info" >/dev/null; then
     log_info "Tailscale is already registered and running."
   else
-    run_cmd sudo "$brew_bin" services start tailscale
+    run_cmd sudo "$brew_bin" services start tailscale || return 1
   fi
   state="$(sudo tailscale status --json 2>/dev/null | jq -r '.BackendState // empty' || true)"
   # Stopped means signed in but brought down with 'tailscale down'; it only needs up.
