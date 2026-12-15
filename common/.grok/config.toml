@@ -25,7 +25,7 @@ prompt_suggestions = false
 type = "command"
 command = "~/.grok/statusline.sh"
 padding = 0
-refresh_interval = 10
+refresh_interval = 30
 
 [cli]
 auto_update = false

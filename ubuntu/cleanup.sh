@@ -76,6 +76,15 @@ fi
 log 'User: clear ~/.cache'
 rm -rf -- "$HOME/.cache"/* "$HOME/.cache"/.[!.]*
 
+# The AI CLI status lines cache their footer for a few seconds and write one
+# small file per conversation, which otherwise stays behind forever.
+log 'Statusline: remove footer caches older than a day'
+for dir in "${TMPDIR:-/tmp}"/agy-footer-"$UID" "${TMPDIR:-/tmp}"/grok-footer-"$UID" \
+           /tmp/agy-footer-"$UID" /tmp/grok-footer-"$UID"; do
+  [[ -d $dir ]] || continue
+  find "$dir" -mindepth 1 -type f -mtime +0 -delete 2>/dev/null
+done
+
 # Cargo re-extracts sources and re-clones git dependencies on the next build.
 if [[ -d "$HOME/.cargo" ]]; then
   log 'Rust: drop registry and git download caches'

@@ -10,8 +10,8 @@ set -e
 
 URI=ui://statusline/current
 STATE_KEY=com.openai/codex-statusline-state
-# Codex polls about once a second. Rebuild the footer at most every 10 seconds in the same view.
-REFRESH_SECONDS=10
+# Codex polls about once a second. Rebuild the footer at most every 30 seconds in the same view.
+REFRESH_SECONDS=30
 
 git_snapshot() {
   GIT_OPTIONAL_LOCKS=0 timeout -k 0.05s 0.45s /bin/bash -c '
@@ -34,13 +34,26 @@ git_snapshot() {
       ahead=${ab%% *}; behind=${ab##* }
       upstream=$(printf "%s\t%s" "${ahead#+}" "${behind#-}")
     fi
-    # One diff against HEAD covers staged and unstaged changes; a repository
-    # without a commit has no HEAD, so fall back to the two separate diffs.
-    counts=$(git diff HEAD --no-ext-diff --no-textconv --ignore-submodules=dirty --no-relative --numstat -- 2>/dev/null) ||
-      counts=$({ git diff --no-ext-diff --no-textconv --ignore-submodules=dirty --no-relative --numstat --;
-                 git diff --no-ext-diff --no-textconv --ignore-submodules=dirty --no-relative --numstat --cached --; } 2>/dev/null)
-    stats=$(printf "%s\n" "$counts" | awk '\''$1 != "-" && NF >= 2 { a += $1; r += $2 }
-      END { printf "%.0f\t%.0f", a, r }'\'')
+    # A clean tree lists nothing but the "#" header lines, so the diff would be
+    # empty and its cost can be skipped.
+    dirty=0
+    while IFS= read -r entry; do
+      case $entry in
+        "#"*) ;;
+        *) dirty=1; break ;;
+      esac
+    done <<< "$status"
+    if [ "$dirty" -eq 0 ]; then
+      stats=$(printf "0\t0")
+    else
+      # One diff against HEAD covers staged and unstaged changes; a repository
+      # without a commit has no HEAD, so fall back to the two separate diffs.
+      counts=$(git diff HEAD --no-ext-diff --no-textconv --ignore-submodules=dirty --no-relative --numstat -- 2>/dev/null) ||
+        counts=$({ git diff --no-ext-diff --no-textconv --ignore-submodules=dirty --no-relative --numstat --;
+                   git diff --no-ext-diff --no-textconv --ignore-submodules=dirty --no-relative --numstat --cached --; } 2>/dev/null)
+      stats=$(printf "%s\n" "$counts" | awk '\''$1 != "-" && NF >= 2 { a += $1; r += $2 }
+        END { printf "%.0f\t%.0f", a, r }'\'')
+    fi
     printf "%s\n%s\n%s\n" "$branch" "$upstream" "$stats"
   ' statusline-git "$1" 2>/dev/null
 }

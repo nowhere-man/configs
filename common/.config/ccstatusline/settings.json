@@ -154,8 +154,8 @@
   "defaultPaddingSide": "both",
   "inheritSeparatorColors": false,
   "globalBold": false,
-  "gitCacheTtlSeconds": 10,
-  "terminalWidthCacheTtlSeconds": 5,
+  "gitCacheTtlSeconds": 30,
+  "terminalWidthCacheTtlSeconds": 10,
   "customCommandCacheTtlSeconds": 0,
   "minimalistMode": false,
   "powerline": {

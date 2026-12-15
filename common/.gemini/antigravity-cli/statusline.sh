@@ -28,13 +28,26 @@ git_snapshot() {
       ahead=${ab%% *}; behind=${ab##* }
       upstream=$(printf "%s\t%s" "${ahead#+}" "${behind#-}")
     fi
-    # One diff against HEAD covers staged and unstaged changes; a repository
-    # without a commit has no HEAD, so fall back to the two separate diffs.
-    counts=$(git diff HEAD --no-ext-diff --no-textconv --ignore-submodules=dirty --no-relative --numstat -- 2>/dev/null) ||
-      counts=$({ git diff --no-ext-diff --no-textconv --ignore-submodules=dirty --no-relative --numstat --;
-                 git diff --no-ext-diff --no-textconv --ignore-submodules=dirty --no-relative --numstat --cached --; } 2>/dev/null)
-    stats=$(printf "%s\n" "$counts" | awk '\''$1 != "-" && NF >= 2 { a += $1; r += $2 }
-      END { printf "%.0f\t%.0f", a, r }'\'')
+    # A clean tree lists nothing but the "#" header lines, so the diff would be
+    # empty and its cost can be skipped.
+    dirty=0
+    while IFS= read -r entry; do
+      case $entry in
+        "#"*) ;;
+        *) dirty=1; break ;;
+      esac
+    done <<< "$status"
+    if [ "$dirty" -eq 0 ]; then
+      stats=$(printf "0\t0")
+    else
+      # One diff against HEAD covers staged and unstaged changes; a repository
+      # without a commit has no HEAD, so fall back to the two separate diffs.
+      counts=$(git diff HEAD --no-ext-diff --no-textconv --ignore-submodules=dirty --no-relative --numstat -- 2>/dev/null) ||
+        counts=$({ git diff --no-ext-diff --no-textconv --ignore-submodules=dirty --no-relative --numstat --;
+                   git diff --no-ext-diff --no-textconv --ignore-submodules=dirty --no-relative --numstat --cached --; } 2>/dev/null)
+      stats=$(printf "%s\n" "$counts" | awk '\''$1 != "-" && NF >= 2 { a += $1; r += $2 }
+        END { printf "%.0f\t%.0f", a, r }'\'')
+    fi
     printf "%s\n%s\n%s\n" "$branch" "$upstream" "$stats"
   ' statusline-git "$1" 2>/dev/null
 }
@@ -74,7 +87,7 @@ session=${session//[^A-Za-z0-9._-]/_}
 [ -n "$session" ] || session=default
 cache="$cache_dir/session-$session"
 started=$now
-# Antigravity calls on state changes. Reuse the footer for up to 10 seconds.
+# Antigravity calls on state changes. Reuse the footer for up to 30 seconds.
 if [ -r "$cache" ]; then
   IFS= read -r -d '' cached < "$cache" || true
   header=${cached%%$'\n'*}
@@ -83,7 +96,7 @@ if [ -r "$cache" ]; then
   started=${rest%%$'\t'*}; rest=${rest#*$'\t'}
   saved_cwd=${rest%%$'\t'*}; saved_columns=${rest#*$'\t'}
   if [ "$saved_cwd" = "$cwd" ] && [ "$saved_columns" = "$columns" ] &&
-     [[ $updated =~ ^[0-9]+$ ]] && [ "$((now - updated))" -lt 10 ]; then
+     [[ $updated =~ ^[0-9]+$ ]] && [ "$((now - updated))" -lt 30 ]; then
     printf '%s' "$footer"
     exit 0
   fi
