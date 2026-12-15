@@ -13,7 +13,7 @@ installer_tmpdir=""
 current_step=""
 step_running=false
 bootstrap_completed=false
-total_steps=18
+exit_handled=false
 
 # Append every command's stdout/stderr to the log while displaying it.
 mkdir -p -- "${log_file:h}"
@@ -31,6 +31,9 @@ run_cmd() {
 
 on_exit() {
   local exit_code="${1:-$?}"
+  # Both ZERR and EXIT can run for the same failure.
+  [[ "$exit_handled" == false ]] || return "$exit_code"
+  exit_handled=true
   trap - EXIT ZERR
   set +e
 
@@ -57,38 +60,6 @@ trap 'exit_code=$?; print -u2 -r -- "[ERROR] $0:$LINENO: command failed (exit co
 trap 'log_info "Interrupted by user."; exit 130' INT
 trap 'log_info "Received termination signal."; exit 143' TERM
 
-confirm_step() {
-  local step_number="$1"
-  local answer=""
-
-  while true; do
-    if [[ "$step_number" == "$total_steps" ]]; then
-      log_info "All steps have succeeded. Enter y to confirm completion, or n/q to stop."
-    else
-      log_info "Step $step_number has succeeded. Enter y to continue, or n/q to stop."
-    fi
-
-    if ! IFS= read -r answer; then
-      log_info "Confirmation input ended. Stopping."
-      exit 1
-    fi
-
-    case "$answer" in
-      y|Y)
-        log_info "Step $step_number confirmed by user."
-        return
-        ;;
-      n|N|q|Q)
-        log_info "User stopped after step $step_number."
-        exit 0
-        ;;
-      *)
-        log_info "Confirmation not accepted. Enter y, n, or q."
-        ;;
-    esac
-  done
-}
-
 run_step() {
   local step_number="$1"
   local step_name="$2"
@@ -100,20 +71,14 @@ run_step() {
   "$@"
   log_info "STEP $current_step SUCCESS (exit code: 0)"
   step_running=false
-  confirm_step "$step_number"
 }
 
 source "$repo_dir/common/scripts/bootstrap.zsh"
 
 install_homebrew() {
-  local brew_prefix="/opt/homebrew" shell_environment
+  local brew_prefix="/opt/homebrew"
   if [[ "$(uname -m)" != arm64 ]]; then
     brew_prefix="/usr/local"
-  fi
-
-  if ! xcode-select -p; then
-    log_info "Xcode Command Line Tools not found. Requesting installation..."
-    run_cmd xcode-select --install || log_info "WARNING: Could not request Xcode Command Line Tools installation."
   fi
 
   if [[ ! -x "$brew_prefix/bin/brew" ]]; then
@@ -124,18 +89,12 @@ install_homebrew() {
   fi
 
   log_info "ACTION: Load Homebrew environment"
-  shell_environment="$("$brew_prefix/bin/brew" shellenv)"
-  print -r -- "$shell_environment"
-  eval "$shell_environment"
+  eval "$("$brew_prefix/bin/brew" shellenv)"
+  export HOMEBREW_PREFIX="$brew_prefix"
 }
 
 install_brew_packages_and_services() {
-  if brew bundle check --no-upgrade --file="$script_dir/brew/.Brewfile"; then
-    log_info "All Brewfile dependencies are already satisfied. Skipping installation."
-  else
-    log_info "Unsatisfied Brewfile dependencies found; installing missing packages..."
-    run_cmd zsh "$script_dir/brew/brew.sh"
-  fi
+  run_cmd zsh "$script_dir/brew/brew.sh"
   log_info "ACTION: Add Homebrew Node and rustup to PATH for remaining steps"
   export PATH="$HOMEBREW_PREFIX/opt/rustup/bin:$HOMEBREW_PREFIX/opt/node@24/bin:$PATH"
   configure_tailscale_service
@@ -207,6 +166,9 @@ configure_cli_tools() {
 }
 
 configure_ghostty() {
+  if [[ ! -d /Applications/Ghostty.app && ! -d "$HOME/Applications/Ghostty.app" ]] && ! command -v ghostty >/dev/null; then
+    log_info "WARNING: Ghostty was not found."
+  fi
   copy_file "$script_dir/ghostty/.config.ghostty" "$config_dir/ghostty/config"
 }
 
@@ -221,28 +183,10 @@ install_finder_menu() {
     installer_tmpdir="$(mktemp -d)"
   fi
   local finder_menu_dir="$installer_tmpdir/FinderMenu"
-  run_cmd gh repo clone nowhere-man/FinderMenu "$finder_menu_dir" -- --depth=1
+  run_cmd git clone --depth=1 https://github.com/nowhere-man/FinderMenu.git "$finder_menu_dir"
   run_cmd python3 "$finder_menu_dir/scripts/install.py" --settings
   run_cmd test -d "$installed_app"
   run_cmd rm -rf -- "$finder_menu_dir"
-}
-
-load_zshrc() {
-  log_info "ACTION: Load $zshrc in an interactive child Zsh and verify tools."
-  # Do not source Oh My Zsh into a noninteractive shell with nounset enabled.
-  # This checks the deployed file; the invoking terminal keeps its environment.
-  run_cmd env POWERLEVEL9K_DISABLE_CONFIGURATION_WIZARD=true \
-    ZDOTDIR="${zshrc:h}" zsh -f -i -c \
-    'set -e; source "$1"; command -v brew
-     for tool in claude codex grok agy ghostty zed nvim; do
-       command -v "$tool" || print -u2 -r -- "[WARNING] $tool not found in PATH."
-     done
-     for tool in node npm; do
-       "$tool" --version || print -u2 -r -- "[WARNING] $tool --version failed."
-     done
-     rustc --version; cargo --version; rust-analyzer --version' \
-    bootstrap-zshrc "$zshrc"
-  log_info "Open a new terminal to load the new configuration in your session."
 }
 
 log_info "BOOTSTRAP START"
@@ -257,10 +201,6 @@ if [[ "$(uname -s)" != Darwin ]]; then
 fi
 if [[ "$EUID" == 0 ]]; then
   log_info "Run this script as your normal user; Homebrew must not be installed as root."
-  exit 1
-fi
-if [[ ! -t 0 ]]; then
-  log_info "An interactive terminal is required for manual confirmation."
   exit 1
 fi
 
@@ -280,10 +220,10 @@ run_step 4 "Install Powerlevel10k" install_themes
 run_step 5 "Install Zsh plugins" install_plugins
 
 ## 6. install fonts
-run_step 6 "Install Nerd Fonts" run_cmd zsh -x "$repo_dir/common/scripts/fonts.sh" "$HOME/Library/Fonts"
+run_step 6 "Install Nerd Fonts" run_cmd zsh "$repo_dir/common/scripts/fonts.sh" "$HOME/Library/Fonts"
 
 ## 7. git
-run_step 7 "Configure Git and upload GitHub SSH key" run_cmd zsh "$repo_dir/common/scripts/git.sh"
+run_step 7 "Configure Git" run_cmd zsh "$repo_dir/common/scripts/git.sh" --skip-github
 
 ## 8. replace ~/.zshrc after backing up the original
 run_step 8 "Back up and replace .zshrc" replace_zshrc
@@ -316,9 +256,13 @@ run_step 15 "Ensure Rust toolchain and rust-analyzer are installed" install_rust
 run_step 16 "Install FinderMenu" install_finder_menu
 
 ## 17. apply saved macOS preferences
-run_step 17 "Apply macOS preferences" run_cmd zsh -x "$script_dir/preference.sh"
+run_step 17 "Apply macOS preferences" run_cmd zsh "$script_dir/preference.sh"
 
-## 18. source zshrc in a child shell
-run_step 18 "Load and verify .zshrc" load_zshrc
+if read -r 'answer?Set up GitHub SSH access? [y/N] ' && [[ "$answer" == [yY] ]]; then
+  zsh "$repo_dir/common/scripts/github.sh" ||
+    log_info 'WARNING: GitHub SSH setup failed. Continuing bootstrap.'
+fi
 
+log_info "If you haven't signed in to Tailscale, run 'sudo tailscale up'."
+log_info "Open a new terminal to load the new configuration."
 bootstrap_completed=true

@@ -57,11 +57,11 @@ unset clang_format_path
 # Which plugins would you like to load?
 # Standard plugins can be found in $ZSH/plugins/
 # Custom plugins may be added to $ZSH_CUSTOM/plugins/
-plugins=(git brew zsh-autosuggestions zsh-syntax-highlighting zsh-completions fzf zoxide)
+plugins=(git brew zsh-autosuggestions zsh-syntax-highlighting fzf zoxide)
 
+# Oh My Zsh runs compinit before sourcing plugin scripts.
+fpath+=("${ZSH_CUSTOM:-$ZSH/custom}/plugins/zsh-completions/src")
 source "$ZSH/oh-my-zsh.sh"
-
-export LANG=en_US.UTF-8
 
 # Preferred editor for local and remote sessions
 if [[ -n $SSH_CONNECTION ]]; then

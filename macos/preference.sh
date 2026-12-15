@@ -141,7 +141,7 @@ defaults write NSGlobalDomain AppleSpacesSwitchOnActivate -bool true
 # 关闭拖动窗口到屏幕顶部进入调度中心。
 defaults write com.apple.dock enterMissionControlByTopWindowDrag -bool false
 
-# 按最近使用情况自动重新排列桌面空间。
+# 关闭按最近使用情况自动重新排列桌面空间。
 defaults write com.apple.dock mru-spaces -bool false
 
 # 保留台前调度的应用窗口分组方式（1）。
@@ -201,7 +201,8 @@ defaults write com.apple.loginwindow TALLogoutSavesState -bool false
 
 
 # 通知系统重新加载当前用户的设置。
-/System/Library/PrivateFrameworks/SystemAdministration.framework/Resources/activateSettings -u
+/System/Library/PrivateFrameworks/SystemAdministration.framework/Resources/activateSettings -u ||
+  print -u2 -r -- "[WARNING] 未能重新加载系统设置，部分设置可能需要注销后才会生效。"
 
 # 重启 Finder、菜单栏服务和窗口管理器，使相关设置生效。
 for app in Finder SystemUIServer WindowManager; do

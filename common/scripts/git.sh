@@ -1,5 +1,5 @@
 #!/bin/zsh
-# Apply the global Git configuration. Ubuntu offers GitHub setup separately.
+# Apply the global Git configuration. Both bootstraps offer GitHub setup separately.
 
 set -e
 

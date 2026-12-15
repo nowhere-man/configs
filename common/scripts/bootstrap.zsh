@@ -43,7 +43,7 @@ copy_config_dir() {
     relative_path="${source_file#$source_dir/}"
     copy_file "$source_file" "$target_dir/$relative_path"
     if [[ "$source_file" == *.sh && ! -x "$target_dir/$relative_path" ]]; then
-      run_cmd chmod +x -- "$target_dir/$relative_path"
+      run_cmd chmod +x "$target_dir/$relative_path"
     fi
   done
 }

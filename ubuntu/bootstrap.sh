@@ -203,7 +203,7 @@ install_packages() {
   local package
   local -a missing=() packages=(
     # Base system and shell
-    ca-certificates curl git python3 openssh-client openssh-server zsh vim unzip fontconfig
+    ca-certificates git python3 openssh-client openssh-server zsh vim unzip fontconfig
     # Build toolchain
     build-essential cmake gdb pkg-config
     # C/C++ language servers

@@ -38,8 +38,10 @@ fi
 # Which plugins would you like to load?
 # Standard plugins can be found in $ZSH/plugins/
 # Custom plugins may be added to $ZSH_CUSTOM/plugins/
-plugins=(git zsh-autosuggestions zsh-syntax-highlighting zsh-completions fzf zoxide)
+plugins=(git zsh-autosuggestions zsh-syntax-highlighting fzf zoxide)
 
+# Oh My Zsh runs compinit before sourcing plugin scripts.
+fpath+=("${ZSH_CUSTOM:-$ZSH/custom}/plugins/zsh-completions/src")
 source "$ZSH/oh-my-zsh.sh"
 
 # Preferred editor for local and remote sessions
