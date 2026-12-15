@@ -76,10 +76,10 @@ fi
 #------------------ app configs ------------------
 
 # eza
-alias ls='eza --icons=auto'
-alias ll='eza -lah --icons=auto'
-alias la='eza -a --icons=auto'
-alias lt='eza --tree --level=2 --icons=auto'
+alias ls='eza --icons=auto --group-directories-first --sort=name'
+alias ll='eza -lah --icons=auto --group-directories-first --sort=name'
+alias la='eza -a --icons=auto --group-directories-first --sort=name'
+alias lt='eza --tree --level=2 --icons=auto --group-directories-first --sort=name'
 
 # yazi
 function y() {

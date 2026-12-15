@@ -89,4 +89,4 @@ enabled = false
 
 [mcp_servers.statusline]
 command = "/bin/bash"
-args = ["~/.codex/statusline-mcp.sh"]
+args = ["/home/jack/.codex/statusline-mcp.sh"]
