@@ -18,12 +18,12 @@ require("lazy").setup({
   spec = {
     -- add LazyVim and import its plugins
     { "LazyVim/LazyVim", import = "lazyvim.plugins" },
-    -- languages
-    { import = "lazyvim.plugins.extras.lang.go" },
-    { import = "lazyvim.plugins.extras.lang.python" },
-    { import = "lazyvim.plugins.extras.lang.clangd" },
-    { import = "lazyvim.plugins.extras.lang.rust" },
-    { import = "lazyvim.plugins.extras.lang.json" },
+    {
+      "nvim-treesitter/nvim-treesitter",
+      opts = {
+        ensure_installed = { "cpp", "go", "gomod", "gosum", "gowork", "rust", "json5" },
+      },
+    },
     -- import/override with your plugins
     { import = "plugins" },
   },
@@ -36,7 +36,7 @@ require("lazy").setup({
     version = false, -- always use the latest git commit
     -- version = "*", -- try installing the latest stable version for plugins that support semver
   },
-  install = { colorscheme = { "tokyonight", "habamax" } },
+  install = { colorscheme = { "tokyonight"} },
   rocks = { enabled = false }, -- 没有插件依赖 luarocks
   checker = {
     enabled = true, -- check for plugin updates periodically
@@ -49,11 +49,15 @@ require("lazy").setup({
         "gzip",
         -- "matchit",
         -- "matchparen",
-        -- "netrwPlugin",
+        "net",
+        "netrwPlugin",
+        "rplugin",
+        "shada",
+        "spellfile",
         "tarPlugin",
         "tohtml",
         "tutor",
-        "zipPlugin",
+        "zip",
       },
     },
   },
