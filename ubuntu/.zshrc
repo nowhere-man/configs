@@ -22,7 +22,7 @@ PATH="$HOME/.local/bin:$PATH"
 #------------------ dev runtime ------------------
 
 # golang
-export GOPATH="$HOME/.golang"
+export GOPATH="${XDG_DATA_HOME:-$HOME/.local/share}/go"
 PATH="$PATH:$GOPATH/bin"
 
 #--------------- package management --------------

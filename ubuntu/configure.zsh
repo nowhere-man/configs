@@ -109,6 +109,18 @@ configure_gnome() {
   set_if_changed "$pinyin" english-input-mode true
   set_if_changed "$pinyin" main-switch "'<Shift>'"
 
+  # Take effect at the next login without stopping services in this session.
+  for unit in org.gnome.SettingsDaemon.PrintNotifications.service \
+    org.gnome.SettingsDaemon.Smartcard.service; do
+    if ! load_state="$(systemctl --user show --property=LoadState --value "$unit")" &&
+       [[ "$load_state" != not-found ]]; then
+      return 1
+    fi
+    if [[ "$load_state" != not-found && "$load_state" != masked ]]; then
+      run_cmd systemctl --user mask "$unit"
+    fi
+  done
+
   if ! grep -qx 'Hidden=true' "$alarm_entry" 2>/dev/null; then
     mkdir -p -- "${alarm_entry:h}"
     printf '%s\n' '[Desktop Entry]' 'Hidden=true' > "$alarm_entry"
@@ -182,7 +194,7 @@ run_step 'Deploy statuslines' configure_statuslines
 
 ## 4. Apply desktop settings to the active user session, then set the login shell.
 case "${XDG_CURRENT_DESKTOP:-}" in
-  *GNOME*) run_step 'Configure GNOME input and Evolution' configure_gnome ;;
+  *GNOME*) run_step 'Configure GNOME settings' configure_gnome ;;
   *) log_info 'Skipping GNOME settings outside a GNOME session.' ;;
 esac
 run_step 'Set login shell' configure_login_shell
