@@ -25,11 +25,13 @@ sudo apt-get clean
 sudo apt-get autoclean
 sudo apt-get autoremove --purge -y
 
-# 'apt remove' leaves the package's configuration files behind.
+# 'apt remove' leaves the package's configuration files behind. Skip GRUB
+# packages: Ubuntu installers can leave grub-pc in 'rc' on UEFI hosts, and
+# purging it deletes the shared /etc/default/grub and prompts to delete /boot/grub.
 log 'APT: purge leftover configuration of removed packages'
-leftover="$(dpkg -l | awk '/^rc/ { print $2 }')"
-if [[ -n "$leftover" ]]; then
-  sudo apt-get purge -y $leftover
+mapfile -t leftover < <(dpkg-query -W -f='${db:Status-Abbrev}\t${Package}\n' | awk '$1 == "rc" && $2 !~ /^grub($|-|2)/ { print $2 }')
+if (( ${#leftover[@]} > 0 )); then
+  sudo apt-get purge -y "${leftover[@]}"
 fi
 
 # journalctl refuses to mix these two options, so vacuum in two passes.
@@ -37,22 +39,6 @@ log 'journald: keep 7 days, then cap at 200 MB'
 sudo journalctl --vacuum-time=7d
 sudo journalctl --vacuum-size=200M
 
-# The Flatpak repository and per-app data are not caches; only unused runtimes go.
-if have flatpak; then
-  log 'Flatpak: remove unused runtimes'
-  flatpak uninstall --unused -y
-  sudo flatpak --system uninstall --unused -y
-fi
-
-# snapd keeps disabled revisions of updated snaps; the bootstrap purges snapd
-# entirely, so this only runs on machines that still have it.
-if have snap; then
-  log 'Snap: remove disabled revisions from earlier updates'
-  snap list --all 2>/dev/null | awk '/disabled/ { print $1, $3 }' |
-    while read -r name revision; do
-      sudo snap remove "$name" --revision="$revision" < /dev/null
-    done
-fi
 
 # Crash reports accumulate without a size limit.
 if [[ -d /var/crash ]]; then
@@ -64,12 +50,6 @@ fi
 log 'System: remove /tmp entries older than 7 days'
 sudo find /tmp -mindepth 1 -mtime +7 -exec rm -rf -- {} + 2>/dev/null
 
-# Stopped containers, unused images and the build cache. Volumes are kept, so
-# database data from the compose files in this repository survives.
-if have docker && docker info >/dev/null 2>&1; then
-  log 'Docker: remove stopped containers, unused images and build cache'
-  docker system prune -a -f
-fi
 
 # Shell, editor and tool caches rebuild themselves; the p10k instant prompt
 # and zsh completion caches also live here and regenerate on the next shell.
