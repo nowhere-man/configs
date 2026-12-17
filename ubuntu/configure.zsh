@@ -72,7 +72,7 @@ configure_apps() {
   create_agent_directories
   copy_file "$script_dir/ghostty/config" "$config_dir/ghostty/config"
   # Zed is not installed here; its settings are ready for when it is.
-  for tool in btop ccstatusline lazygit nvim yazi zed; do
+  for tool in btop ccstatusline lazygit nvim tmux yazi zed; do
     copy_config_dir "$common_dir/.config/$tool" "$config_dir/$tool"
   done
 }

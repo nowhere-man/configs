@@ -254,7 +254,7 @@ run_step 11 "Install Grok Build status line" install_statusline \
 run_step 12 "Install Antigravity CLI status line" install_statusline \
   "$repo_dir/common/.gemini/antigravity-cli/statusline.sh" "$HOME/.gemini/antigravity-cli/statusline.sh"
 
-## 13. config: btop, yazi, lazygit, ccstatusline, nvim, zed
+## 13. config: tmux, btop, yazi, lazygit, ccstatusline, nvim, zed
 run_step 13 "Deploy CLI configuration" configure_cli_tools
 
 ## 14. ghostty
