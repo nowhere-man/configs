@@ -1,0 +1,1135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3840" height="2560" viewBox="0 0 3840 2560">
+<rect x="0.0" y="0.0" width="3840.0" height="2560.0" rx="0.0" fill="#090f1b"/>
+<path d="M0.0,0.0 L0.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M64.0,0.0 L64.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M128.0,0.0 L128.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M192.0,0.0 L192.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M256.0,0.0 L256.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M320.0,0.0 L320.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M384.0,0.0 L384.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M448.0,0.0 L448.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M512.0,0.0 L512.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M576.0,0.0 L576.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M640.0,0.0 L640.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M704.0,0.0 L704.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M768.0,0.0 L768.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M832.0,0.0 L832.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M896.0,0.0 L896.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M960.0,0.0 L960.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1024.0,0.0 L1024.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1088.0,0.0 L1088.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1152.0,0.0 L1152.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1216.0,0.0 L1216.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1280.0,0.0 L1280.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1344.0,0.0 L1344.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1408.0,0.0 L1408.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1472.0,0.0 L1472.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1536.0,0.0 L1536.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1600.0,0.0 L1600.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1664.0,0.0 L1664.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1728.0,0.0 L1728.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1792.0,0.0 L1792.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1856.0,0.0 L1856.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1920.0,0.0 L1920.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M1984.0,0.0 L1984.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M2048.0,0.0 L2048.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M2112.0,0.0 L2112.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M2176.0,0.0 L2176.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M2240.0,0.0 L2240.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M2304.0,0.0 L2304.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M2368.0,0.0 L2368.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M2432.0,0.0 L2432.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M2496.0,0.0 L2496.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M2560.0,0.0 L2560.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M2624.0,0.0 L2624.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M2688.0,0.0 L2688.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M2752.0,0.0 L2752.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M2816.0,0.0 L2816.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M2880.0,0.0 L2880.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M2944.0,0.0 L2944.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M3008.0,0.0 L3008.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M3072.0,0.0 L3072.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M3136.0,0.0 L3136.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M3200.0,0.0 L3200.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M3264.0,0.0 L3264.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M3328.0,0.0 L3328.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M3392.0,0.0 L3392.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M3456.0,0.0 L3456.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M3520.0,0.0 L3520.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M3584.0,0.0 L3584.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M3648.0,0.0 L3648.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M3712.0,0.0 L3712.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M3776.0,0.0 L3776.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M3840.0,0.0 L3840.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,0.0 L3840.0,0.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,64.0 L3840.0,64.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,128.0 L3840.0,128.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,192.0 L3840.0,192.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,256.0 L3840.0,256.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,320.0 L3840.0,320.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,384.0 L3840.0,384.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,448.0 L3840.0,448.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,512.0 L3840.0,512.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,576.0 L3840.0,576.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,640.0 L3840.0,640.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,704.0 L3840.0,704.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,768.0 L3840.0,768.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,832.0 L3840.0,832.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,896.0 L3840.0,896.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,960.0 L3840.0,960.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1024.0 L3840.0,1024.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1088.0 L3840.0,1088.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1152.0 L3840.0,1152.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1216.0 L3840.0,1216.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1280.0 L3840.0,1280.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1344.0 L3840.0,1344.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1408.0 L3840.0,1408.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1472.0 L3840.0,1472.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1536.0 L3840.0,1536.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1600.0 L3840.0,1600.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1664.0 L3840.0,1664.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1728.0 L3840.0,1728.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1792.0 L3840.0,1792.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1856.0 L3840.0,1856.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1920.0 L3840.0,1920.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,1984.0 L3840.0,1984.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,2048.0 L3840.0,2048.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,2112.0 L3840.0,2112.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,2176.0 L3840.0,2176.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,2240.0 L3840.0,2240.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,2304.0 L3840.0,2304.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,2368.0 L3840.0,2368.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,2432.0 L3840.0,2432.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,2496.0 L3840.0,2496.0" stroke="#101829" stroke-width="1.0"/>
+<path d="M0.0,2560.0 L3840.0,2560.0" stroke="#101829" stroke-width="1.0"/>
+<rect x="68.0" y="47.0" width="8.0" height="100.0" rx="4.0" fill="#53d8f8"/>
+<text x="96.0" y="132.14453125" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="86.0" font-weight="600" fill="#f2f6fc">Neovim</text>
+<text x="428.19970703125" y="124.505859375" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="45.0" font-weight="400" fill="#b5c4da">快捷键速查</text>
+<text x="68.0" y="192.169921875" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="25.0" font-weight="400" fill="#a6b7cf">普通模式起步    Esc 返回普通模式    ⌃ Control    Alt 对应 Option    → 依次按    字母区分大小写    : 命令按回车执行</text>
+<path d="M68.0,209.0 L3772.0,209.0" stroke="#26354b" stroke-width="1.0"/>
+<rect x="68.0" y="225.0" width="906.5" height="389.883" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="91.0" y="248.0" width="4.0" height="30.0" rx="2.0" fill="#53d8f8"/>
+<text x="110.0" y="272.302734375" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#53d8f8">01</text>
+<text x="153.0" y="276.00390625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">模式与输入</text>
+<text x="915.5" y="272.3359375" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">7</text>
+<path d="M93.0,285.0 L949.5,285.0" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="nvim:1:0">
+<rect x="93.0" y="298.6345" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="324.804421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">Esc</text>
+<text x="435.0" y="326.6886015625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">返回普通模式，取消选区</text>
+</g>
+<path d="M435.0,336.269 L949.5,336.269" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:1:1">
+<rect x="93.0" y="342.9035" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="369.073421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">i / a</text>
+<text x="435.0" y="370.95760156250003" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">在光标前／后插入</text>
+</g>
+<path d="M435.0,380.538 L949.5,380.538" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:1:2">
+<rect x="93.0" y="387.1725" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="413.342421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">I / A</text>
+<text x="435.0" y="415.22660156250004" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">在首个非空字符前／行尾插入</text>
+</g>
+<path d="M435.0,424.807 L949.5,424.807" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:1:3">
+<rect x="93.0" y="431.4415" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="457.611421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">o / O</text>
+<text x="435.0" y="459.49560156250004" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">在下方／上方另起一行并输入</text>
+</g>
+<path d="M435.0,469.076 L949.5,469.076" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:1:4">
+<rect x="93.0" y="475.7105" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="501.880421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌃ w</text>
+<text x="435.0" y="503.76460156250005" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">插入模式下删除前一个单词</text>
+</g>
+<path d="M435.0,513.345 L949.5,513.345" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:1:5">
+<rect x="93.0" y="519.9795" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="546.149421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌃ o</text>
+<text x="435.0" y="548.0336015625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">插入模式下执行一次普通模式命令</text>
+</g>
+<path d="M435.0,557.614 L949.5,557.614" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:1:6">
+<rect x="93.0" y="564.2485" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="590.418421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">:</text>
+<text x="435.0" y="592.3026015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">进入命令行，按 Enter 执行</text>
+</g>
+<rect x="68.0" y="634.883" width="906.5" height="611.228" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="91.0" y="657.883" width="4.0" height="30.0" rx="2.0" fill="#53d8f8"/>
+<text x="110.0" y="682.185734375" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#53d8f8">02</text>
+<text x="153.0" y="685.88690625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">选择、复制与粘贴</text>
+<text x="915.5" y="682.2189375" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">12</text>
+<path d="M93.0,694.883 L949.5,694.883" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="nvim:2:0">
+<rect x="93.0" y="708.5175" width="219.0378876879699" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="734.687421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">v → 方向键 → y</text>
+<text x="435.0" y="736.5716015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">按字符选择并复制</text>
+</g>
+<path d="M435.0,746.152 L949.5,746.152" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:2:1">
+<rect x="93.0" y="752.7865" width="163.0869140625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="778.956421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">V → j → y</text>
+<text x="435.0" y="780.8406015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">复制当前行和下一行</text>
+</g>
+<path d="M435.0,790.421 L949.5,790.421" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:2:2">
+<rect x="93.0" y="797.0555" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="823.225421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌃ v</text>
+<text x="435.0" y="825.1096015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">按矩形选择</text>
+</g>
+<path d="M435.0,834.69 L949.5,834.69" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:2:3">
+<rect x="93.0" y="841.3245000000001" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="867.4944218750001" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">o</text>
+<text x="435.0" y="869.3786015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">选中时切换到选区另一端</text>
+</g>
+<path d="M435.0,878.9590000000001 L949.5,878.9590000000001" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:2:4">
+<rect x="93.0" y="885.5935000000001" width="54.908203125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="911.7634218750001" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">gv</text>
+<text x="435.0" y="913.6476015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">重新选中上一次的选区</text>
+</g>
+<path d="M435.0,923.2280000000001 L949.5,923.2280000000001" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:2:5">
+<rect x="93.0" y="929.8625000000001" width="163.0869140625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="956.0324218750001" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">y / d / c</text>
+<text x="435.0" y="957.9166015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">选中后复制／剪切／改写</text>
+</g>
+<path d="M435.0,967.4970000000001 L949.5,967.4970000000001" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:2:6">
+<rect x="93.0" y="974.1315000000001" width="54.908203125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1000.3014218750001" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">yy</text>
+<text x="435.0" y="1002.1856015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">复制整行</text>
+</g>
+<path d="M435.0,1011.7660000000001 L949.5,1011.7660000000001" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:2:7">
+<rect x="93.0" y="1018.4005000000001" width="54.908203125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1044.5704218750002" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">y$</text>
+<text x="435.0" y="1046.4546015625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">从光标复制到行尾</text>
+</g>
+<path d="M435.0,1056.035 L949.5,1056.035" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:2:8">
+<rect x="93.0" y="1062.6695" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1088.839421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">p / P</text>
+<text x="435.0" y="1090.7236015625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">粘贴到后／前，整行贴到下／上</text>
+</g>
+<path d="M435.0,1100.304 L949.5,1100.304" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:2:9">
+<rect x="93.0" y="1106.9385" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1133.108421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">P</text>
+<text x="435.0" y="1134.9926015625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">选中后粘贴，保留原粘贴内容</text>
+</g>
+<path d="M435.0,1144.573 L949.5,1144.573" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:2:10">
+<rect x="93.0" y="1151.2075" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1177.377421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">&quot;+y</text>
+<text x="435.0" y="1179.2616015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">将选区复制到系统剪贴板</text>
+</g>
+<path d="M435.0,1188.842 L949.5,1188.842" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:2:11">
+<rect x="93.0" y="1195.4765" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1221.646421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">&quot;+p</text>
+<text x="435.0" y="1223.5306015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">从系统剪贴板粘贴</text>
+</g>
+<rect x="68.0" y="1266.1109999999999" width="906.5" height="611.228" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="91.0" y="1289.1109999999999" width="4.0" height="30.0" rx="2.0" fill="#53d8f8"/>
+<text x="110.0" y="1313.4137343749999" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#53d8f8">03</text>
+<text x="153.0" y="1317.1149062499999" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">光标移动与跳转</text>
+<text x="915.5" y="1313.4469374999999" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">12</text>
+<path d="M93.0,1326.1109999999999 L949.5,1326.1109999999999" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="nvim:3:0">
+<rect x="93.0" y="1339.7454999999998" width="224.9033203125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1365.9154218749998" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">h / j / k / l</text>
+<text x="435.0" y="1367.7996015625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">左／下／上／右移动</text>
+</g>
+<path d="M435.0,1377.3799999999999 L949.5,1377.3799999999999" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:3:1">
+<rect x="93.0" y="1384.0144999999998" width="163.0869140625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1410.1844218749998" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">w / b / e</text>
+<text x="435.0" y="1412.0686015625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">下一词词首／上一词词首／词尾</text>
+</g>
+<path d="M435.0,1421.649 L949.5,1421.649" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:3:2">
+<rect x="93.0" y="1428.2834999999998" width="163.0869140625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1454.4534218749998" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">0 / ^ / $</text>
+<text x="435.0" y="1456.3376015625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">行首／首个非空字符／行尾</text>
+</g>
+<path d="M435.0,1465.918 L949.5,1465.918" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:3:3">
+<rect x="93.0" y="1472.5524999999998" width="116.724609375" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1498.7224218749998" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">gg / G</text>
+<text x="435.0" y="1500.6066015625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">文件首行／末行</text>
+</g>
+<path d="M435.0,1510.187 L949.5,1510.187" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:3:4">
+<rect x="93.0" y="1516.8214999999998" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1542.9914218749998" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">42G</text>
+<text x="435.0" y="1544.8756015625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">跳到第 42 行</text>
+</g>
+<path d="M435.0,1554.456 L949.5,1554.456" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:3:5">
+<rect x="93.0" y="1561.0904999999998" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1587.2604218749998" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">{ / }</text>
+<text x="435.0" y="1589.1446015625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">上一段／下一段</text>
+</g>
+<path d="M435.0,1598.725 L949.5,1598.725" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:3:6">
+<rect x="93.0" y="1605.3594999999998" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1631.5294218749998" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">%</text>
+<text x="435.0" y="1633.4136015625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">跳到配对的括号</text>
+</g>
+<path d="M435.0,1642.994 L949.5,1642.994" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:3:7">
+<rect x="93.0" y="1649.6284999999998" width="132.1787109375" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1675.7984218749998" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">fx / Fx</text>
+<text x="435.0" y="1677.6826015625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">行内向右／向左查找字符 x</text>
+</g>
+<path d="M435.0,1687.263 L949.5,1687.263" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:3:8">
+<rect x="93.0" y="1693.8974999999998" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1720.0674218749998" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">; / ,</text>
+<text x="435.0" y="1721.9516015625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">同向／反向重复行内查找</text>
+</g>
+<path d="M435.0,1731.532 L949.5,1731.532" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:3:9">
+<rect x="93.0" y="1738.1664999999998" width="163.0869140625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1764.3364218749998" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌃ u / ⌃ d</text>
+<text x="435.0" y="1766.2206015625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">向上／向下翻半页</text>
+</g>
+<path d="M435.0,1775.801 L949.5,1775.801" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:3:10">
+<rect x="93.0" y="1782.4354999999998" width="54.908203125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1808.6054218749998" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">zz</text>
+<text x="435.0" y="1810.4896015625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">将当前行移到屏幕中央</text>
+</g>
+<path d="M435.0,1820.07 L949.5,1820.07" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:3:11">
+<rect x="93.0" y="1826.7044999999998" width="163.0869140625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1852.8744218749998" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">⌃ o / ⌃ i</text>
+<text x="435.0" y="1854.7586015625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">在跳转历史中后退／前进</text>
+</g>
+<rect x="68.0" y="1897.339" width="906.5" height="566.9590000000001" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="91.0" y="1920.339" width="4.0" height="30.0" rx="2.0" fill="#53d8f8"/>
+<text x="110.0" y="1944.641734375" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#53d8f8">04</text>
+<text x="153.0" y="1948.34290625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">删除与修改</text>
+<text x="915.5" y="1944.6749375" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">11</text>
+<path d="M93.0,1957.339 L949.5,1957.339" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="nvim:4:0">
+<rect x="93.0" y="1970.9734999999998" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="1997.1434218749998" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">x / X</text>
+<text x="435.0" y="1999.0276015625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">删除光标处／前一个字符</text>
+</g>
+<path d="M435.0,2008.608 L949.5,2008.608" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:4:1">
+<rect x="93.0" y="2015.2424999999998" width="54.908203125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="2041.4124218749998" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">dd</text>
+<text x="435.0" y="2043.2966015625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">剪切整行</text>
+</g>
+<path d="M435.0,2052.877 L949.5,2052.877" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:4:2">
+<rect x="93.0" y="2059.5115" width="54.908203125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="2085.681421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">dw</text>
+<text x="435.0" y="2087.5656015625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">删除到下一词开头之前</text>
+</g>
+<path d="M435.0,2097.1459999999997 L949.5,2097.1459999999997" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:4:3">
+<rect x="93.0" y="2103.7805" width="54.908203125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="2129.950421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">de</text>
+<text x="435.0" y="2131.8346015624998" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">删除到词尾，包含末尾字符</text>
+</g>
+<path d="M435.0,2141.4149999999995 L949.5,2141.4149999999995" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:4:4">
+<rect x="93.0" y="2148.0494999999996" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="2174.2194218749996" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">D</text>
+<text x="435.0" y="2176.1036015624995" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">删除到行尾</text>
+</g>
+<path d="M435.0,2185.6839999999993 L949.5,2185.6839999999993" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:4:5">
+<rect x="93.0" y="2192.3184999999994" width="54.908203125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="2218.4884218749994" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">cc</text>
+<text x="435.0" y="2220.3726015624993" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">改写整行</text>
+</g>
+<path d="M435.0,2229.952999999999 L949.5,2229.952999999999" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:4:6">
+<rect x="93.0" y="2236.587499999999" width="54.908203125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="2262.757421874999" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">cw</text>
+<text x="435.0" y="2264.641601562499" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">从当前单词内改写到词尾</text>
+</g>
+<path d="M435.0,2274.221999999999 L949.5,2274.221999999999" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:4:7">
+<rect x="93.0" y="2280.856499999999" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="2307.026421874999" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">C</text>
+<text x="435.0" y="2308.910601562499" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">改写到行尾</text>
+</g>
+<path d="M435.0,2318.4909999999986 L949.5,2318.4909999999986" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:4:8">
+<rect x="93.0" y="2325.1254999999987" width="54.908203125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="2351.2954218749987" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">rx</text>
+<text x="435.0" y="2353.1796015624986" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">将当前字符替换为 x</text>
+</g>
+<path d="M435.0,2362.7599999999984 L949.5,2362.7599999999984" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:4:9">
+<rect x="93.0" y="2369.3944999999985" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="2395.5644218749985" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">R</text>
+<text x="435.0" y="2397.4486015624984" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">连续覆盖字符，按 Esc 结束</text>
+</g>
+<path d="M435.0,2407.028999999998 L949.5,2407.028999999998" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:4:10">
+<rect x="93.0" y="2413.6634999999983" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="105.0" y="2439.8334218749983" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#53d8f8">J</text>
+<text x="435.0" y="2441.717601562498" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">将下一行合并到当前行</text>
+</g>
+<rect x="1000.5" y="225.0" width="906.5" height="525.421" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="1023.5" y="248.0" width="4.0" height="30.0" rx="2.0" fill="#b7a1ff"/>
+<text x="1042.5" y="272.302734375" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#b7a1ff">05</text>
+<text x="1085.5" y="276.00390625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">文本对象</text>
+<text x="1848.0" y="272.3359375" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">9</text>
+<path d="M1025.5,285.0 L1882.0,285.0" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="nvim:5:0">
+<rect x="1025.5" y="298.6345" width="132.1787109375" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="324.804421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">iw / aw</text>
+<text x="1367.5" y="326.6886015625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">单词／单词及相邻空白</text>
+</g>
+<path d="M1367.5,336.269 L1882.0,336.269" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:5:1">
+<rect x="1025.5" y="342.9035" width="132.1787109375" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="369.073421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">iW / aW</text>
+<text x="1367.5" y="370.95760156250003" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">连续非空白字符／连同相邻空白</text>
+</g>
+<path d="M1367.5,380.538 L1882.0,380.538" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:5:2">
+<rect x="1025.5" y="387.1725" width="132.1787109375" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="413.342421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">i&quot; / a&quot;</text>
+<text x="1367.5" y="415.22660156250004" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">双引号内／包含双引号</text>
+</g>
+<path d="M1367.5,424.807 L1882.0,424.807" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:5:3">
+<rect x="1025.5" y="431.4415" width="132.1787109375" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="457.611421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">i' / a'</text>
+<text x="1367.5" y="459.49560156250004" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">单引号内／包含单引号</text>
+</g>
+<path d="M1367.5,469.076 L1882.0,469.076" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:5:4">
+<rect x="1025.5" y="475.7105" width="132.1787109375" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="501.880421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">i( / a(</text>
+<text x="1367.5" y="503.76460156250005" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">圆括号内／包含圆括号</text>
+</g>
+<path d="M1367.5,513.345 L1882.0,513.345" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:5:5">
+<rect x="1025.5" y="519.9795" width="132.1787109375" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="546.149421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">i[ / a[</text>
+<text x="1367.5" y="548.0336015625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">方括号内／包含方括号</text>
+</g>
+<path d="M1367.5,557.614 L1882.0,557.614" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:5:6">
+<rect x="1025.5" y="564.2485" width="132.1787109375" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="590.418421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">i{ / a{</text>
+<text x="1367.5" y="592.3026015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">花括号内／包含花括号</text>
+</g>
+<path d="M1367.5,601.883 L1882.0,601.883" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:5:7">
+<rect x="1025.5" y="608.5175" width="132.1787109375" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="634.687421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">ip / ap</text>
+<text x="1367.5" y="636.5716015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">段落／段落及相邻空行</text>
+</g>
+<path d="M1367.5,646.152 L1882.0,646.152" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:5:8">
+<rect x="1025.5" y="652.7865" width="132.1787109375" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="678.956421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">it / at</text>
+<text x="1367.5" y="680.8406015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">标签内／包含配对标签</text>
+</g>
+<path d="M1025.5,696.421 L1882.0,696.421" stroke="#28364a" stroke-width="1.0"/>
+<text x="1025.5" y="727.69053125" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="22.0" font-weight="400" fill="#b7a1ff">·</text>
+<text x="1044.5" y="727.723734375" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="21.0" font-weight="400" fill="#8aa0bc">先按 y、d、c 或 v，再按文本对象。</text>
+<rect x="1000.5" y="770.421" width="906.5" height="522.69" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="1023.5" y="793.421" width="4.0" height="30.0" rx="2.0" fill="#b7a1ff"/>
+<text x="1042.5" y="817.723734375" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#b7a1ff">06</text>
+<text x="1085.5" y="821.42490625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">撤销、重复与计数</text>
+<text x="1848.0" y="817.7569375" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">10</text>
+<path d="M1025.5,830.421 L1882.0,830.421" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="nvim:6:0">
+<rect x="1025.5" y="844.0555" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="870.225421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">u</text>
+<text x="1367.5" y="872.1096015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">撤销上一次修改</text>
+</g>
+<path d="M1367.5,881.69 L1882.0,881.69" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:6:1">
+<rect x="1025.5" y="888.3245000000001" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="914.4944218750001" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">⌃ r</text>
+<text x="1367.5" y="916.3786015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">重做已撤销的修改</text>
+</g>
+<path d="M1367.5,925.9590000000001 L1882.0,925.9590000000001" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:6:2">
+<rect x="1025.5" y="932.5935000000001" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="958.7634218750001" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">.</text>
+<text x="1367.5" y="960.6476015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">重复上一次修改</text>
+</g>
+<path d="M1367.5,970.2280000000001 L1882.0,970.2280000000001" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:6:3">
+<rect x="1025.5" y="976.8625000000001" width="54.908203125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1003.0324218750001" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">5j</text>
+<text x="1367.5" y="1004.9166015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">向下移动 5 行</text>
+</g>
+<path d="M1367.5,1014.4970000000001 L1882.0,1014.4970000000001" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:6:4">
+<rect x="1025.5" y="1021.1315000000001" width="54.908203125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1047.301421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">2w</text>
+<text x="1367.5" y="1049.1856015625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">跳到后面第 2 个词首</text>
+</g>
+<path d="M1367.5,1058.766 L1882.0,1058.766" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:6:5">
+<rect x="1025.5" y="1065.4005" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1091.570421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">3yy</text>
+<text x="1367.5" y="1093.4546015625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">从当前行起复制 3 行</text>
+</g>
+<path d="M1367.5,1103.035 L1882.0,1103.035" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:6:6">
+<rect x="1025.5" y="1109.6695" width="54.908203125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1135.839421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">3p</text>
+<text x="1367.5" y="1137.7236015625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">连续粘贴 3 次</text>
+</g>
+<path d="M1367.5,1147.304 L1882.0,1147.304" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:6:7">
+<rect x="1025.5" y="1153.9385" width="54.908203125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1180.108421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">qa</text>
+<text x="1367.5" y="1181.9926015625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">开始录制宏到寄存器 a</text>
+</g>
+<path d="M1367.5,1191.573 L1882.0,1191.573" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:6:8">
+<rect x="1025.5" y="1198.2075" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1224.377421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">q</text>
+<text x="1367.5" y="1226.2616015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">结束录制</text>
+</g>
+<path d="M1367.5,1235.842 L1882.0,1235.842" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:6:9">
+<rect x="1025.5" y="1242.4765" width="132.1787109375" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1268.646421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">@a / @@</text>
+<text x="1367.5" y="1270.5306015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">执行宏 a／重复上一次宏</text>
+</g>
+<rect x="1000.5" y="1313.111" width="906.5" height="478.421" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="1023.5" y="1336.111" width="4.0" height="30.0" rx="2.0" fill="#b7a1ff"/>
+<text x="1042.5" y="1360.413734375" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#b7a1ff">07</text>
+<text x="1085.5" y="1364.11490625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">搜索与替换</text>
+<text x="1848.0" y="1360.4469375" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">9</text>
+<path d="M1025.5,1373.111 L1882.0,1373.111" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="nvim:7:0">
+<rect x="1025.5" y="1386.7455" width="151.99889127114662" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1412.915421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">/词 / ?词</text>
+<text x="1367.5" y="1414.7996015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">向下／向上搜索，按 Enter 确认</text>
+</g>
+<path d="M1367.5,1424.38 L1882.0,1424.38" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:7:1">
+<rect x="1025.5" y="1431.0145" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1457.184421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">* / #</text>
+<text x="1367.5" y="1459.0686015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">向下／向上搜索光标所在单词</text>
+</g>
+<path d="M1367.5,1468.6490000000001 L1882.0,1468.6490000000001" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:7:2">
+<rect x="1025.5" y="1475.2835" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1501.453421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">n / N</text>
+<text x="1367.5" y="1503.3376015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">LazyVim 中向下／向上查找匹配项</text>
+</g>
+<path d="M1367.5,1512.9180000000001 L1882.0,1512.9180000000001" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:7:3">
+<rect x="1025.5" y="1519.5525" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1545.722421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">Esc</text>
+<text x="1367.5" y="1547.6066015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">LazyVim 中清除搜索高亮</text>
+</g>
+<path d="M1367.5,1557.1870000000001 L1882.0,1557.1870000000001" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:7:4">
+<rect x="1025.5" y="1563.8215" width="161.37389127114662" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1589.991421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">:s/旧/新/</text>
+<text x="1367.5" y="1591.8756015625002" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">替换当前行首个匹配项</text>
+</g>
+<path d="M1367.5,1601.4560000000001 L1882.0,1601.4560000000001" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:7:5">
+<rect x="1025.5" y="1608.0905" width="176.82799283364662" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1634.260421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">:s/旧/新/g</text>
+<text x="1367.5" y="1636.1446015625002" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">替换当前行所有匹配项</text>
+</g>
+<path d="M1367.5,1645.7250000000001 L1882.0,1645.7250000000001" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:7:6">
+<rect x="1025.5" y="1652.3595" width="192.28209439614662" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1678.529421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">:%s/旧/新/g</text>
+<text x="1367.5" y="1680.4136015625002" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">替换全文所有匹配项</text>
+</g>
+<path d="M1367.5,1689.9940000000001 L1882.0,1689.9940000000001" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:7:7">
+<rect x="1025.5" y="1696.6285" width="207.73619595864662" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1722.798421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">:%s/旧/新/gc</text>
+<text x="1367.5" y="1724.6826015625002" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">逐个确认替换，y 接受，n 跳过</text>
+</g>
+<path d="M1367.5,1734.2630000000001 L1882.0,1734.2630000000001" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:7:8">
+<rect x="1025.5" y="1740.8975" width="176.82799283364662" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1767.067421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">:s/旧/新/g</text>
+<text x="1367.5" y="1768.9516015625002" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">选行后输入，替换所选行的匹配项</text>
+</g>
+<rect x="1000.5" y="1811.5320000000002" width="906.5" height="522.69" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="1023.5" y="1834.5320000000002" width="4.0" height="30.0" rx="2.0" fill="#b7a1ff"/>
+<text x="1042.5" y="1858.8347343750002" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#b7a1ff">08</text>
+<text x="1085.5" y="1862.5359062500002" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">缩进与行操作</text>
+<text x="1848.0" y="1858.8679375000002" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">10</text>
+<path d="M1025.5,1871.5320000000002 L1882.0,1871.5320000000002" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="nvim:8:0">
+<rect x="1025.5" y="1885.1665" width="132.1787109375" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1911.336421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">&gt;&gt; / &lt;&lt;</text>
+<text x="1367.5" y="1913.2206015625002" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">当前行增加／减少一级缩进</text>
+</g>
+<path d="M1367.5,1922.8010000000002 L1882.0,1922.8010000000002" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:8:1">
+<rect x="1025.5" y="1929.4355" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1955.605421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">&gt; / &lt;</text>
+<text x="1367.5" y="1957.4896015625002" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">选中后增加／减少一级缩进</text>
+</g>
+<path d="M1367.5,1967.0700000000002 L1882.0,1967.0700000000002" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:8:2">
+<rect x="1025.5" y="1973.7045" width="54.908203125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="1999.874421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">==</text>
+<text x="1367.5" y="2001.7586015625002" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">自动缩进当前行</text>
+</g>
+<path d="M1367.5,2011.3390000000002 L1882.0,2011.3390000000002" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:8:3">
+<rect x="1025.5" y="2017.9735" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="2044.143421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">=</text>
+<text x="1367.5" y="2046.0276015625002" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">自动缩进选中的行</text>
+</g>
+<path d="M1367.5,2055.608 L1882.0,2055.608" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:8:4">
+<rect x="1025.5" y="2062.2425000000003" width="85.81640625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="2088.4124218750003" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">gg=G</text>
+<text x="1367.5" y="2090.2966015625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">自动缩进全文</text>
+</g>
+<path d="M1367.5,2099.877 L1882.0,2099.877" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:8:5">
+<rect x="1025.5" y="2106.5115" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="2132.681421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">~</text>
+<text x="1367.5" y="2134.5656015625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">切换当前字符的大小写</text>
+</g>
+<path d="M1367.5,2144.1459999999997 L1882.0,2144.1459999999997" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:8:6">
+<rect x="1025.5" y="2150.7805" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="2176.950421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">u / U</text>
+<text x="1367.5" y="2178.8346015624998" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">将选区转为小写／大写</text>
+</g>
+<path d="M1367.5,2188.4149999999995 L1882.0,2188.4149999999995" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:8:7">
+<rect x="1025.5" y="2195.0494999999996" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="2221.2194218749996" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">gcc</text>
+<text x="1367.5" y="2223.1036015624995" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">切换当前行注释</text>
+</g>
+<path d="M1367.5,2232.6839999999993 L1882.0,2232.6839999999993" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:8:8">
+<rect x="1025.5" y="2239.3184999999994" width="54.908203125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="2265.4884218749994" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">gc</text>
+<text x="1367.5" y="2267.3726015624993" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">切换选中行的注释</text>
+</g>
+<path d="M1367.5,2276.952999999999 L1882.0,2276.952999999999" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:8:9">
+<rect x="1025.5" y="2283.587499999999" width="224.9033203125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1037.5" y="2309.757421874999" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#b7a1ff">Alt+j / Alt+k</text>
+<text x="1367.5" y="2311.641601562499" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">LazyVim 中下移／上移当前行或选区</text>
+</g>
+<rect x="1933.0" y="225.0" width="906.5" height="566.9590000000001" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="1956.0" y="248.0" width="4.0" height="30.0" rx="2.0" fill="#7be0bd"/>
+<text x="1975.0" y="272.302734375" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#7be0bd">09</text>
+<text x="2018.0" y="276.00390625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">文件操作</text>
+<text x="2780.5" y="272.3359375" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">11</text>
+<path d="M1958.0,285.0 L2814.5,285.0" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="nvim:9:0">
+<rect x="1958.0" y="298.6345" width="117.96568814614662" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="324.804421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">:e 文件</text>
+<text x="2300.0" y="326.6886015625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">打开文件</text>
+</g>
+<path d="M2300.0,336.269 L2814.5,336.269" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:9:1">
+<rect x="1958.0" y="342.9035" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="369.073421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">:enew</text>
+<text x="2300.0" y="370.95760156250003" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">新建空白缓冲区</text>
+</g>
+<path d="M2300.0,380.538 L2814.5,380.538" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:9:2">
+<rect x="1958.0" y="387.1725" width="54.908203125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="413.342421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">:w</text>
+<text x="2300.0" y="415.22660156250004" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">保存当前文件</text>
+</g>
+<path d="M2300.0,424.807 L2814.5,424.807" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:9:3">
+<rect x="1958.0" y="431.4415" width="117.96568814614662" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="457.611421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">:w 文件</text>
+<text x="2300.0" y="459.49560156250004" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">将内容另存一份，继续编辑原文件</text>
+</g>
+<path d="M2300.0,469.076 L2814.5,469.076" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:9:4">
+<rect x="1958.0" y="475.7105" width="195.23619595864662" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="501.880421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">:saveas 文件</text>
+<text x="2300.0" y="503.76460156250005" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">另存为并切换到新文件</text>
+</g>
+<path d="M2300.0,513.345 L2814.5,513.345" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:9:5">
+<rect x="1958.0" y="519.9795" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="546.149421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">:wa</text>
+<text x="2300.0" y="548.0336015625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">保存所有已修改的文件</text>
+</g>
+<path d="M2300.0,557.614 L2814.5,557.614" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:9:6">
+<rect x="1958.0" y="564.2485" width="54.908203125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="590.418421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">:q</text>
+<text x="2300.0" y="592.3026015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">关闭窗口，最后一个关闭后退出</text>
+</g>
+<path d="M2300.0,601.883 L2814.5,601.883" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:9:7">
+<rect x="1958.0" y="608.5175" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="634.687421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">:wq</text>
+<text x="2300.0" y="636.5716015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">保存并关闭当前窗口</text>
+</g>
+<path d="M2300.0,646.152 L2814.5,646.152" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:9:8">
+<rect x="1958.0" y="652.7865" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="678.956421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">:q!</text>
+<text x="2300.0" y="680.8406015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">强制关闭当前窗口，可能丢失修改</text>
+</g>
+<path d="M2300.0,690.421 L2814.5,690.421" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:9:9">
+<rect x="1958.0" y="697.0555" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="723.225421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">:qa</text>
+<text x="2300.0" y="725.1096015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">退出全部窗口，有未保存修改时提示</text>
+</g>
+<path d="M2300.0,734.69 L2814.5,734.69" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:9:10">
+<rect x="1958.0" y="741.3245000000001" width="85.81640625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="767.4944218750001" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">:qa!</text>
+<text x="2300.0" y="769.3786015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">放弃未保存的修改并退出</text>
+</g>
+<rect x="1933.0" y="811.9590000000001" width="906.5" height="655.497" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="1956.0" y="834.9590000000001" width="4.0" height="30.0" rx="2.0" fill="#7be0bd"/>
+<text x="1975.0" y="859.2617343750001" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#7be0bd">10</text>
+<text x="2018.0" y="862.9629062500001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">缓冲区、窗口与标签页</text>
+<text x="2780.5" y="859.2949375000001" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">13</text>
+<path d="M1958.0,871.9590000000001 L2814.5,871.9590000000001" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="nvim:10:0">
+<rect x="1958.0" y="885.5935000000001" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="911.7634218750001" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">:ls</text>
+<text x="2300.0" y="913.6476015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">列出缓冲区及编号</text>
+</g>
+<path d="M2300.0,923.2280000000001 L2814.5,923.2280000000001" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:10:1">
+<rect x="1958.0" y="929.8625000000001" width="85.81640625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="956.0324218750001" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">:b 3</text>
+<text x="2300.0" y="957.9166015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">切换到编号为 3 的缓冲区</text>
+</g>
+<path d="M2300.0,967.4970000000001 L2814.5,967.4970000000001" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:10:2">
+<rect x="1958.0" y="974.1315000000001" width="163.0869140625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1000.3014218750001" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">:bp / :bn</text>
+<text x="2300.0" y="1002.1856015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">上一个／下一个缓冲区</text>
+</g>
+<path d="M2300.0,1011.7660000000001 L2814.5,1011.7660000000001" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:10:3">
+<rect x="1958.0" y="1018.4005000000001" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1044.5704218750002" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">:bd</text>
+<text x="2300.0" y="1046.4546015625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">关闭当前缓冲区</text>
+</g>
+<path d="M2300.0,1056.035 L2814.5,1056.035" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:10:4">
+<rect x="1958.0" y="1062.6695" width="132.1787109375" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1088.839421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌃ w → s</text>
+<text x="2300.0" y="1090.7236015625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">上下分屏</text>
+</g>
+<path d="M2300.0,1100.304 L2814.5,1100.304" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:10:5">
+<rect x="1958.0" y="1106.9385" width="132.1787109375" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1133.108421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌃ w → v</text>
+<text x="2300.0" y="1134.9926015625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">左右分屏</text>
+</g>
+<path d="M2300.0,1144.573 L2814.5,1144.573" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:10:6">
+<rect x="1958.0" y="1151.2075" width="132.1787109375" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1177.377421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌃ w → w</text>
+<text x="2300.0" y="1179.2616015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">切换到下一个窗口</text>
+</g>
+<path d="M2300.0,1188.842 L2814.5,1188.842" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:10:7">
+<rect x="1958.0" y="1195.4765" width="132.1787109375" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1221.646421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌃ w → =</text>
+<text x="2300.0" y="1223.5306015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">均分窗口大小</text>
+</g>
+<path d="M2300.0,1233.111 L2814.5,1233.111" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:10:8">
+<rect x="1958.0" y="1239.7455" width="193.9951171875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1265.915421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌃ w → + / -</text>
+<text x="2300.0" y="1267.7996015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">增加／减少窗口高度</text>
+</g>
+<path d="M2300.0,1277.38 L2814.5,1277.38" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:10:9">
+<rect x="1958.0" y="1284.0145" width="132.1787109375" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1310.184421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌃ w → c</text>
+<text x="2300.0" y="1312.0686015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">关闭当前窗口</text>
+</g>
+<path d="M2300.0,1321.6490000000001 L2814.5,1321.6490000000001" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:10:10">
+<rect x="1958.0" y="1328.2835" width="132.1787109375" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1354.453421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">:tabnew</text>
+<text x="2300.0" y="1356.3376015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">新建标签页</text>
+</g>
+<path d="M2300.0,1365.9180000000001 L2814.5,1365.9180000000001" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:10:11">
+<rect x="1958.0" y="1372.5525" width="132.1787109375" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1398.722421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">gt / gT</text>
+<text x="2300.0" y="1400.6066015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">下一个／上一个标签页</text>
+</g>
+<path d="M2300.0,1410.1870000000001 L2814.5,1410.1870000000001" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:10:12">
+<rect x="1958.0" y="1416.8215" width="163.0869140625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1442.991421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">:tabclose</text>
+<text x="2300.0" y="1444.8756015625002" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">关闭当前标签页</text>
+</g>
+<rect x="1933.0" y="1487.4560000000001" width="906.5" height="212.80699999999996" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="1956.0" y="1510.4560000000001" width="4.0" height="30.0" rx="2.0" fill="#7be0bd"/>
+<text x="1975.0" y="1534.7587343750001" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#7be0bd">11</text>
+<text x="2018.0" y="1538.4599062500001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">LazyVim 常用操作</text>
+<text x="2780.5" y="1534.7919375000001" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">3</text>
+<path d="M1958.0,1547.4560000000001 L2814.5,1547.4560000000001" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="nvim:11:0">
+<rect x="1958.0" y="1561.0905" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1587.260421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">H / L</text>
+<text x="2300.0" y="1589.1446015625002" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">上一个／下一个缓冲区</text>
+</g>
+<path d="M2300.0,1598.7250000000001 L2814.5,1598.7250000000001" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:11:1">
+<rect x="1958.0" y="1605.3595" width="163.0869140625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1631.529421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌃ h j k l</text>
+<text x="2300.0" y="1633.4136015625002" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">切换到左／下／上／右窗口</text>
+</g>
+<path d="M2300.0,1642.9940000000001 L2814.5,1642.9940000000001" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:11:2">
+<rect x="1958.0" y="1649.6285" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1675.798421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">⌃ s</text>
+<text x="2300.0" y="1677.6826015625002" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">保存当前文件并回到普通模式</text>
+</g>
+<rect x="1933.0" y="1720.2630000000001" width="906.5" height="478.421" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="1956.0" y="1743.2630000000001" width="4.0" height="30.0" rx="2.0" fill="#7be0bd"/>
+<text x="1975.0" y="1767.5657343750001" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#7be0bd">12</text>
+<text x="2018.0" y="1771.2669062500001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">常用组合示例</text>
+<text x="2780.5" y="1767.5989375000001" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">9</text>
+<path d="M1958.0,1780.2630000000001 L2814.5,1780.2630000000001" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="nvim:12:0">
+<rect x="1958.0" y="1793.8975" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1820.067421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">yiw</text>
+<text x="2300.0" y="1821.9516015625002" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">复制光标所在的单词</text>
+</g>
+<path d="M2300.0,1831.5320000000002 L2814.5,1831.5320000000002" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:12:1">
+<rect x="1958.0" y="1838.1665" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1864.336421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">ciw</text>
+<text x="2300.0" y="1866.2206015625002" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">改写整个单词</text>
+</g>
+<path d="M2300.0,1875.8010000000002 L2814.5,1875.8010000000002" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:12:2">
+<rect x="1958.0" y="1882.4355" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1908.605421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">ci&quot;</text>
+<text x="2300.0" y="1910.4896015625002" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">改写双引号内的内容，保留引号</text>
+</g>
+<path d="M2300.0,1920.0700000000002 L2814.5,1920.0700000000002" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:12:3">
+<rect x="1958.0" y="1926.7045" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1952.874421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">di(</text>
+<text x="2300.0" y="1954.7586015625002" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">清空圆括号内的内容，保留括号</text>
+</g>
+<path d="M2300.0,1964.3390000000002 L2814.5,1964.3390000000002" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:12:4">
+<rect x="1958.0" y="1970.9735" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="1997.143421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">da(</text>
+<text x="2300.0" y="1999.0276015625002" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">连同圆括号一起删除</text>
+</g>
+<path d="M2300.0,2008.6080000000002 L2814.5,2008.6080000000002" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:12:5">
+<rect x="1958.0" y="2015.2425" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="2041.412421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">3dd</text>
+<text x="2300.0" y="2043.2966015625002" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">从当前行起剪切 3 行</text>
+</g>
+<path d="M2300.0,2052.877 L2814.5,2052.877" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:12:6">
+<rect x="1958.0" y="2059.5115" width="85.81640625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="2085.681421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">ggVG</text>
+<text x="2300.0" y="2087.5656015625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">选中全文</text>
+</g>
+<path d="M2300.0,2097.1459999999997 L2814.5,2097.1459999999997" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:12:7">
+<rect x="1958.0" y="2103.7805" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="2129.950421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">ggVGy</text>
+<text x="2300.0" y="2131.8346015624998" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">复制全文</text>
+</g>
+<path d="M2300.0,2141.4149999999995 L2814.5,2141.4149999999995" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:12:8">
+<rect x="1958.0" y="2148.0494999999996" width="132.1787109375" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="1970.0" y="2174.2194218749996" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#7be0bd">ggVG&quot;+y</text>
+<text x="2300.0" y="2176.1036015624995" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">将全文复制到系统剪贴板</text>
+</g>
+<rect x="2865.5" y="225.0" width="906.5" height="434.152" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="2888.5" y="248.0" width="4.0" height="30.0" rx="2.0" fill="#ffc77a"/>
+<text x="2907.5" y="272.302734375" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#ffc77a">13</text>
+<text x="2950.5" y="276.00390625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">寄存器与粘贴</text>
+<text x="3713.0" y="272.3359375" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">8</text>
+<path d="M2890.5,285.0 L3747.0,285.0" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="nvim:13:0">
+<rect x="2890.5" y="298.6345" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="324.804421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">&quot;0p</text>
+<text x="3232.5" y="326.6886015625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">粘贴最近一次普通复制的内容</text>
+</g>
+<path d="M3232.5,336.269 L3747.0,336.269" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:13:1">
+<rect x="2890.5" y="342.9035" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="369.073421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">&quot;1p</text>
+<text x="3232.5" y="370.95760156250003" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">粘贴最近一次整行删除的内容</text>
+</g>
+<path d="M3232.5,380.538 L3747.0,380.538" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:13:2">
+<rect x="2890.5" y="387.1725" width="85.81640625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="413.342421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">&quot;ayy</text>
+<text x="3232.5" y="415.22660156250004" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">将当前行复制到寄存器 a</text>
+</g>
+<path d="M3232.5,424.807 L3747.0,424.807" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:13:3">
+<rect x="2890.5" y="431.4415" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="457.611421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">&quot;ap</text>
+<text x="3232.5" y="459.49560156250004" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">粘贴寄存器 a 的内容</text>
+</g>
+<path d="M3232.5,469.076 L3747.0,469.076" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:13:4">
+<rect x="2890.5" y="475.7105" width="85.81640625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="501.880421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">&quot;_dd</text>
+<text x="3232.5" y="503.76460156250005" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">删除当前行，保留剪贴板内容</text>
+</g>
+<path d="M3232.5,513.345 L3747.0,513.345" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:13:5">
+<rect x="2890.5" y="519.9795" width="132.1787109375" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="546.149421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">⌃ r → 0</text>
+<text x="3232.5" y="548.0336015625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">插入模式下插入最近复制的内容</text>
+</g>
+<path d="M3232.5,557.614 L3747.0,557.614" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:13:6">
+<rect x="2890.5" y="564.2485" width="132.1787109375" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="590.418421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">⌃ r → +</text>
+<text x="3232.5" y="592.3026015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">插入模式下插入系统剪贴板内容</text>
+</g>
+<path d="M3232.5,601.883 L3747.0,601.883" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:13:7">
+<rect x="2890.5" y="608.5175" width="85.81640625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="634.687421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">:reg</text>
+<text x="3232.5" y="636.5716015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">查看寄存器内容</text>
+</g>
+<rect x="2865.5" y="679.152" width="906.5" height="478.421" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="2888.5" y="702.152" width="4.0" height="30.0" rx="2.0" fill="#ffc77a"/>
+<text x="2907.5" y="726.454734375" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#ffc77a">14</text>
+<text x="2950.5" y="730.15590625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">标记、跳转与折叠</text>
+<text x="3713.0" y="726.4879375" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">9</text>
+<path d="M2890.5,739.152 L3747.0,739.152" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="nvim:14:0">
+<rect x="2890.5" y="752.7865" width="54.908203125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="778.956421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">ma</text>
+<text x="3232.5" y="780.8406015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">在当前文件设置标记 a</text>
+</g>
+<path d="M3232.5,790.421 L3747.0,790.421" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:14:1">
+<rect x="2890.5" y="797.0555" width="54.908203125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="823.225421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">'a</text>
+<text x="3232.5" y="825.1096015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">跳到标记 a 所在行的首个非空字符</text>
+</g>
+<path d="M3232.5,834.69 L3747.0,834.69" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:14:2">
+<rect x="2890.5" y="841.3245000000001" width="54.908203125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="867.4944218750001" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">gi</text>
+<text x="3232.5" y="869.3786015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">回到上次插入位置并继续输入</text>
+</g>
+<path d="M3232.5,878.9590000000001 L3747.0,878.9590000000001" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:14:3">
+<rect x="2890.5" y="885.5935000000001" width="132.1787109375" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="911.7634218750001" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">g; / g,</text>
+<text x="3232.5" y="913.6476015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">上一处／下一处修改</text>
+</g>
+<path d="M3232.5,923.2280000000001 L3747.0,923.2280000000001" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:14:4">
+<rect x="2890.5" y="929.8625000000001" width="132.1787109375" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="956.0324218750001" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">zt / zb</text>
+<text x="3232.5" y="957.9166015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">将当前行移到屏幕顶部／底部</text>
+</g>
+<path d="M3232.5,967.4970000000001 L3747.0,967.4970000000001" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:14:5">
+<rect x="2890.5" y="974.1315000000001" width="54.908203125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1000.3014218750001" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">za</text>
+<text x="3232.5" y="1002.1856015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">切换光标处的折叠</text>
+</g>
+<path d="M3232.5,1011.7660000000001 L3747.0,1011.7660000000001" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:14:6">
+<rect x="2890.5" y="1018.4005000000001" width="132.1787109375" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1044.5704218750002" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">zo / zc</text>
+<text x="3232.5" y="1046.4546015625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">展开／折叠一层</text>
+</g>
+<path d="M3232.5,1056.035 L3747.0,1056.035" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:14:7">
+<rect x="2890.5" y="1062.6695" width="132.1787109375" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1088.839421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">zR / zM</text>
+<text x="3232.5" y="1090.7236015625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">展开／折叠全部</text>
+</g>
+<path d="M3232.5,1100.304 L3747.0,1100.304" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:14:8">
+<rect x="2890.5" y="1106.9385" width="54.908203125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1133.108421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">zv</text>
+<text x="3232.5" y="1134.9926015625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">展开遮住当前行的折叠</text>
+</g>
+<rect x="2865.5" y="1177.573" width="906.5" height="478.421" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="2888.5" y="1200.573" width="4.0" height="30.0" rx="2.0" fill="#ffc77a"/>
+<text x="2907.5" y="1224.875734375" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#ffc77a">15</text>
+<text x="2950.5" y="1228.57690625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">批量编辑</text>
+<text x="3713.0" y="1224.9089375" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">9</text>
+<path d="M2890.5,1237.573 L3747.0,1237.573" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="nvim:15:0">
+<rect x="2890.5" y="1251.2075" width="193.9951171875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1277.377421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">⌃ v → j → I</text>
+<text x="3232.5" y="1279.2616015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">输入前缀后按 Esc，插入两行同一列</text>
+</g>
+<path d="M3232.5,1288.842 L3747.0,1288.842" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:15:1">
+<rect x="2890.5" y="1295.4765" width="255.8115234375" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1321.646421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">⌃ v → j → $ → A</text>
+<text x="3232.5" y="1323.5306015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">输入后缀后按 Esc，追加到两行末尾</text>
+</g>
+<path d="M3232.5,1333.111 L3747.0,1333.111" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:15:2">
+<rect x="2890.5" y="1339.7455" width="163.0869140625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1365.915421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">⌃ a / ⌃ x</text>
+<text x="3232.5" y="1367.7996015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">增加／减少光标处或右侧的数字</text>
+</g>
+<path d="M3232.5,1377.38 L3747.0,1377.38" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:15:3">
+<rect x="2890.5" y="1384.0145" width="132.1787109375" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1410.184421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">g → ⌃ a</text>
+<text x="3232.5" y="1412.0686015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">选中多行后，逐行递增数字</text>
+</g>
+<path d="M3232.5,1421.6490000000001 L3747.0,1421.6490000000001" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:15:4">
+<rect x="2890.5" y="1428.2835" width="224.9033203125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1454.453421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">V → j → :sort</text>
+<text x="3232.5" y="1456.3376015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">回车后按文本排序所选两行</text>
+</g>
+<path d="M3232.5,1465.9180000000001 L3747.0,1465.9180000000001" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:15:5">
+<rect x="2890.5" y="1472.5525" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1498.722421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">:sort</text>
+<text x="3232.5" y="1500.6066015625001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">排序整个文件</text>
+</g>
+<path d="M3232.5,1510.1870000000001 L3747.0,1510.1870000000001" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:15:6">
+<rect x="2890.5" y="1516.8215" width="116.724609375" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1542.991421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">:sort!</text>
+<text x="3232.5" y="1544.8756015625002" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">逆序排列整个文件</text>
+</g>
+<path d="M3232.5,1554.4560000000001 L3747.0,1554.4560000000001" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:15:7">
+<rect x="2890.5" y="1561.0905" width="132.1787109375" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1587.260421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">:sort u</text>
+<text x="3232.5" y="1589.1446015625002" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">排序并去掉重复行</text>
+</g>
+<path d="M3232.5,1598.7250000000001 L3747.0,1598.7250000000001" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:15:8">
+<rect x="2890.5" y="1605.3595" width="85.81640625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1631.529421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">10@a</text>
+<text x="3232.5" y="1633.4136015625002" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">重复执行宏 a 十次</text>
+</g>
+<rect x="2865.5" y="1675.9940000000001" width="906.5" height="274.316" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="2888.5" y="1698.9940000000001" width="4.0" height="30.0" rx="2.0" fill="#ffc77a"/>
+<text x="2907.5" y="1723.2967343750001" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#ffc77a">16</text>
+<text x="2950.5" y="1726.9979062500001" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">Git</text>
+<text x="3713.0" y="1723.3299375000001" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">4</text>
+<path d="M2890.5,1735.9940000000001 L3747.0,1735.9940000000001" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="nvim:16:0">
+<rect x="2890.5" y="1749.6285" width="132.1787109375" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1775.798421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">]h / [h</text>
+<text x="3232.5" y="1777.6826015625002" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">跳到下一个／上一个改动块</text>
+</g>
+<path d="M3232.5,1787.2630000000001 L3747.0,1787.2630000000001" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:16:1">
+<rect x="2890.5" y="1791.4975000000002" width="187.1953125" height="55.04" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1814.7670312500002" font-family="SFMono-Regular, Menlo, monospace" font-size="22.0" font-weight="400" fill="#ffc77a">:Gitsigns</text>
+<text x="2902.5" y="1840.2870312500002" font-family="SFMono-Regular, Menlo, monospace" font-size="22.0" font-weight="400" fill="#ffc77a">preview_hunk</text>
+<text x="3232.5" y="1830.5716015625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">预览当前改动块</text>
+</g>
+<path d="M3232.5,1848.7720000000002 L3747.0,1848.7720000000002" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:16:2">
+<rect x="2890.5" y="1855.9865000000002" width="320.71875" height="31.839999999999996" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1881.1896250000002" font-family="SFMono-Regular, Menlo, monospace" font-size="24.0" font-weight="400" fill="#ffc77a">:Gitsigns blame_line</text>
+<text x="3232.5" y="1883.4606015625002" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">查看当前行的提交信息</text>
+</g>
+<path d="M3232.5,1893.0410000000002 L3747.0,1893.0410000000002" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:16:3">
+<rect x="2890.5" y="1899.6755" width="302.173828125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="1925.845421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">:Gitsigns diffthis</text>
+<text x="3232.5" y="1927.7296015625002" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">与暂存区对比当前文件</text>
+</g>
+<rect x="2865.5" y="1970.3100000000002" width="906.5" height="522.69" rx="18.0" fill="#101a2a" stroke="#273448"/>
+<rect x="2888.5" y="1993.3100000000002" width="4.0" height="30.0" rx="2.0" fill="#ffc77a"/>
+<text x="2907.5" y="2017.6127343750002" font-family="SFMono-Regular, Menlo, monospace" font-size="21.0" font-weight="400" fill="#ffc77a">17</text>
+<text x="2950.5" y="2021.3139062500002" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="30.0" font-weight="600" fill="#eff4fc">终端、会话与其他</text>
+<text x="3713.0" y="2017.6459375000002" font-family="SFMono-Regular, Menlo, monospace" font-size="20.0" font-weight="400" fill="#647d9b">10</text>
+<path d="M2890.5,2030.3100000000002 L3747.0,2030.3100000000002" stroke="#28364a" stroke-width="1.0"/>
+<g data-row-id="nvim:17:0">
+<rect x="2890.5" y="2043.9445" width="70.3623046875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="2070.114421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">⌃ /</text>
+<text x="3232.5" y="2071.9986015625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">打开或聚焦项目终端，在终端中隐藏</text>
+</g>
+<path d="M3232.5,2081.579 L3747.0,2081.579" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:17:1">
+<rect x="2890.5" y="2088.2135000000003" width="163.0869140625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="2114.3834218750003" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">⌃ \ → ⌃ n</text>
+<text x="3232.5" y="2116.2676015625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">退出终端输入模式，保留进程</text>
+</g>
+<path d="M3232.5,2125.848 L3747.0,2125.848" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:17:2">
+<rect x="2890.5" y="2132.4825" width="39.4541015625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="2158.652421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">i</text>
+<text x="3232.5" y="2160.5366015625" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">在终端缓冲区恢复输入</text>
+</g>
+<path d="M3232.5,2170.1169999999997 L3747.0,2170.1169999999997" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:17:3">
+<rect x="2890.5" y="2176.7515" width="101.2705078125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="2202.921421875" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">:term</text>
+<text x="3232.5" y="2204.8056015624998" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">在当前窗口打开终端</text>
+</g>
+<path d="M3232.5,2214.3859999999995 L3747.0,2214.3859999999995" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:17:4">
+<rect x="2890.5" y="2221.0204999999996" width="224.9033203125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="2247.1904218749996" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">:vsplit +term</text>
+<text x="3232.5" y="2249.0746015624995" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">左右分屏打开终端</text>
+</g>
+<path d="M3232.5,2258.6549999999993 L3747.0,2258.6549999999993" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:17:5">
+<rect x="2890.5" y="2265.2894999999994" width="317.6279296875" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="2291.4594218749994" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">:mksession work.vim</text>
+<text x="3232.5" y="2293.3436015624993" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">保存窗口和缓冲区布局到新文件</text>
+</g>
+<path d="M3232.5,2302.923999999999 L3747.0,2302.923999999999" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:17:6">
+<rect x="2890.5" y="2309.558499999999" width="271.265625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="2335.728421874999" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">:source work.vim</text>
+<text x="3232.5" y="2337.612601562499" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">加载自己保存的会话</text>
+</g>
+<path d="M3232.5,2347.192999999999 L3747.0,2347.192999999999" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:17:7">
+<rect x="2890.5" y="2353.827499999999" width="85.81640625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="2379.997421874999" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">:pwd</text>
+<text x="3232.5" y="2381.881601562499" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">查看当前工作目录</text>
+</g>
+<path d="M3232.5,2391.4619999999986 L3747.0,2391.4619999999986" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:17:8">
+<rect x="2890.5" y="2398.0964999999987" width="163.0869140625" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="2424.2664218749987" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">:messages</text>
+<text x="3232.5" y="2426.1506015624987" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">查看消息历史</text>
+</g>
+<path d="M3232.5,2435.7309999999984 L3747.0,2435.7309999999984" stroke="#1b293c" stroke-width="1.0"/>
+<g data-row-id="nvim:17:9">
+<rect x="2890.5" y="2442.3654999999985" width="147.6328125" height="33.0" rx="6.0" fill="#1a293c" stroke="#35485e"/>
+<text x="2902.5" y="2468.5354218749985" font-family="SFMono-Regular, Menlo, monospace" font-size="25.0" font-weight="400" fill="#ffc77a">:help iw</text>
+<text x="3232.5" y="2470.4196015624984" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Helvetica Neue, sans-serif" font-size="31.5" font-weight="400" fill="#cad7e8">查询帮助，按 Ctrl+w 再按 c 关闭</text>
+</g>
+</svg>
