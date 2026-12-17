@@ -189,7 +189,6 @@ run_step 'Install fonts' install_fonts
 
 ## 3. Deploy application configuration and statuslines.
 run_step 'Deploy application settings' configure_apps
-run_step 'Install Neovim plugin manager' install_neovim_lazy
 run_step 'Deploy statuslines' configure_statuslines
 
 ## 4. Apply desktop settings to the active user session, then set the login shell.

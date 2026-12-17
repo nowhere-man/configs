@@ -62,11 +62,6 @@ clone_if_missing() {
   run_cmd git clone --depth=1 "$@" "$repository" "$target_dir"
 }
 
-install_neovim_lazy() {
-  clone_if_missing https://github.com/folke/lazy.nvim.git \
-    "${XDG_DATA_HOME:-$HOME/.local/share}/nvim/lazy/lazy.nvim" --branch=stable
-}
-
 install_oh_my_zsh() {
   if [[ -f "$omz_dir/oh-my-zsh.sh" ]]; then
     log_info "Oh My Zsh already installed: $omz_dir"
