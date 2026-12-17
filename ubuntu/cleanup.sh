@@ -25,18 +25,10 @@ sudo apt-get clean
 sudo apt-get autoclean
 sudo apt-get autoremove --purge -y
 
-# 'apt remove' leaves the package's configuration files behind. Skip GRUB
-# packages: Ubuntu installers can leave grub-pc in 'rc' on UEFI hosts, and
-# purging it deletes the shared /etc/default/grub and prompts to delete /boot/grub.
-log 'APT: purge leftover configuration of removed packages'
-mapfile -t leftover < <(dpkg-query -W -f='${db:Status-Abbrev}\t${Package}\n' | awk '$1 == "rc" && $2 !~ /^grub($|-|2)/ { print $2 }')
-if (( ${#leftover[@]} > 0 )); then
-  sudo apt-get purge -y "${leftover[@]}"
-fi
 
 # journalctl refuses to mix these two options, so vacuum in two passes.
-log 'journald: keep 7 days, then cap at 200 MB'
-sudo journalctl --vacuum-time=7d
+log 'journald: keep 1 days, then cap at 200 MB'
+sudo journalctl --vacuum-time=1d
 sudo journalctl --vacuum-size=200M
 
 
@@ -47,8 +39,8 @@ if [[ -d /var/crash ]]; then
 fi
 
 # Leftover mktemp directories and old logs; anything recent stays for diagnosis.
-log 'System: remove /tmp entries older than 7 days'
-sudo find /tmp -mindepth 1 -mtime +7 -exec rm -rf -- {} + 2>/dev/null
+log 'System: remove /tmp entries older than 1 days'
+sudo find /tmp -mindepth 1 -mtime +1 -exec rm -rf -- {} + 2>/dev/null
 
 
 # Shell, editor and tool caches rebuild themselves; the p10k instant prompt
