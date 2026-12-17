@@ -210,7 +210,7 @@ install_packages() {
     clang clangd lldb clang-format
     # CLI utilities and desktop apps
     btop jq ffmpeg firefox ghostty
-    tldr iftop iotop sysstat lsof lm-sensors tmux
+    tealdeer iftop iotop sysstat lsof lm-sensors tmux
     strace smem smartmontools dnsutils zip
   )
   case "${XDG_CURRENT_DESKTOP:-}" in

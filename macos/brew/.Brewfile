@@ -42,6 +42,7 @@ brew "jq"
 brew "yq"
 brew "bat"
 brew "eza"
+brew "tealdeer"
 brew "tailscale"
 
 # ------------------------------------------------------------

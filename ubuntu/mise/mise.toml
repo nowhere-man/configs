@@ -1,10 +1,8 @@
 [tools]
 node = "24"
 go = "latest"
-"go:golang.org/x/tools/gopls" = "latest"
-rust = { version = "stable", components = "rust-analyzer" }
+rust = { version = "stable" }
 uv = "latest"
-ty = "latest"
 github-cli = "latest"
 glab = "latest"
 lazygit = "latest"
