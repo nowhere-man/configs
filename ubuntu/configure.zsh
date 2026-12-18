@@ -67,10 +67,30 @@ install_fonts() {
   run_cmd fc-cache "$fonts_dir"
 }
 
+configure_firefox() {
+  local base profile found=false
+  for base in "$config_dir/mozilla/firefox" "$HOME/.mozilla/firefox"; do
+    [[ -d "$base" ]] || continue
+    for profile in "$base"/*.default-release(N/); do
+      copy_file "$script_dir/firefox/user.js" "$profile/user.js"
+      found=true
+    done
+  done
+  if [[ "$found" == false ]]; then
+    log_info 'No Firefox default-release profile found; skipping user.js.'
+  fi
+}
+
 configure_apps() {
-  local tool
+  local tool env_file="$config_dir/environment.d/dirs.conf"
+  local env_content=$'COPILOT_HOME=$HOME/.cache/copilot\nDOTNET_CLI_HOME=$HOME/.cache/dotnet'
   create_agent_directories
   copy_file "$script_dir/ghostty/config" "$config_dir/ghostty/config"
+  if ! printf '%s\n' "$env_content" | cmp -s -- - "$env_file"; then
+    run_cmd mkdir -p -- "${env_file:h}"
+    printf '%s\n' "$env_content" > "$env_file"
+  fi
+  configure_firefox
   # Zed is not installed here; its settings are ready for when it is.
   for tool in btop ccstatusline lazygit nvim tmux yazi zed; do
     copy_config_dir "$common_dir/.config/$tool" "$config_dir/$tool"
@@ -89,24 +109,11 @@ configure_statuslines() {
   ensure_executable "$agy_dir/statusline.sh"
 }
 
-set_if_changed() {
-  local schema="$1" key="$2" value="$3" current
-  current="$(gsettings get "$schema" "$key")"
-  if [[ "$current" != "$value" ]]; then
-    gsettings set "$schema" "$key" "$value"
-  fi
-}
-
 configure_gnome() {
-  local input_sources=org.gnome.desktop.input-sources
-  local pinyin=com.github.libpinyin.ibus-libpinyin.libpinyin
   local alarm_entry="$config_dir/autostart/org.gnome.Evolution-alarm-notify.desktop"
   local unit load_state
 
-  set_if_changed "$input_sources" sources "[('ibus', 'libpinyin')]"
-  set_if_changed "$pinyin" init-chinese false
-  set_if_changed "$pinyin" english-input-mode true
-  set_if_changed "$pinyin" main-switch "'<Shift>'"
+  run_cmd bash "$script_dir/gnome-settings.sh"
 
   # Take effect at the next login without stopping services in this session.
   for unit in org.gnome.SettingsDaemon.PrintNotifications.service \

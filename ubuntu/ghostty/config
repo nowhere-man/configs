@@ -36,3 +36,52 @@ quick-terminal-size = 50%
 
 # --- Key Bindings ---
 keybind = ctrl+backquote=toggle_quick_terminal
+
+# Match macOS Ghostty shortcuts (Super = Cmd)
+keybind = super++=increase_font_size:1
+keybind = super+==increase_font_size:1
+keybind = super+-=decrease_font_size:1
+keybind = super+0=reset_font_size
+keybind = super+,=open_config
+
+keybind = super+1=goto_tab:1
+keybind = super+2=goto_tab:2
+keybind = super+3=goto_tab:3
+keybind = super+4=goto_tab:4
+keybind = super+5=goto_tab:5
+keybind = super+6=goto_tab:6
+keybind = super+7=goto_tab:7
+keybind = super+8=goto_tab:8
+keybind = super+9=last_tab
+
+keybind = super+enter=toggle_fullscreen
+keybind = super+n=new_window
+keybind = super+t=new_tab
+keybind = super+w=close_surface
+keybind = super+q=quit
+keybind = super+z=undo
+
+keybind = super+a=select_all
+keybind = super+c=copy_to_clipboard:mixed
+keybind = super+v=paste_from_clipboard
+
+keybind = super+d=new_split:right
+keybind = super+[=goto_split:previous
+keybind = super+]=goto_split:next
+
+keybind = super+page_up=scroll_page_up
+keybind = super+page_down=scroll_page_down
+keybind = super+arrow_up=jump_to_prompt:-1
+keybind = super+arrow_down=jump_to_prompt:1
+keybind = super+j=scroll_to_selection
+keybind = super+k=clear_screen
+
+keybind = super+e=search_selection
+keybind = super+f=start_search
+keybind = super+g=navigate_search:next
+
+keybind = super+backspace=text:\x15
+keybind = super+arrow_left=text:\x01
+keybind = super+arrow_right=text:\x05
+keybind = alt+arrow_left=esc:b
+keybind = alt+arrow_right=esc:f
