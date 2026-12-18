@@ -65,6 +65,18 @@ set_if_changed org.gnome.shell.extensions.tiling-assistant restore-window "@as [
 # Free Super+L for Firefox address bar (disable lock screen shortcut).
 set_if_changed org.gnome.settings-daemon.plugins.media-keys screensaver "@as []"
 
+# Free Super+H (editor replace), Super+O (open file), Super+Alt+S (save all),
+# Super+` (VS Code window switch), and Super+Shift+Arrows (text selection).
+set_if_changed org.gnome.desktop.wm.keybindings minimize "@as []"
+set_if_changed org.gnome.settings-daemon.plugins.media-keys rotate-video-lock-static "['XF86RotationLockToggle']"
+set_if_changed org.gnome.settings-daemon.plugins.media-keys screenreader "@as []"
+set_if_changed org.gnome.desktop.wm.keybindings switch-group "['<Alt>Above_Tab']"
+set_if_changed org.gnome.desktop.wm.keybindings switch-group-backward "['<Shift><Alt>Above_Tab']"
+set_if_changed org.gnome.desktop.wm.keybindings move-to-monitor-left "@as []"
+set_if_changed org.gnome.desktop.wm.keybindings move-to-monitor-right "@as []"
+set_if_changed org.gnome.desktop.wm.keybindings move-to-monitor-up "@as []"
+set_if_changed org.gnome.desktop.wm.keybindings move-to-monitor-down "@as []"
+
 # --- Workspaces & Window Behavior ---
 set_if_changed org.gnome.mutter dynamic-workspaces false
 set_if_changed org.gnome.mutter edge-tiling false
@@ -111,7 +123,7 @@ set_if_changed org.gnome.desktop.search-providers disable-external true
 # --- Files (Nautilus) & File Chooser ---
 set_if_changed org.gnome.nautilus.preferences default-folder-viewer "'list-view'"
 set_if_changed org.gnome.nautilus.list-view default-visible-columns "['name', 'size', 'type', 'date_modified']"
-set_if_changed org.gtk.gtk4.Settings.FileChooser show-hidden true
+set_if_changed org.gtk.gtk4.Settings.FileChooser show-hidden false
 set_if_changed org.gtk.gtk4.Settings.FileChooser sort-directories-first true
 set_if_changed org.gtk.Settings.FileChooser sort-directories-first true
 

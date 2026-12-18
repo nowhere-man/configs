@@ -86,6 +86,8 @@ configure_apps() {
   local env_content=$'COPILOT_HOME=$HOME/.cache/copilot\nDOTNET_CLI_HOME=$HOME/.cache/dotnet'
   create_agent_directories
   copy_file "$script_dir/ghostty/config" "$config_dir/ghostty/config"
+  copy_file "$script_dir/vscode/keybindings.json" "$config_dir/Code/User/keybindings.json"
+  copy_file "$script_dir/zed/keymap.json" "$config_dir/zed/keymap.json"
   if ! printf '%s\n' "$env_content" | cmp -s -- - "$env_file"; then
     run_cmd mkdir -p -- "${env_file:h}"
     printf '%s\n' "$env_content" > "$env_file"

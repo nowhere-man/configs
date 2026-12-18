@@ -1,0 +1,573 @@
+[
+  {
+    "key": "ctrl+[Backquote]",
+    "command": "workbench.action.terminal.toggleTerminal"
+  },
+  {
+    "key": "meta+[Backquote]",
+    "command": "workbench.action.quickSwitchWindow",
+    "when": "!inWindowsPicker"
+  },
+  {
+    "key": "meta+[Backquote]",
+    "command": "workbench.action.quickOpenNavigateNext",
+    "when": "inWindowsPicker"
+  },
+  {
+    "key": "meta+q",
+    "command": "workbench.action.quit"
+  },
+  {
+    "key": "meta+,",
+    "command": "workbench.action.openSettings"
+  },
+  {
+    "key": "meta+k meta+s",
+    "command": "workbench.action.openGlobalKeybindings"
+  },
+  {
+    "key": "meta+k z",
+    "command": "workbench.action.toggleZenMode"
+  },
+  {
+    "key": "meta+r",
+    "command": "workbench.action.openRecent"
+  },
+  {
+    "key": "meta+shift+p",
+    "command": "workbench.action.showCommands"
+  },
+  {
+    "key": "meta+p",
+    "command": "workbench.action.quickOpen"
+  },
+  {
+    "key": "meta+o",
+    "command": "workbench.action.files.openFile"
+  },
+  {
+    "key": "meta+n",
+    "command": "workbench.action.files.newUntitledFile"
+  },
+  {
+    "key": "meta+shift+n",
+    "command": "workbench.action.newWindow"
+  },
+  {
+    "key": "meta+s",
+    "command": "workbench.action.files.save"
+  },
+  {
+    "key": "meta+alt+s",
+    "command": "workbench.action.files.saveAll"
+  },
+  {
+    "key": "meta+shift+s",
+    "command": "workbench.action.files.saveAs"
+  },
+  {
+    "key": "meta+w",
+    "command": "workbench.action.closeActiveEditor"
+  },
+  {
+    "key": "meta+shift+w",
+    "command": "workbench.action.closeWindow"
+  },
+  {
+    "key": "meta+k meta+w",
+    "command": "workbench.action.closeAllEditors"
+  },
+  {
+    "key": "meta+shift+t",
+    "command": "workbench.action.reopenClosedEditor"
+  },
+  {
+    "key": "meta+b",
+    "command": "workbench.action.toggleSidebarVisibility"
+  },
+  {
+    "key": "meta+j",
+    "command": "workbench.action.togglePanel"
+  },
+  {
+    "key": "meta+shift+b",
+    "command": "outline.focus"
+  },
+  {
+    "key": "meta+shift+f",
+    "command": "workbench.action.findInFiles"
+  },
+  {
+    "key": "meta+shift+h",
+    "command": "workbench.action.replaceInFiles"
+  },
+  {
+    "key": "meta+shift+e",
+    "command": "workbench.action.findInFiles",
+    "args": {
+      "query": "${selectedText}",
+      "isRegex": false,
+      "triggerSearch": true
+    },
+    "when": "editorTextFocus && editorHasSelection"
+  },
+  {
+    "key": "ctrl+shift+g",
+    "command": "-workbench.view.scm"
+  },
+  {
+    "key": "meta+shift+g",
+    "command": "workbench.view.scm"
+  },
+  {
+    "key": "meta+shift+x",
+    "command": "workbench.view.extensions"
+  },
+  {
+    "key": "meta+shift+d",
+    "command": "workbench.view.debug"
+  },
+  {
+    "key": "meta+shift+m",
+    "command": "workbench.actions.view.problems"
+  },
+  {
+    "key": "meta+ctrl+f",
+    "command": "workbench.action.toggleFullScreen"
+  },
+  {
+    "key": "meta+=",
+    "command": "workbench.action.zoomIn"
+  },
+  {
+    "key": "meta++",
+    "command": "workbench.action.zoomIn"
+  },
+  {
+    "key": "meta+-",
+    "command": "workbench.action.zoomOut"
+  },
+  {
+    "key": "meta+0",
+    "command": "workbench.action.zoomReset"
+  },
+  {
+    "key": "meta+\\",
+    "command": "workbench.action.splitEditor"
+  },
+  {
+    "key": "meta+shift+[",
+    "command": "workbench.action.previousEditor"
+  },
+  {
+    "key": "meta+shift+]",
+    "command": "workbench.action.nextEditor"
+  },
+  {
+    "key": "meta+alt+left",
+    "command": "workbench.action.previousEditor"
+  },
+  {
+    "key": "meta+alt+right",
+    "command": "workbench.action.nextEditor"
+  },
+  {
+    "key": "meta+1",
+    "command": "workbench.action.openEditorAtIndex1"
+  },
+  {
+    "key": "meta+2",
+    "command": "workbench.action.openEditorAtIndex2"
+  },
+  {
+    "key": "meta+3",
+    "command": "workbench.action.openEditorAtIndex3"
+  },
+  {
+    "key": "meta+4",
+    "command": "workbench.action.openEditorAtIndex4"
+  },
+  {
+    "key": "meta+5",
+    "command": "workbench.action.openEditorAtIndex5"
+  },
+  {
+    "key": "meta+6",
+    "command": "workbench.action.openEditorAtIndex6"
+  },
+  {
+    "key": "meta+7",
+    "command": "workbench.action.openEditorAtIndex7"
+  },
+  {
+    "key": "meta+8",
+    "command": "workbench.action.openEditorAtIndex8"
+  },
+  {
+    "key": "meta+9",
+    "command": "workbench.action.openEditorAtIndex9"
+  },
+  {
+    "key": "meta+g",
+    "command": "workbench.action.gotoLine"
+  },
+  {
+    "key": "meta+t",
+    "command": "workbench.action.showAllSymbols"
+  },
+  {
+    "key": "meta+shift+o",
+    "command": "workbench.action.gotoSymbol"
+  },
+  {
+    "key": "meta+c",
+    "command": "editor.action.clipboardCopyAction",
+    "when": "editorTextFocus || textInputFocus"
+  },
+  {
+    "key": "meta+x",
+    "command": "editor.action.clipboardCutAction",
+    "when": "editorTextFocus || textInputFocus"
+  },
+  {
+    "key": "meta+v",
+    "command": "editor.action.clipboardPasteAction",
+    "when": "editorTextFocus || textInputFocus"
+  },
+  {
+    "key": "meta+a",
+    "command": "editor.action.selectAll",
+    "when": "editorTextFocus || textInputFocus"
+  },
+  {
+    "key": "meta+z",
+    "command": "undo",
+    "when": "textInputFocus && !editorReadonly"
+  },
+  {
+    "key": "meta+shift+z",
+    "command": "redo",
+    "when": "textInputFocus && !editorReadonly"
+  },
+  {
+    "key": "meta+f",
+    "command": "actions.find",
+    "when": "editorFocus || editorIsOpen"
+  },
+  {
+    "key": "meta+e",
+    "command": "actions.findWithSelection",
+    "when": "editorFocus"
+  },
+  {
+    "key": "meta+h",
+    "command": "editor.action.startFindReplaceAction"
+  },
+  {
+    "key": "meta+.",
+    "command": "editor.action.quickFix",
+    "when": "editorHasCodeActionsProvider && textInputFocus && !editorReadonly"
+  },
+  {
+    "key": "meta+/",
+    "command": "editor.action.commentLine",
+    "when": "editorTextFocus && !editorReadonly"
+  },
+  {
+    "key": "meta+shift+a",
+    "command": "editor.action.blockComment",
+    "when": "editorTextFocus && !editorReadonly"
+  },
+  {
+    "key": "meta+k meta+c",
+    "command": "editor.action.addCommentLine",
+    "when": "editorTextFocus && !editorReadonly"
+  },
+  {
+    "key": "meta+k meta+u",
+    "command": "editor.action.removeCommentLine",
+    "when": "editorTextFocus && !editorReadonly"
+  },
+  {
+    "key": "alt+shift+f",
+    "command": "editor.action.formatDocument",
+    "when": "editorHasDocumentFormattingProvider && editorTextFocus && !editorReadonly && !inCompositeEditor"
+  },
+  {
+    "key": "meta+d",
+    "command": "editor.action.addSelectionToNextFindMatch",
+    "when": "editorFocus"
+  },
+  {
+    "key": "meta+shift+l",
+    "command": "editor.action.selectHighlights",
+    "when": "editorFocus"
+  },
+  {
+    "key": "meta+l",
+    "command": "expandLineSelection",
+    "when": "textInputFocus"
+  },
+  {
+    "key": "meta+[",
+    "command": "editor.action.outdentLines",
+    "when": "editorTextFocus && !editorReadonly"
+  },
+  {
+    "key": "meta+]",
+    "command": "editor.action.indentLines",
+    "when": "editorTextFocus && !editorReadonly"
+  },
+  {
+    "key": "meta+enter",
+    "command": "editor.action.insertLineAfter",
+    "when": "editorTextFocus && !editorReadonly"
+  },
+  {
+    "key": "meta+shift+enter",
+    "command": "editor.action.insertLineBefore",
+    "when": "editorTextFocus && !editorReadonly"
+  },
+  {
+    "key": "meta+shift+k",
+    "command": "editor.action.deleteLines",
+    "when": "textInputFocus && !editorReadonly"
+  },
+  {
+    "key": "meta+backspace",
+    "command": "deleteAllLeft",
+    "when": "textInputFocus && !editorReadonly"
+  },
+  {
+    "key": "alt+backspace",
+    "command": "deleteWordLeft",
+    "when": "textInputFocus && !editorReadonly"
+  },
+  {
+    "key": "alt+up",
+    "command": "editor.action.moveLinesUpAction",
+    "when": "editorTextFocus && !editorReadonly"
+  },
+  {
+    "key": "alt+down",
+    "command": "editor.action.moveLinesDownAction",
+    "when": "editorTextFocus && !editorReadonly"
+  },
+  {
+    "key": "alt+shift+up",
+    "command": "editor.action.copyLinesUpAction",
+    "when": "editorTextFocus && !editorReadonly"
+  },
+  {
+    "key": "alt+shift+down",
+    "command": "editor.action.copyLinesDownAction",
+    "when": "editorTextFocus && !editorReadonly"
+  },
+  {
+    "key": "alt+left",
+    "command": "cursorWordLeft",
+    "when": "textInputFocus"
+  },
+  {
+    "key": "alt+right",
+    "command": "cursorWordRight",
+    "when": "textInputFocus"
+  },
+  {
+    "key": "alt+shift+left",
+    "command": "cursorWordLeftSelect",
+    "when": "textInputFocus"
+  },
+  {
+    "key": "alt+shift+right",
+    "command": "cursorWordRightSelect",
+    "when": "textInputFocus"
+  },
+  {
+    "key": "meta+left",
+    "command": "cursorHome",
+    "when": "textInputFocus"
+  },
+  {
+    "key": "meta+right",
+    "command": "cursorEnd",
+    "when": "textInputFocus"
+  },
+  {
+    "key": "meta+shift+left",
+    "command": "cursorHomeSelect",
+    "when": "textInputFocus"
+  },
+  {
+    "key": "meta+shift+right",
+    "command": "cursorEndSelect",
+    "when": "textInputFocus"
+  },
+  {
+    "key": "meta+up",
+    "command": "cursorTop",
+    "when": "textInputFocus"
+  },
+  {
+    "key": "meta+down",
+    "command": "cursorBottom",
+    "when": "textInputFocus"
+  },
+  {
+    "key": "meta+shift+up",
+    "command": "cursorTopSelect",
+    "when": "textInputFocus"
+  },
+  {
+    "key": "meta+shift+down",
+    "command": "cursorBottomSelect",
+    "when": "textInputFocus"
+  },
+  {
+    "key": "meta+left",
+    "command": "workbench.action.navigateBack",
+    "when": "canNavigateBack && !textInputFocus"
+  },
+  {
+    "key": "meta+right",
+    "command": "workbench.action.navigateForward",
+    "when": "canNavigateForward && !textInputFocus"
+  },
+  {
+    "key": "meta+c",
+    "command": "workbench.action.terminal.copySelection",
+    "when": "terminalFocus && terminalTextSelected"
+  },
+  {
+    "key": "meta+v",
+    "command": "workbench.action.terminal.paste",
+    "when": "terminalFocus"
+  },
+  {
+    "key": "meta+a",
+    "command": "workbench.action.terminal.selectAll",
+    "when": "terminalFocus"
+  },
+  {
+    "key": "meta+k",
+    "command": "workbench.action.terminal.clear",
+    "when": "terminalFocus"
+  },
+  {
+    "key": "meta+f",
+    "command": "workbench.action.terminal.focusFind",
+    "when": "terminalFocus"
+  },
+  {
+    "key": "meta+w",
+    "command": "workbench.action.terminal.kill",
+    "when": "terminalFocus && !terminalEditorFocus"
+  },
+  {
+    "key": "meta+t",
+    "command": "workbench.action.terminal.new",
+    "args": {
+      "location": 1
+    },
+    "when": "terminalFocus && !terminalEditorFocus"
+  },
+  {
+    "key": "meta+d",
+    "command": "workbench.action.terminal.split",
+    "when": "terminalFocus && !terminalEditorFocus"
+  },
+  {
+    "key": "meta+1",
+    "command": "workbench.action.terminal.switchTerminal",
+    "args": "1: ",
+    "when": "terminalFocus && !terminalEditorFocus"
+  },
+  {
+    "key": "meta+2",
+    "command": "workbench.action.terminal.switchTerminal",
+    "args": "2: ",
+    "when": "terminalFocus && !terminalEditorFocus"
+  },
+  {
+    "key": "meta+3",
+    "command": "workbench.action.terminal.switchTerminal",
+    "args": "3: ",
+    "when": "terminalFocus && !terminalEditorFocus"
+  },
+  {
+    "key": "meta+4",
+    "command": "workbench.action.terminal.switchTerminal",
+    "args": "4: ",
+    "when": "terminalFocus && !terminalEditorFocus"
+  },
+  {
+    "key": "meta+5",
+    "command": "workbench.action.terminal.switchTerminal",
+    "args": "5: ",
+    "when": "terminalFocus && !terminalEditorFocus"
+  },
+  {
+    "key": "meta+6",
+    "command": "workbench.action.terminal.switchTerminal",
+    "args": "6: ",
+    "when": "terminalFocus && !terminalEditorFocus"
+  },
+  {
+    "key": "meta+7",
+    "command": "workbench.action.terminal.switchTerminal",
+    "args": "7: ",
+    "when": "terminalFocus && !terminalEditorFocus"
+  },
+  {
+    "key": "meta+8",
+    "command": "workbench.action.terminal.switchTerminal",
+    "args": "8: ",
+    "when": "terminalFocus && !terminalEditorFocus"
+  },
+  {
+    "key": "meta+9",
+    "command": "workbench.action.terminal.switchTerminal",
+    "args": "9: ",
+    "when": "terminalFocus && !terminalEditorFocus"
+  },
+  {
+    "key": "meta+backspace",
+    "command": "workbench.action.terminal.sendSequence",
+    "args": {
+      "text": "\u0015"
+    },
+    "when": "terminalFocus"
+  },
+  {
+    "key": "meta+left",
+    "command": "workbench.action.terminal.sendSequence",
+    "args": {
+      "text": "\u0001"
+    },
+    "when": "terminalFocus"
+  },
+  {
+    "key": "meta+right",
+    "command": "workbench.action.terminal.sendSequence",
+    "args": {
+      "text": "\u0005"
+    },
+    "when": "terminalFocus"
+  },
+  {
+    "key": "alt+left",
+    "command": "workbench.action.terminal.sendSequence",
+    "args": {
+      "text": "\u001bb"
+    },
+    "when": "terminalFocus"
+  },
+  {
+    "key": "alt+right",
+    "command": "workbench.action.terminal.sendSequence",
+    "args": {
+      "text": "\u001bf"
+    },
+    "when": "terminalFocus"
+  }
+]
