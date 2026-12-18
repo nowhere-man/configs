@@ -39,10 +39,16 @@ set_if_changed org.gnome.shell.keybindings focus-active-notification "@as []"
 set_if_changed org.gnome.shell.keybindings toggle-message-tray "@as []"
 set_if_changed org.gnome.desktop.wm.keybindings show-desktop "['<Primary><Alt>d']"
 
-# Free Super+1..9 for tab switching in Ghostty and Firefox.
+# Free Super+1..9 for tab switching and Super+0 for zoom reset.
 for i in {1..9}; do
   set_if_changed org.gnome.shell.keybindings "switch-to-application-$i" "@as []"
 done
+# Disable Ubuntu Dock hotkeys (Super+1..9, Super+0, Super+Q overlay).
+set_if_changed org.gnome.shell.extensions.dash-to-dock hot-keys false
+set_if_changed org.gnome.shell.extensions.dash-to-dock shortcut "@as []"
+
+# Free Super+P from monitor switching (keep hardware display key).
+set_if_changed org.gnome.mutter.keybindings switch-monitor "['XF86Display']"
 
 # Free Super+Page_Up / Page_Down for terminal scrolling.
 set_if_changed org.gnome.desktop.wm.keybindings switch-to-workspace-left "['<Control><Alt>Left']"
