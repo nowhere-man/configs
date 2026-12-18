@@ -2,13 +2,12 @@ approval_policy = "on-request"
 personality = "pragmatic"
 sandbox_mode = "workspace-write"
 approvals_reviewer = "auto_review"
-model_reasoning_summary = "auto"
+model_reasoning_summary = "concise"
 model_provider = "custom"
 model = "gpt-6.2-sol"
-model_reasoning_effort = "high"
+model_reasoning_effort = "medium"
 model_verbosity = "medium"
 check_for_update_on_startup = false
-web_search = "cached"
 
 [features]
 hooks = true
@@ -22,10 +21,19 @@ tui_extensions_statusline = true
 
 [tui]
 status_line_provider = { server = "statusline", tool = "statusline" }
+
 session_picker_view = "comfortable"
 screen_reader_detection_done = true
 auto_recap = false
 theme = "catppuccin-mocha"
+pet = "disabled"
+animations = true
+status_line_use_colors = true
+notification_condition = "unfocused"
+resume_cwd = "session"
+copy_on_select = "auto"
+copy_on_select_clear_selection = true
+right_click_paste = "auto"
 
 [memories]
 generate_memories = false
@@ -80,12 +88,6 @@ diffRemoved = "#ff5555"
 skill = "#ff79c6"
 
 [mcp_servers]
-
-[mcp_servers.node_repl]
-enabled = false
-
-[mcp_servers.cua_repl]
-enabled = false
 
 [mcp_servers.statusline]
 command = "/bin/bash"

@@ -84,7 +84,6 @@ configure_statuslines() {
   copy_file "$common_dir/.codex/statusline-mcp.sh" "$codex_dir/statusline-mcp.sh"
   copy_file "$common_dir/.grok/statusline.sh" "$HOME/.grok/statusline.sh"
   copy_file "$common_dir/.gemini/antigravity-cli/statusline.sh" "$agy_dir/statusline.sh"
-  copy_file "$common_dir/.gemini/antigravity-cli/settings.json" "$agy_dir/settings.json"
   ensure_executable "$codex_dir/statusline-mcp.sh"
   ensure_executable "$HOME/.grok/statusline.sh"
   ensure_executable "$agy_dir/statusline.sh"

@@ -1,15 +1,15 @@
 {
-  "artifactReviewPolicy": "always-proceed",
+  "artifactReviewPolicy": "agent-decides",
   "colorScheme": "tokyo night",
-  "model": "gemini-4-neon",
+  "model": "Gemini 4 Neon(High)",
   "notifications": true,
+  "pickerGrouping": "grouped",
+  "runningLightSpeed": "off",
   "showFeedbackSurvey": false,
-  "showTips": false,
   "statusLine": {
     "type": "command",
     "command": "$HOME/.gemini/antigravity-cli/statusline.sh",
     "enabled": true
   },
-  "toolPermission": "always-proceed",
   "verbosity": "high"
 }

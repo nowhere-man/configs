@@ -203,15 +203,14 @@ install_packages() {
   local package
   local -a missing=() packages=(
     # Base system and shell
-    ca-certificates git python3 openssh-client openssh-server zsh vim unzip fontconfig
+    zsh ca-certificates git openssh-client openssh-server fontconfig
     # Build toolchain
     build-essential cmake gdb pkg-config
     # C/C++ language servers
     clang clangd lldb clang-format
     # CLI utilities and desktop apps
-    btop jq ffmpeg firefox ghostty
-    tealdeer iftop iotop sysstat lsof lm-sensors tmux
-    strace smem smartmontools dnsutils zip
+    btop jq ffmpeg firefox ghostty tmux
+    python3 vim zip unzip tealdeer
   )
   case "${XDG_CURRENT_DESKTOP:-}" in
     *GNOME*) packages+=(ibus ibus-libpinyin) ;;

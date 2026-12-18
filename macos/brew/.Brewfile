@@ -8,12 +8,10 @@
 
 brew "python3"
 brew "uv"
-brew "ty"
 
 brew "node@24"
 
 brew "go"
-brew "gopls"
 
 brew "rustup"
 
@@ -33,6 +31,7 @@ brew "git-delta"
 # CLI Tools
 # ------------------------------------------------------------
 
+brew "tmux"
 brew "ripgrep"
 brew "fd"
 brew "fzf"
@@ -99,13 +98,4 @@ cask "claude-code"
 cask "antigravity-cli"
 cask "grok-build"
 
-cask "chatgpt"
-cask "claude"
-
 cask "cc-switch"
-
-# ------------------------------------------------------------
-# Database / Data Tools
-# ------------------------------------------------------------
-
-cask "dbx"

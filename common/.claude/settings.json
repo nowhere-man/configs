@@ -14,7 +14,7 @@
     "sessionUrl": false
   },
   "permissions": {
-    "defaultMode": "bypassPermissions"
+    "defaultMode": "auto"
   },
   "respondToBashCommands": false,
   "statusLine": {
@@ -23,16 +23,29 @@
     "padding": 0,
     "refreshInterval": 30
   },
+  "outputStyle": "Concise",
   "language": "Simplified Chinese",
   "effortLevel": "high",
   "awaySummaryEnabled": false,
+  "askUserQuestionTimeout": "never",
   "plansDirectory": "/home/jack/Documents/Claude",
   "tui": "default",
+  "prefersReducedMotion": true,
+  "timeFormat": "24-hour",
   "autoMemoryEnabled": false,
   "showThinkingSummaries": true,
   "skipDangerousModePermissionPrompt": true,
+  "theme": "auto",
+  "editorMode": "normal",
+  "preferredNotifChannel": "auto",
+  "switchModelsOnFlag": true,
   "autoScrollEnabled": false,
   "disableDeepLinkRegistration": "disable",
-  "theme": "auto",
-  "outputStyle": "Concise"
+  "pluginConfigs": {
+    "cc-plugin-agents-md@builtin": {
+      "options": {
+        "instructionFiles": "claude-md-or-agents-md"
+      }
+    }
+  }
 }

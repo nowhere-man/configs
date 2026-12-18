@@ -1,7 +1,7 @@
 [models]
 default = "grok-4.7"
-default_reasoning_effort = "high"
 session_summary = "grok-4.7"
+default_reasoning_effort = "high"
 
 [model."grok-4.7"]
 model = "Grok-4.7"
@@ -11,21 +11,42 @@ api_key = "sk-xxx"
 api_backend = "responses"
 context_window = 500000
 
+[marketplace]
+
 [ui]
-max_thoughts_width = 120
+max_thoughts_width = 100
 theme = "tokyonight"
 permission_mode = "auto"
 remember_tool_approvals = true
 show_thinking_blocks = true
-timestamps = "minimal"
+timestamps = "on"
 timestamp_format = "24h"
-prompt_suggestions = false
+prompt_suggestions = true
+tool_call_density = "compact-ungrouped"
+compact_mode = true
+screen_mode = "fullscreen"
+show_timestamps = true
+show_timeline = true
+dashboard_preview = false
+page_flip_on_send = false
+turn_token_count = true
+auto_dark_theme = "tokyonight"
+auto_light_theme = "tokyonight"
+render_mermaid = "on"
+link_urls = "auto"
+copy_inline_code_backticks = true
+combine_queued_prompts = true
+voice_keybind_enabled = true
+voice_stt_language = "en"
 
 [ui.status_line]
 type = "command"
 command = "~/.grok/statusline.sh"
 padding = 0
 refresh_interval = 30
+
+[ui.display_refresh]
+auto_cadence_enabled = true
 
 [cli]
 auto_update = false
@@ -37,5 +58,15 @@ feedback = false
 telemetry = false
 session_recap = false
 
+[session]
+
+[doom_loop_recovery]
+
 [telemetry]
 trace_upload = false
+
+[toolset.ask_user_question]
+timeout_enabled = false
+
+[memory_v2]
+enabled = false
