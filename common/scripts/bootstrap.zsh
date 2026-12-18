@@ -38,6 +38,7 @@ copy_file() {
   if [[ -e "$target_file" || -L "$target_file" ]]; then
     run_cmd rm -f -- "$target_file.bak"
     run_cmd cp -p -- "$target_file" "$target_file.bak"
+    [[ -z "${BOOTSTRAP_BACKUP_LIST:-}" ]] || print -r -- "$target_file.bak" >> "$BOOTSTRAP_BACKUP_LIST"
   fi
   run_cmd cp -p -- "$source_file" "$target_file"
 }

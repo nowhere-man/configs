@@ -94,5 +94,8 @@ function y() {
 # lazy-git
 export LG_CONFIG_FILE="${XDG_CONFIG_HOME:-$HOME/.config}/lazygit/config.yml"
 
+# pctl
+[ ! -r "$HOME/.config/pctl/shell.sh" ] || . "$HOME/.config/pctl/shell.sh"
+
 # export PATH
 export PATH

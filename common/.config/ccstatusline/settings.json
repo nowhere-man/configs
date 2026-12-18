@@ -53,6 +53,17 @@
         "rawValue": true
       },
       {
+        "id": "fcfdc25f-ca37-4c48-a457-bdff1e18dc5f",
+        "type": "separator"
+      },
+      {
+        "id": "9b22513a-a463-4911-ba5a-b5d53f5006b7",
+        "type": "vim-mode",
+        "metadata": {
+          "nerdFont": "true"
+        }
+      },
+      {
         "id": "24ddff34-e96b-480b-b8fe-359960bab2ef",
         "type": "flex-separator"
       },

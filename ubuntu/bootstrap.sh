@@ -20,6 +20,8 @@ log_file="${BOOTSTRAP_LOG_FILE:-/tmp/bootstrap.log}"
 mkdir -p -- "$(dirname -- "$log_file")"
 (umask 077; : >> "$log_file")
 exec > >(tee -a "$log_file") 2>&1
+# Every .bak written in this run, including by configure.zsh; printed on exit.
+export BOOTSTRAP_BACKUP_LIST="$(mktemp)"
 
 confirm() {
   local answer
@@ -44,6 +46,7 @@ configure_hostname() {
   if ! grep -Eq '^[[:space:]]*127\.0\.1\.1[[:space:]]+ubuntu([[:space:]]|$)' /etc/hosts; then
     if [[ ! -e /etc/hosts.bak ]]; then
       sudo cp -p /etc/hosts /etc/hosts.bak
+      printf '%s\n' /etc/hosts.bak >> "$BOOTSTRAP_BACKUP_LIST"
     fi
     if grep -Eq '^[[:space:]]*127\.0\.1\.1[[:space:]]+' /etc/hosts; then
       sudo sed -E -i 's/^([[:space:]]*127\.0\.1\.1[[:space:]]+)[^[:space:]#]+/\1ubuntu/' /etc/hosts
@@ -68,6 +71,7 @@ configure_ubuntu_sources() {
     fi
     if [[ ! -e "$source_file.bak" ]]; then
       sudo cp -p -- "$source_file" "$source_file.bak"
+      printf '%s\n' "$source_file.bak" >> "$BOOTSTRAP_BACKUP_LIST"
     fi
     log_info "Switching $source_file to Aliyun."
     sudo sed -E -i \
@@ -310,6 +314,13 @@ bootstrap_completed=false
 on_exit() {
   local code=$?
   trap - EXIT
+  if [[ -s "$BOOTSTRAP_BACKUP_LIST" ]]; then
+    log_info 'Backups created in this run:'
+    awk '!seen[$0]++ { print "  " $0 }' "$BOOTSTRAP_BACKUP_LIST"
+  else
+    log_info 'No backups were created in this run.'
+  fi
+  rm -f -- "$BOOTSTRAP_BACKUP_LIST"
   if [[ "$bootstrap_completed" == true ]]; then
     log_info 'BOOTSTRAP SUCCESS'
   else

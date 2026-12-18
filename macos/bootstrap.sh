@@ -10,6 +10,8 @@ omz_dir="$HOME/.oh-my-zsh"
 custom_dir="${ZSH_CUSTOM:-$omz_dir/custom}"
 log_file="${BOOTSTRAP_LOG_FILE:-/tmp/bootstrap.log}"
 installer_tmpdir=""
+# Every .bak written in this run, printed when the bootstrap exits.
+export BOOTSTRAP_BACKUP_LIST="$(mktemp)"
 current_step=""
 step_running=false
 bootstrap_completed=false
@@ -45,6 +47,14 @@ on_exit() {
     log_info "ACTION: Remove temporary installer directory: $installer_tmpdir"
     rm -rf -- "$installer_tmpdir"
   fi
+
+  if [[ -s "$BOOTSTRAP_BACKUP_LIST" ]]; then
+    log_info "Backups created in this run:"
+    awk '!seen[$0]++ { print "  " $0 }' "$BOOTSTRAP_BACKUP_LIST"
+  else
+    log_info "No backups were created in this run."
+  fi
+  rm -f -- "$BOOTSTRAP_BACKUP_LIST"
 
   if [[ "$bootstrap_completed" == true ]]; then
     log_info "BOOTSTRAP SUCCESS"
@@ -117,10 +127,9 @@ install_node_tools() {
 }
 
 install_rust_toolchain() {
-  local toolchain toolchains components
+  local toolchain toolchains
   if toolchain="$(rustup show active-toolchain)"; then
-    toolchain="${toolchain%% *}"
-    log_info "Rust toolchain already configured: $toolchain. Skipping installation."
+    log_info "Rust toolchain already configured: ${toolchain%% *}. Skipping installation."
   else
     toolchains="$(rustup toolchain list)"
     if print -r -- "$toolchains" | /usr/bin/grep -q '^stable-'; then
@@ -129,14 +138,6 @@ install_rust_toolchain() {
       run_cmd rustup toolchain install stable
     fi
     run_cmd rustup default stable
-    toolchain=stable
-  fi
-
-  components="$(rustup component list --installed --toolchain "$toolchain")"
-  if print -r -- "$components" | /usr/bin/grep -q '^rust-analyzer-'; then
-    log_info "rust-analyzer already installed for $toolchain. Skipping."
-  else
-    run_cmd rustup component add rust-analyzer --toolchain "$toolchain"
   fi
 }
 
@@ -261,8 +262,8 @@ run_step 13 "Deploy CLI configuration" configure_cli_tools
 ## 14. ghostty
 run_step 14 "Configure Ghostty" configure_ghostty
 
-## 15. install missing Rust toolchain and language server
-run_step 15 "Ensure Rust toolchain and rust-analyzer are installed" install_rust_toolchain
+## 15. install missing Rust toolchain
+run_step 15 "Ensure Rust toolchain is installed" install_rust_toolchain
 
 ## 16. build and install FinderMenu from a temporary GitHub checkout
 run_step 16 "Install FinderMenu" install_finder_menu

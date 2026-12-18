@@ -6,8 +6,8 @@ trap 'print -u2 -r -- "[ERROR] $0:$LINENO: command failed (exit code: $?)"' ZERR
 # 主机名：HostName 是系统主机名，ComputerName 是显示名称，LocalHostName 是 Bonjour 本地主机名。
 # 列出当前值，确认后才替换成下面写死的值；默认不替换。
 typeset -A host_names=(
-  HostName "Jack"
-  ComputerName "Macbook-Pro"
+  HostName "macbook-pro"
+  ComputerName "Jack-Macbook-Pro"
   LocalHostName "Jack-Macbook-Pro"
 )
 host_keys=(HostName ComputerName LocalHostName)
