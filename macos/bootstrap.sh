@@ -148,8 +148,7 @@ install_statusline() {
 configure_cli_tools() {
   copy_config_dir "$repo_dir/common/.config" "$config_dir"
   copy_config_dir "$script_dir/.config" "$config_dir"
-  run_cmd mkdir -p -- "$HOME/Repos" "${XDG_DATA_HOME:-$HOME/.local/share}/go" \
-    "$HOME/Documents/ClaudeCode/Plans"
+  run_cmd mkdir -p -- "$HOME/Repos" "${XDG_DATA_HOME:-$HOME/.local/share}/go"
   create_agent_directories
 }
 
@@ -157,7 +156,9 @@ configure_ghostty() {
   if [[ ! -d /Applications/Ghostty.app && ! -d "$HOME/Applications/Ghostty.app" ]] && ! command -v ghostty >/dev/null; then
     log_info "WARNING: Ghostty was not found."
   fi
-  copy_file "$script_dir/ghostty/.config.ghostty" "$config_dir/ghostty/config"
+  # Ghostty's "Open Configuration" menu edits this file, so keep only this copy.
+  copy_file "$script_dir/ghostty/.config.ghostty" \
+    "$HOME/Library/Application Support/com.mitchellh.ghostty/config.ghostty"
 }
 
 install_finder_menu() {

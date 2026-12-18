@@ -3,14 +3,30 @@
 set -euo pipefail
 trap 'print -u2 -r -- "[ERROR] $0:$LINENO: command failed (exit code: $?)"' ZERR
 
-# 系统主机名
-sudo scutil --set HostName "Jack"
-
-# 电脑的显示名称
-sudo scutil --set ComputerName "Macbook-Pro"
-
-# Bonjour 本地主机名
-sudo scutil --set LocalHostName "Macbook-Pro"
+# 主机名：HostName 是系统主机名，ComputerName 是显示名称，LocalHostName 是 Bonjour 本地主机名。
+# 列出当前值，确认后才替换成下面写死的值；默认不替换。
+typeset -A host_names=(
+  HostName "Jack"
+  ComputerName "Macbook-Pro"
+  LocalHostName "Jack-Macbook-Pro"
+)
+host_keys=(HostName ComputerName LocalHostName)
+host_names_differ=false
+for key in $host_keys; do
+  # 未设置时 scutil --get 会失败，例如新机器上的 HostName。
+  current="$(scutil --get "$key" 2>/dev/null || print -r -- '(未设置)')"
+  print -r -- "$key: $current -> ${host_names[$key]}"
+  [[ "$current" == "${host_names[$key]}" ]] || host_names_differ=true
+done
+if [[ "$host_names_differ" == false ]]; then
+  print -r -- '主机名已是目标值，跳过。'
+elif read -r 'answer?是否替换为以上目标值? [y/N] ' && [[ "$answer" == [yY] ]]; then
+  for key in $host_keys; do
+    sudo scutil --set "$key" "${host_names[$key]}"
+  done
+else
+  print -r -- '保留当前主机名。'
+fi
 
 # 关闭系统文本输入的自动拼写纠正。
 defaults write NSGlobalDomain NSAutomaticSpellingCorrectionEnabled -bool false

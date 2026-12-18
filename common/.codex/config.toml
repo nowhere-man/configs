@@ -91,4 +91,4 @@ skill = "#ff79c6"
 
 [mcp_servers.statusline]
 command = "/bin/bash"
-args = ["/home/jack/.codex/statusline-mcp.sh"]
+args = ["-c", 'exec /bin/bash "${CODEX_HOME:-$HOME/.codex}/statusline-mcp.sh"']

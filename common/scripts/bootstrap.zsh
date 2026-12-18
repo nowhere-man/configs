@@ -5,6 +5,18 @@ create_agent_directories() {
       run_cmd mkdir -p -- "$directory"
     fi
   done
+
+  # plansDirectory only accepts project-relative paths, so send Claude Code's
+  # default plan directory to ~/Documents/Claude with a symlink instead.
+  local plans_dir="${CLAUDE_CONFIG_DIR:-$HOME/.claude}/plans"
+  if [[ -L "$plans_dir" ]]; then
+    return
+  elif [[ -e "$plans_dir" ]]; then
+    log_info "WARNING: $plans_dir exists and is not a symlink; leaving it as is."
+  else
+    run_cmd mkdir -p -- "${plans_dir:h}"
+    run_cmd ln -s -- "$HOME/Documents/Claude" "$plans_dir"
+  fi
 }
 
 copy_file() {
@@ -21,7 +33,10 @@ copy_file() {
   fi
 
   run_cmd mkdir -p -- "${target_file:h}"
-  if [[ ( -e "$target_file" || -L "$target_file" ) && ! -e "$target_file.bak" && ! -L "$target_file.bak" ]]; then
+  # Keep the version being replaced; an older .bak is overwritten. Remove it
+  # first so a .bak symlink is replaced instead of followed.
+  if [[ -e "$target_file" || -L "$target_file" ]]; then
+    run_cmd rm -f -- "$target_file.bak"
     run_cmd cp -p -- "$target_file" "$target_file.bak"
   fi
   run_cmd cp -p -- "$source_file" "$target_file"

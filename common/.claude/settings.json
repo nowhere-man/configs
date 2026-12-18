@@ -28,7 +28,6 @@
   "effortLevel": "high",
   "awaySummaryEnabled": false,
   "askUserQuestionTimeout": "never",
-  "plansDirectory": "/home/jack/Documents/Claude",
   "tui": "default",
   "prefersReducedMotion": true,
   "timeFormat": "24-hour",
