@@ -140,10 +140,11 @@ def git_fields:
 ($b5h | pct) as $rem |
 .context_window as $ctx | $ctx.current_usage as $u |
 ($ctx.context_window_size // 0) as $limit |
-([$ctx.used_percentage // 0, 100] | min) as $ctx_pct |
+([$ctx.used_percentage // 0, 100] | min) as $raw_pct |
 (($u.cache_read_input_tokens // 0) + ($u.cache_creation_input_tokens // 0)) as $cached |
 (($u.input_tokens // 0) + $cached) as $turn_in |
-(if $u != null then $turn_in else (($limit * $ctx_pct / 100) | round) end) as $tokens |
+(if $u != null then $turn_in else (($limit * $raw_pct / 100) | round) end) as $tokens |
+(if $u != null and $limit > 0 then [$tokens / $limit * 100, 100] | min else $raw_pct end) as $ctx_pct |
 (if $turn_in > 0 then (($u.cache_read_input_tokens // 0) / $turn_in * 1000 | round) / 10 else 0 end) as $hit |
 row(git_fields + [((.model.display_name // .model.id // "—") | clean | paint(30)),
                   ((.agent_state // "—") | clean | paint(111)),
